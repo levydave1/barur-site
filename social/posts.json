@@ -1710,8 +1710,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "1934472797932803",
+          "at": "2026-11-29T21:09+02:00"
+        },
+        "instagram": {
+          "id": "17919321057539669",
+          "at": "2026-11-29T21:10+02:00"
+        }
+      }
     },
     {
       "id": "2026-11-30-dk49",
