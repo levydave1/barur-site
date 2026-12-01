@@ -53,3 +53,7 @@ dk48-leveraged
 dk49-many-markets
 dk50-boi-rate
 dk51-scenarios
+dk52-record
+dk53-same-bank
+dk54-rate-hold
+dk55-cpi-linked
