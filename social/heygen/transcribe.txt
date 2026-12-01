@@ -66,3 +66,4 @@ dk61-2080-end
 dk62-exit-point
 dk63-your-rate
 dk64-prepay-fee
+dk65-annual-check
