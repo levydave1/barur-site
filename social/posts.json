@@ -1940,6 +1940,19 @@
       ],
       "status": "pending",
       "format": "reel"
+    },
+    {
+      "id": "2026-12-16-dk65",
+      "publish_at": "2026-12-16T13:00",
+      "text": "השנה נגמרת. זמן לבדיקה שנתית של המשכנתה: מה נשאר, מתי התחנה הבאה, מה השתנה, כמה עמלה, והאם ההחזר עדיין נוח.\n\nתשלחו את זה למי שלא פתח את דוח המשכנתה כבר שנה.\n\nדקה ברורה · טיפ #65\nהסרטון נוצר באמצעות AI.",
+      "video": "social/video/dk65.mp4",
+      "image": "social/video/dk65-cover.jpg",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "status": "pending",
+      "format": "reel"
     }
   ]
 }
