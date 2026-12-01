@@ -57,3 +57,12 @@ dk52-record
 dk53-same-bank
 dk54-rate-hold
 dk55-cpi-linked
+dk56-prime
+dk57-balloon
+dk58-all-purpose
+dk59-average-loan
+dk60-arrears
+dk61-2080-end
+dk62-exit-point
+dk63-your-rate
+dk64-prepay-fee
