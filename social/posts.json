@@ -1848,8 +1848,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "1509324994452188",
+          "at": "2026-12-05T18:34+02:00"
+        },
+        "instagram": {
+          "id": "18241907365320263",
+          "at": "2026-12-05T18:36+02:00"
+        }
+      }
     },
     {
       "id": "2026-12-06-dk55",
