@@ -1940,8 +1940,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "1130838469937560",
+          "at": "2026-12-09T14:39+02:00"
+        },
+        "instagram": {
+          "id": "17969833031981635",
+          "at": "2026-12-09T14:40+02:00"
+        }
+      }
     },
     {
       "id": "2026-12-10-dk59",
