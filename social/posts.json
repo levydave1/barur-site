@@ -2009,8 +2009,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "1668535375016469",
+          "at": "2026-12-12T20:53+02:00"
+        },
+        "instagram": {
+          "id": "18153599908561928",
+          "at": "2026-12-12T20:54+02:00"
+        }
+      }
     },
     {
       "id": "2026-12-13-dk62",
