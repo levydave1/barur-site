@@ -2073,6 +2073,45 @@
       ],
       "status": "pending",
       "format": "reel"
+    },
+    {
+      "id": "2026-12-18-gremlin6",
+      "publish_at": "2026-12-18T20:30",
+      "text": "יכולים למצוא את השדון בתמונה? יש לכם 7 שניות.\nהוא מתחבא מאחורי הפריים.\n\nמצאתם? תכתבו בתגובות כמה שניות זה לקח לכם.\n\nשדון הריבית\nהסרטון נוצר באמצעות AI.",
+      "video": "social/video/gremlin6.mp4",
+      "image": "social/video/gremlin6-cover.jpg",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "status": "pending",
+      "format": "reel"
+    },
+    {
+      "id": "2026-12-23-gremlin7",
+      "publish_at": "2026-12-23T20:30",
+      "text": "יכולים למצוא את השדון בתמונה? יש לכם 7 שניות.\nהוא מתחבא מאחורי הצמוד.\n\nמצאתם? תכתבו בתגובות כמה שניות זה לקח לכם.\n\nשדון הריבית\nהסרטון נוצר באמצעות AI.",
+      "video": "social/video/gremlin7.mp4",
+      "image": "social/video/gremlin7-cover.jpg",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "status": "pending",
+      "format": "reel"
+    },
+    {
+      "id": "2026-12-28-gremlin8",
+      "publish_at": "2026-12-28T20:30",
+      "text": "יכולים למצוא את השדון בתמונה? יש לכם 7 שניות.\nהוא מתחבא מאחורי הקבועה.\n\nמצאתם? תכתבו בתגובות כמה שניות זה לקח לכם.\n\nשדון הריבית\nהסרטון נוצר באמצעות AI.",
+      "video": "social/video/gremlin8.mp4",
+      "image": "social/video/gremlin8-cover.jpg",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "status": "pending",
+      "format": "reel"
     }
   ]
 }
