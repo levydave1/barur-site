@@ -67,3 +67,16 @@ dk62-exit-point
 dk63-your-rate
 dk64-prepay-fee
 dk65-annual-check
+dk66-record-path
+dk67-deferred
+dk68-average-vs-index
+dk70-real-decline
+dk71-beersheva-tlv
+dk72-new-vs-resale
+dk73-investors
+dk74-variable-fixed
+dk75-income-ratio
+dk76-non-bank
+dk77-40-years
+dk78-forecasts
+dk80-year-headlines
