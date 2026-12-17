@@ -2163,8 +2163,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "1824422569692951",
+          "at": "2026-12-17T18:53+02:00"
+        },
+        "instagram": {
+          "id": "18135696358695324",
+          "at": "2026-12-17T18:53+02:00"
+        }
+      }
     },
     {
       "id": "2026-12-18-dk67",
