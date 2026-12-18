@@ -2124,8 +2124,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "1158524580142980",
+          "at": "2026-12-18T23:51+02:00"
+        },
+        "instagram": {
+          "id": "18128107079485521",
+          "at": "2026-12-18T23:52+02:00"
+        }
+      }
     },
     {
       "id": "2026-12-23-gremlin7",
