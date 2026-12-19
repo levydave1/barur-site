@@ -1,0 +1,2993 @@
+{
+ "page": {
+  "error": {
+   "message": "(#100) Tried accessing nonexisting field (restrictions)",
+   "type": "OAuthException",
+   "code": 100,
+   "fbtrace_id": "A7VFSPLEWKj9kQExp9aD8-a"
+  }
+ },
+ "posts": [
+  {
+   "id": "2026-11-20-dk39",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete"
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-20T16:03:22+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1698145374988094/",
+    "length": 56.04,
+    "created_time": "2026-11-20T16:03:22+0000",
+    "is_crossposting_eligible": true,
+    "id": "1698145374988094"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AfNCfPp_Pu-5PJ8hVXErXt0"
+    }
+   },
+   "ig": {
+    "id": "18436690636147612",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Df-CmfFkRKE/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18436690636147612/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18436690636147612/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-21-dk40",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete"
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-21T11:41:16+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1431433665368412/",
+    "length": 56.12,
+    "created_time": "2026-11-21T11:41:16+0000",
+    "is_crossposting_eligible": true,
+    "id": "1431433665368412"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "A1FMmN92ES-HJIl-2-MaEVN"
+    }
+   },
+   "ig": {
+    "id": "17907034101605842",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgAJdnOiBm7/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17907034101605842/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 8
+       }
+      ]
+     },
+     {
+      "id": "17907034101605842/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 9
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-22-dk41",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6539186
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-22T14:52:00+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2360812654697843/",
+    "length": 51.16,
+    "created_time": "2026-11-22T14:52:00+0000",
+    "is_crossposting_eligible": true,
+    "id": "2360812654697843"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "ABL6umS1B75WyP5ZBDa-rhC"
+    }
+   },
+   "ig": {
+    "id": "18121274648089059",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgDECDojRkh/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18121274648089059/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18121274648089059/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-23-dk42",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7063205
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-23T22:02:37+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/4620783881497766/",
+    "length": 42.28,
+    "created_time": "2026-11-23T22:02:37+0000",
+    "is_crossposting_eligible": true,
+    "id": "4620783881497766"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "Aaubrb88bOFOzhjoMtziso4"
+    }
+   },
+   "ig": {
+    "id": "17897243673437717",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgGaG-yD25k/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17897243673437717/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "17897243673437717/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-24-dk43",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6154237
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-24T17:30:46+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1689829159394019/",
+    "length": 52.72,
+    "created_time": "2026-11-24T17:30:46+0000",
+    "is_crossposting_eligible": true,
+    "id": "1689829159394019"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AYfyBjLfGPn5supZEdgMQjb"
+    }
+   },
+   "ig": {
+    "id": "18360660232172271",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgIfyuMilTn/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18360660232172271/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18360660232172271/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-25-dk44",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6392325
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-25T20:08:08+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/3555324508011064/",
+    "length": 51.48,
+    "created_time": "2026-11-25T20:08:08+0000",
+    "is_crossposting_eligible": true,
+    "id": "3555324508011064"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "ABMnEgjzYngLaG4Di7vazTy"
+    }
+   },
+   "ig": {
+    "id": "18118380593617369",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgLWmV-BDsx/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18118380593617369/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18118380593617369/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-26-dk45",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6871772
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-26T12:14:34+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2190011978216122/",
+    "length": 56.72,
+    "created_time": "2026-11-26T12:14:34+0000",
+    "is_crossposting_eligible": true,
+    "id": "2190011978216122"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AVxoIW1X7EQYxE7WtCwd1zz"
+    }
+   },
+   "ig": {
+    "id": "18131669290939039",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgNFNDeh0fB/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18131669290939039/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18131669290939039/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 8
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-27-dk46",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7257486
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-27T13:45:31+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1900313441143487/",
+    "length": 46.72,
+    "created_time": "2026-11-27T13:45:31+0000",
+    "is_crossposting_eligible": true,
+    "id": "1900313441143487"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AmYYXpSZ5e0kg_Hw7sTCA8i"
+    }
+   },
+   "ig": {
+    "id": "17916470757476893",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgP0Zpzuek4/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17916470757476893/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     },
+     {
+      "id": "17916470757476893/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-28-dk47",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6677389
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-28T13:31:53+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1173886388449792/",
+    "length": 54.6,
+    "created_time": "2026-11-28T13:31:53+0000",
+    "is_crossposting_eligible": true,
+    "id": "1173886388449792"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AbjFm9BVsdxNxhHk8tTW2vj"
+    }
+   },
+   "ig": {
+    "id": "18099224615691791",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgSXomhBqON/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18099224615691791/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18099224615691791/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-29-dk48",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6885781
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-29T19:09:45+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1934472797932803/",
+    "length": 53.12,
+    "created_time": "2026-11-29T19:09:45+0000",
+    "is_crossposting_eligible": true,
+    "id": "1934472797932803"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "ACwIlqZEv8ZTnsHvQLcef7X"
+    }
+   },
+   "ig": {
+    "id": "17919321057539669",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgVjFuxNIuo/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17919321057539669/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "17919321057539669/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-11-30-dk49",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 8205225
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-30T23:39:41+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1477420840619725/",
+    "length": 49.36,
+    "created_time": "2026-11-30T23:39:41+0000",
+    "is_crossposting_eligible": true,
+    "id": "1477420840619725"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AsFSUyiD6t_3d7XO3Iq4qh3"
+    }
+   },
+   "ig": {
+    "id": "17917755762282155",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgYmxvIR3Nv/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17917755762282155/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "17917755762282155/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-01-dk50",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6458049
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-01T12:13:22+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1715836680284866/",
+    "length": 48.52,
+    "created_time": "2026-12-01T12:13:22+0000",
+    "is_crossposting_eligible": true,
+    "id": "1715836680284866"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "ArqbtS1dGI9Az3x4GxBClWM"
+    }
+   },
+   "ig": {
+    "id": "18102322685418297",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgZ9ES3Tn_O/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18102322685418297/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18102322685418297/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-02-dk51",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7122553
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-02T11:19:24+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1471759521122519/",
+    "length": 45.68,
+    "created_time": "2026-12-02T11:19:24+0000",
+    "is_crossposting_eligible": true,
+    "id": "1471759521122519"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "ANht0ShnlXUrMeekN_gLFWp"
+    }
+   },
+   "ig": {
+    "id": "18347763907277124",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dgcbp2YqIki/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18347763907277124/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18347763907277124/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-03-dk52",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7957584
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-03T13:51:07+0000"
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/29677642881831107/",
+    "length": 56.68,
+    "created_time": "2026-12-03T13:51:07+0000",
+    "is_crossposting_eligible": true,
+    "id": "29677642881831107"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AE18HStmawj8RKcPtjutJRK"
+    }
+   },
+   "ig": {
+    "id": "17964014565256594",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgfR0Fdhczp/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17964014565256594/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "17964014565256594/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-04-dk53",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 5715498
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-04T17:24:50+0000"
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1842160493346045/",
+    "length": 45.24,
+    "created_time": "2026-12-04T17:24:50+0000",
+    "is_crossposting_eligible": true,
+    "id": "1842160493346045"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AZJcTNQ5FQb86QUWuPPduXv"
+    }
+   },
+   "ig": {
+    "id": "18134700676772799",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgiPEOjBxd6/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18134700676772799/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18134700676772799/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-05-dk54",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6544540
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-05T16:34:28+0000"
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1509324994452188/",
+    "length": 50.12,
+    "created_time": "2026-12-05T16:34:28+0000",
+    "is_crossposting_eligible": true,
+    "id": "1509324994452188"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "APuUYKEGnktvohdWkPbK3qP"
+    }
+   },
+   "ig": {
+    "id": "18241907365320263",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgkuLI0hpHd/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18241907365320263/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18241907365320263/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-06-dk55",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6266128
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-06T13:15:37+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1182787217738362/",
+    "length": 47,
+    "created_time": "2026-12-06T13:15:37+0000",
+    "is_crossposting_eligible": true,
+    "id": "1182787217738362"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AW8NFEWBFqIslwzg-Z-FOWg"
+    }
+   },
+   "ig": {
+    "id": "18223005388361236",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dgm8IXHz29z/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18223005388361236/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18223005388361236/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-07-dk56",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6394595
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-07T13:07:06+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2076278909757978/",
+    "length": 45.16,
+    "created_time": "2026-12-07T13:07:06+0000",
+    "is_crossposting_eligible": true,
+    "id": "2076278909757978"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "A6GC_vlBN7QVZ8PwnU-geD4"
+    }
+   },
+   "ig": {
+    "id": "17962638900274505",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dgpf9HUNSXi/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17962638900274505/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "17962638900274505/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-08-dk57",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6266800
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-08T14:15:03+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1947617606593974/",
+    "length": 46.16,
+    "created_time": "2026-12-08T14:15:03+0000",
+    "is_crossposting_eligible": true,
+    "id": "1947617606593974"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "Av8ofLlIqKMjdb6iJ3veg7-"
+    }
+   },
+   "ig": {
+    "id": "18155834278554453",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgsMj8YooAA/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18155834278554453/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18155834278554453/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-09-dk58",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6334407
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-09T12:39:09+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1130838469937560/",
+    "length": 46.724,
+    "created_time": "2026-12-09T12:39:09+0000",
+    "is_crossposting_eligible": true,
+    "id": "1130838469937560"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "A4WGRiVLphuLtToJqPNSdJh"
+    }
+   },
+   "ig": {
+    "id": "17969833031981635",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DgumWJQAnt9/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17969833031981635/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     },
+     {
+      "id": "17969833031981635/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-10-dk59",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7246222
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-10T18:54:48+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1647178699771273/",
+    "length": 46.6,
+    "created_time": "2026-12-10T18:54:48+0000",
+    "is_crossposting_eligible": true,
+    "id": "1647178699771273"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "A0IGTgvFT5VN8t0ZKWGYUFD"
+    }
+   },
+   "ig": {
+    "id": "18196862566401309",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dgx2ICqqX2g/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18196862566401309/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     },
+     {
+      "id": "18196862566401309/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-11-dk60",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6475016
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-12T03:14:39+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/30120159474242347/",
+    "length": 49.8,
+    "created_time": "2026-12-12T03:14:39+0000",
+    "is_crossposting_eligible": true,
+    "id": "30120159474242347"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AEu5fjYwMKfRLi4o0x4wmbT"
+    }
+   },
+   "ig": {
+    "id": "17996446113076382",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg1UINkStFY/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17996446113076382/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 11
+       }
+      ]
+     },
+     {
+      "id": "17996446113076382/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 19
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-12-dk61",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7371372
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-12T18:53:04+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1668535375016469/",
+    "length": 44.8,
+    "created_time": "2026-12-12T18:53:04+0000",
+    "is_crossposting_eligible": true,
+    "id": "1668535375016469"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AcUubdo6BuaC74jEj3_ZtR_"
+    }
+   },
+   "ig": {
+    "id": "18153599908561928",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg2_hUBhYTu/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18153599908561928/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18153599908561928/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-13-dk62",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7957924
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-13T17:01:53+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1828688985086658/",
+    "length": 46.68,
+    "created_time": "2026-12-13T17:01:53+0000",
+    "is_crossposting_eligible": true,
+    "id": "1828688985086658"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "A_3yYPbAn32TvAFGfvfNZke"
+    }
+   },
+   "ig": {
+    "id": "17924635005244908",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg5XmjyCIud/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17924635005244908/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 15
+       }
+      ]
+     },
+     {
+      "id": "17924635005244908/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 19
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-14-dk63",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6062679
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-14T13:49:54+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2962782664106577/",
+    "length": 43.04,
+    "created_time": "2026-12-14T13:49:54+0000",
+    "is_crossposting_eligible": true,
+    "id": "2962782664106577"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "ALZL-sFbU3uBm_Lt8CaDmMB"
+    }
+   },
+   "ig": {
+    "id": "18175180048519757",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg7mdCzuxfq/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18175180048519757/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     },
+     {
+      "id": "18175180048519757/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 6
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-15-dk64",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6423197
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-15T11:20:19+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1486513793697816/",
+    "length": 47.6,
+    "created_time": "2026-12-15T11:20:19+0000",
+    "is_crossposting_eligible": true,
+    "id": "1486513793697816"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "A9yulcLNiEwmdCgyIJKK7JD"
+    }
+   },
+   "ig": {
+    "id": "18123271831967492",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dg96G9aOCSK/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18123271831967492/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18123271831967492/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-16-dk65",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6048387
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-16T16:17:19+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1608258917726450/",
+    "length": 39.44,
+    "created_time": "2026-12-16T16:17:19+0000",
+    "is_crossposting_eligible": true,
+    "id": "1608258917726450"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AzpXSzFfEAY4rUnN_xbIERR"
+    }
+   },
+   "ig": {
+    "id": "18157572499558966",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhBA4aTgkHO/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18157572499558966/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18157572499558966/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-gremlin6",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 16065215
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-18T21:51:10+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1158524580142980/",
+    "length": 27.6,
+    "created_time": "2026-12-18T21:51:10+0000",
+    "is_crossposting_eligible": true,
+    "id": "1158524580142980"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AYN7LAMXA9IEePZ7ogn9c1s"
+    }
+   },
+   "ig": {
+    "id": "18128107079485521",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhGwuVDBpz_/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18128107079485521/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 13
+       }
+      ]
+     },
+     {
+      "id": "18128107079485521/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 15
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-gremlin7",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-28-gremlin8",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-17-dk66",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7109936
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-17T16:52:56+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1824422569692951/",
+    "length": 41.16,
+    "created_time": "2026-12-17T16:52:56+0000",
+    "is_crossposting_eligible": true,
+    "id": "1824422569692951"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AT5C4fc-VqpHKQhSu0zDYIX"
+    }
+   },
+   "ig": {
+    "id": "18135696358695324",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhDpvptB3_P/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18135696358695324/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18135696358695324/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-18-dk67",
+   "status": "failed",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6295346
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-18T12:30:43+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2381477726003930/",
+    "length": 44.96,
+    "created_time": "2026-12-18T12:30:43+0000",
+    "is_crossposting_eligible": true,
+    "id": "2381477726003930"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AezkrynqZuvDVLrNZ0hZS-O"
+    }
+   }
+  },
+  {
+   "id": "2026-12-19-dk68",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6153854
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-19T13:05:27+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1029348350236909/",
+    "length": 43.4,
+    "created_time": "2026-12-19T13:05:27+0000",
+    "is_crossposting_eligible": true,
+    "id": "1029348350236909"
+   },
+   "fb_insights": {
+    "error": {
+     "message": "(#100) The value must be a valid insights metric",
+     "type": "OAuthException",
+     "code": 100,
+     "fbtrace_id": "AjaNEk-xjFLQ6j4MdRZvvay"
+    }
+   },
+   "ig": {
+    "id": "18127161479064063",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhIZS_-QIXu/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18127161479064063/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18127161479064063/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-21-dk70",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-22-dk71",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-23-dk72",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-24-dk73",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-25-dk74",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-26-dk75",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-27-dk76",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-28-dk77",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-29-dk78",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-31-dk80",
+   "status": "pending"
+  }
+ ],
+ "page_reels": {
+  "data": [
+   {
+    "id": "1029348350236909",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6153854
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-19T13:05:27+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-19T13:05:27+0000"
+   },
+   {
+    "id": "1158524580142980",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 16065215
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-18T21:51:10+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-18T21:51:10+0000"
+   },
+   {
+    "id": "2381477726003930",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6295346
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-18T12:30:43+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-18T12:30:43+0000"
+   },
+   {
+    "id": "1824422569692951",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7109936
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-17T16:52:56+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-17T16:52:56+0000"
+   },
+   {
+    "id": "1608258917726450",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6048387
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-16T16:17:19+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-16T16:17:19+0000"
+   },
+   {
+    "id": "1486513793697816",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6423197
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-15T11:20:19+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-15T11:20:19+0000"
+   },
+   {
+    "id": "2962782664106577",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6062679
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-14T13:49:54+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-14T13:49:54+0000"
+   },
+   {
+    "id": "1828688985086658",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7957924
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-13T17:01:53+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-13T17:01:53+0000"
+   },
+   {
+    "id": "1668535375016469",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7371372
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-12T18:53:04+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-12T18:53:04+0000"
+   },
+   {
+    "id": "30120159474242347",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6475016
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-12T03:14:39+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-12T03:14:39+0000"
+   },
+   {
+    "id": "1647178699771273",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7246222
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-10T18:54:48+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-10T18:54:48+0000"
+   },
+   {
+    "id": "1130838469937560",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6334407
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-09T12:39:09+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-09T12:39:09+0000"
+   },
+   {
+    "id": "1947617606593974",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6266800
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-08T14:15:03+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-08T14:15:03+0000"
+   },
+   {
+    "id": "2076278909757978",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6394595
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-07T13:07:06+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-07T13:07:06+0000"
+   },
+   {
+    "id": "1182787217738362",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6266128
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-06T13:15:37+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-06T13:15:37+0000"
+   },
+   {
+    "id": "1509324994452188",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6544540
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-05T16:34:28+0000"
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-05T16:34:28+0000"
+   },
+   {
+    "id": "1842160493346045",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 5715498
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-04T17:24:50+0000"
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-04T17:24:50+0000"
+   },
+   {
+    "id": "29677642881831107",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7957584
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-03T13:51:07+0000"
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-03T13:51:07+0000"
+   },
+   {
+    "id": "1471759521122519",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7122553
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-02T11:19:24+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-02T11:19:24+0000"
+   },
+   {
+    "id": "1715836680284866",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6458049
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-01T12:13:22+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-01T12:13:22+0000"
+   },
+   {
+    "id": "1477420840619725",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 8205225
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-30T23:39:41+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-30T23:39:41+0000"
+   },
+   {
+    "id": "1934472797932803",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6885781
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-29T19:09:45+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-29T19:09:45+0000"
+   },
+   {
+    "id": "1173886388449792",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6677389
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-28T13:31:53+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-28T13:31:53+0000"
+   },
+   {
+    "id": "1900313441143487",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7257486
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-27T13:45:31+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-27T13:45:31+0000"
+   },
+   {
+    "id": "2190011978216122",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6871772
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-26T12:14:34+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-26T12:14:34+0000"
+   },
+   {
+    "id": "3555324508011064",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6392325
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-25T20:08:08+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-25T20:08:08+0000"
+   },
+   {
+    "id": "1689829159394019",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6154237
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-24T17:30:46+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-24T17:30:46+0000"
+   },
+   {
+    "id": "4620783881497766",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7063205
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-23T22:02:37+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-23T22:02:37+0000"
+   },
+   {
+    "id": "2360812654697843",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6539186
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-22T14:52:00+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-22T14:52:00+0000"
+   },
+   {
+    "id": "1431433665368412",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete"
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-11-21T11:41:16+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-11-21T11:41:16+0000"
+   }
+  ],
+  "paging": {
+   "cursors": {
+    "before": "QVFIVERKTVg1NVN4ak94WXFfWENHSXlmNk1DS0ROby1nNEFwcnNDNHV5OWo5NHBXTENGdmhscHdBaktDYVRRYUN2YUpfSS02MnlpTHUxM1RFeGJ6aVdKUWRB",
+    "after": "QVFIVDdhNVNqSXhSV1NvRnl6UTZAJWGdPRFppdjIyZA2FXdFB1OHBIblpUQ05lMVVHNnBubm9YZA281TXdYREhJQTQ1UHhrQ0xhb2ZA6bzJfOEx1VFllWmdwaXp3"
+   },
+   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTYtYEnHfGZC89j438h703X01gH12KeygLZACq7SdyWGp1CTSq3YrqFcNXNgTEJBCNnAXw2FtZAfmCPrWQzp9vw2JVgWHii7WEg3EUsmxaY7hA00Vs6OwAWGQyXA3CgfeeKRHFp8b0ZAGqDo6kN7sHP9NjfiS46FDh7oMyD9LqUDXtGjWZCrFW9goHZBVZAS&after=QVFIVDdhNVNqSXhSV1NvRnl6UTZAJWGdPRFppdjIyZA2FXdFB1OHBIblpUQ05lMVVHNnBubm9YZA281TXdYREhJQTQ1UHhrQ0xhb2ZA6bzJfOEx1VFllWmdwaXp3"
+  }
+ }
+}
