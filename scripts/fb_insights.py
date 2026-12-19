@@ -9,7 +9,7 @@ def get(path, **p):
 tok = T
 pt = get(PAGE, fields="access_token").get("access_token")
 if pt: tok = pt
-out = {"page": get(PAGE, fields="name,followers_count,fan_count,is_published,verification_status,restrictions")}
+out = {"page": get(PAGE, fields="name,followers_count,fan_count,is_published,verification_status")}
 posts = json.load(open("social/posts.json"))["posts"]
 rows = []
 for x in posts:
@@ -20,7 +20,7 @@ for x in posts:
     if fb.get("id"):
         v = fb["id"]
         row["fb_video"] = get(v, fields="status,published,permalink_url,length,created_time,is_crossposting_eligible")
-        row["fb_insights"] = get(f"{v}/video_insights", metric="blue_reels_play_count,post_impressions_unique,fb_reels_total_plays,post_video_avg_time_watched")
+        row["fb_insights"] = {m: get(f"{v}/video_insights", metric=m) for m in ["blue_reels_play_count","post_impressions_unique","fb_reels_total_plays","fb_reels_replay_count","post_video_avg_time_watched","post_video_views"]}
     if ig.get("id") and ig["id"].isdigit():
         row["ig"] = get(ig["id"], fields="permalink,like_count,comments_count")
         row["ig_insights"] = get(f"{ig['id']}/insights", metric="reach,views")
