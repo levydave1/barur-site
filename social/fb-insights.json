@@ -1,11 +1,11 @@
 {
  "page": {
-  "error": {
-   "message": "(#100) Tried accessing nonexisting field (restrictions)",
-   "type": "OAuthException",
-   "code": 100,
-   "fbtrace_id": "A7VFSPLEWKj9kQExp9aD8-a"
-  }
+  "name": "ברור משכנתאות",
+  "followers_count": 4,
+  "fan_count": 4,
+  "is_published": true,
+  "verification_status": "not_verified",
+  "id": "1311897388675254"
  },
  "posts": [
   {
@@ -38,11 +38,85 @@
     "id": "1698145374988094"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AfNCfPp_Pu-5PJ8hVXErXt0"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1698145374988094/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "ASS1MshPlnUHSeCQ9UQID_S"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1698145374988094/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1698145374988094/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 3002
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1698145374988094/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AETOjgil-AIsesYMq1z_G64"
+     }
     }
    },
    "ig": {
@@ -110,11 +184,85 @@
     "id": "1431433665368412"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "A1FMmN92ES-HJIl-2-MaEVN"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1431433665368412/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "A_tuYMbF2oFIO2oOp4OV6fo"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1431433665368412/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1431433665368412/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 7425
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1431433665368412/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "ANLe6qcYDyF4ORvNpQlv8pN"
+     }
     }
    },
    "ig": {
@@ -183,11 +331,85 @@
     "id": "2360812654697843"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "ABL6umS1B75WyP5ZBDa-rhC"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2360812654697843/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AW-nrdu_GHlkXoAnkweRULa"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2360812654697843/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2360812654697843/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2360812654697843/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AWFJVkAKT3s4So_v6ZtXDjo"
+     }
     }
    },
    "ig": {
@@ -256,11 +478,85 @@
     "id": "4620783881497766"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "Aaubrb88bOFOzhjoMtziso4"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "4620783881497766/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AXf8Z7x4LUW8RiApAb6il6p"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "4620783881497766/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "4620783881497766/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "4620783881497766/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A22FH3cMoU0xbmhNVo86-S2"
+     }
     }
    },
    "ig": {
@@ -329,11 +625,85 @@
     "id": "1689829159394019"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AYfyBjLfGPn5supZEdgMQjb"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1689829159394019/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AHlwswnCgT5fYjEkC5_QNhU"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1689829159394019/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1689829159394019/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1929
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1689829159394019/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "Aec2PIsvPSg1GZ9Oi4jiuEh"
+     }
     }
    },
    "ig": {
@@ -402,11 +772,85 @@
     "id": "3555324508011064"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "ABMnEgjzYngLaG4Di7vazTy"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "3555324508011064/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AxPa-WoTyoPYyZiUZmHWzgK"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "3555324508011064/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "3555324508011064/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1055
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "3555324508011064/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AIT6v24zHWKEBwtfuSNVoWQ"
+     }
     }
    },
    "ig": {
@@ -475,11 +919,85 @@
     "id": "2190011978216122"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AVxoIW1X7EQYxE7WtCwd1zz"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2190011978216122/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AP-AdfXckHSlXfqMRqOUEjF"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2190011978216122/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2190011978216122/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2190011978216122/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AlAMv1DW7z5tAcQGHbfMrPj"
+     }
     }
    },
    "ig": {
@@ -548,11 +1066,85 @@
     "id": "1900313441143487"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AmYYXpSZ5e0kg_Hw7sTCA8i"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1900313441143487/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "A4lgjgw-ZNZaRwdwN3xOte6"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1900313441143487/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1900313441143487/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 16709
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1900313441143487/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AZ1NWA77J48XPgynOHxnx7O"
+     }
     }
    },
    "ig": {
@@ -621,11 +1213,85 @@
     "id": "1173886388449792"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AbjFm9BVsdxNxhHk8tTW2vj"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1173886388449792/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "Ahu4i-qBjIeXn6woMFHvqcn"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 4
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1173886388449792/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 3
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1173886388449792/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 68438
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1173886388449792/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A3pdVcIhvGupx84VVA2zZyt"
+     }
     }
    },
    "ig": {
@@ -694,11 +1360,85 @@
     "id": "1934472797932803"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "ACwIlqZEv8ZTnsHvQLcef7X"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1934472797932803/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "A_R1CJ-_ZIWcYIlAqyAT24J"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1934472797932803/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1934472797932803/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 13852
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1934472797932803/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A3ntBo0IhZD0fq6shsG8_jl"
+     }
     }
    },
    "ig": {
@@ -767,11 +1507,85 @@
     "id": "1477420840619725"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AsFSUyiD6t_3d7XO3Iq4qh3"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1477420840619725/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AuHVHK3_8CJX2O0tU0ym_FH"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1477420840619725/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1477420840619725/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 11162
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1477420840619725/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AEngy2L2GW47odPwmwXWzS4"
+     }
     }
    },
    "ig": {
@@ -840,11 +1654,85 @@
     "id": "1715836680284866"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "ArqbtS1dGI9Az3x4GxBClWM"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1715836680284866/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AG-52uqFtHUPNisLciv_kp1"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1715836680284866/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1715836680284866/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 941
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1715836680284866/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A1e4b4E2tEbnqiLItOHmRog"
+     }
     }
    },
    "ig": {
@@ -913,11 +1801,85 @@
     "id": "1471759521122519"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "ANht0ShnlXUrMeekN_gLFWp"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1471759521122519/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "A64tz6r1776J1hr589EtM9Q"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1471759521122519/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1471759521122519/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 16100
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1471759521122519/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AqtgsBdo5lpl6H8VX_BCc5a"
+     }
     }
    },
    "ig": {
@@ -982,11 +1944,85 @@
     "id": "29677642881831107"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AE18HStmawj8RKcPtjutJRK"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "29677642881831107/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AgqnwTIu2vbAfTKd73B5TOY"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "29677642881831107/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "29677642881831107/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1134
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "29677642881831107/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AwqabE0BfsvIUvMZKsZsh0T"
+     }
     }
    },
    "ig": {
@@ -1051,11 +2087,85 @@
     "id": "1842160493346045"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AZJcTNQ5FQb86QUWuPPduXv"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1842160493346045/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AS3b3NGl0oQm4cHOTAfvnDX"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1842160493346045/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1842160493346045/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 9718
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1842160493346045/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "Aesyr0aIsROziJGfJQ-Gxav"
+     }
     }
    },
    "ig": {
@@ -1120,11 +2230,85 @@
     "id": "1509324994452188"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "APuUYKEGnktvohdWkPbK3qP"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1509324994452188/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AAN6kW59gK1qDK7OUCoBpBj"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1509324994452188/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1509324994452188/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1509324994452188/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AvoBQ06_SlfTCeJ99acX9Ad"
+     }
     }
    },
    "ig": {
@@ -1193,11 +2377,85 @@
     "id": "1182787217738362"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AW8NFEWBFqIslwzg-Z-FOWg"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1182787217738362/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "ARA9VcoqizPc1CugLbY6u5x"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1182787217738362/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1182787217738362/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1182787217738362/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A1uqp-_AseTt42ud_gvKD2g"
+     }
     }
    },
    "ig": {
@@ -1266,11 +2524,85 @@
     "id": "2076278909757978"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "A6GC_vlBN7QVZ8PwnU-geD4"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2076278909757978/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AaS41AqeaDpJyxQCvnvB7Yh"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2076278909757978/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2076278909757978/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2076278909757978/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AODjb-h2-w7KKQjFCdU_-PW"
+     }
     }
    },
    "ig": {
@@ -1339,11 +2671,85 @@
     "id": "1947617606593974"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "Av8ofLlIqKMjdb6iJ3veg7-"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1947617606593974/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AJAQykUFw2l7NJS4EaYx7fN"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1947617606593974/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1947617606593974/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1947617606593974/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A2XJK03bxjXNO81ozAlIQmz"
+     }
     }
    },
    "ig": {
@@ -1412,11 +2818,85 @@
     "id": "1130838469937560"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "A4WGRiVLphuLtToJqPNSdJh"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1130838469937560/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AK78LJrqAUaTsmZFRf09vGH"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1130838469937560/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1130838469937560/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1130838469937560/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AxmHQkrSPYespAFyqviPA-4"
+     }
     }
    },
    "ig": {
@@ -1485,11 +2965,85 @@
     "id": "1647178699771273"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "A0IGTgvFT5VN8t0ZKWGYUFD"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1647178699771273/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AxASwUFKM3n3LrdMebxzQ3v"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1647178699771273/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1647178699771273/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1647178699771273/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A_FxHD3U5OaVgBHUAVdVBmZ"
+     }
     }
    },
    "ig": {
@@ -1558,11 +3112,85 @@
     "id": "30120159474242347"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AEu5fjYwMKfRLi4o0x4wmbT"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "30120159474242347/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AkpFIB-LlKFsKJSdDklkEju"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "30120159474242347/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "30120159474242347/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "30120159474242347/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AES8sD4vYAbjfgIzo8RVfF1"
+     }
     }
    },
    "ig": {
@@ -1631,11 +3259,85 @@
     "id": "1668535375016469"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AcUubdo6BuaC74jEj3_ZtR_"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1668535375016469/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AkY1eCUu_ZyF42f8_6a4fUJ"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1668535375016469/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1668535375016469/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 3327
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1668535375016469/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "Arri9Jb_rHxToGaZO7Q7jPn"
+     }
     }
    },
    "ig": {
@@ -1704,11 +3406,85 @@
     "id": "1828688985086658"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "A_3yYPbAn32TvAFGfvfNZke"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1828688985086658/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AKQH6HmlraoUMjyCR9G6FW_"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1828688985086658/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1828688985086658/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 6512
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1828688985086658/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AqqLcnBeeTMR5xCk1VJrLxU"
+     }
     }
    },
    "ig": {
@@ -1777,11 +3553,85 @@
     "id": "2962782664106577"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "ALZL-sFbU3uBm_Lt8CaDmMB"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2962782664106577/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AiEyiXxMe9qnhPu8LN-dlk1"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2962782664106577/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2962782664106577/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 5500
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2962782664106577/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AnqzgsKaXuDS2_9KM6TAegK"
+     }
     }
    },
    "ig": {
@@ -1850,11 +3700,85 @@
     "id": "1486513793697816"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "A9yulcLNiEwmdCgyIJKK7JD"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1486513793697816/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "ASC8dkqvviwWdcJpm1eJuwD"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1486513793697816/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1486513793697816/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 4158
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1486513793697816/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A1B-XZL8T1j3ZKXC0wu3eF2"
+     }
     }
    },
    "ig": {
@@ -1923,11 +3847,85 @@
     "id": "1608258917726450"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AzpXSzFfEAY4rUnN_xbIERR"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1608258917726450/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AR-Qwe4yd_cAQWVrHO6gG4Z"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1608258917726450/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1608258917726450/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2726
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1608258917726450/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AynnqR3TxceB0ypEqz698Dq"
+     }
     }
    },
    "ig": {
@@ -1996,11 +3994,85 @@
     "id": "1158524580142980"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AYN7LAMXA9IEePZ7ogn9c1s"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1158524580142980/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "ADwNocn4xAUjXrdIbXLDTKW"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1158524580142980/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1158524580142980/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 22566
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1158524580142980/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AAcasA8zjCFJaVT3t67MvNo"
+     }
     }
    },
    "ig": {
@@ -2077,11 +4149,85 @@
     "id": "1824422569692951"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AT5C4fc-VqpHKQhSu0zDYIX"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1824422569692951/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "Ao_So74R9-ZPTp0CqcGiqzl"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1824422569692951/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1824422569692951/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 5294
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1824422569692951/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AKROXKg9YqoO2Mkw9zZPuOi"
+     }
     }
    },
    "ig": {
@@ -2150,11 +4296,85 @@
     "id": "2381477726003930"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AezkrynqZuvDVLrNZ0hZS-O"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2381477726003930/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AWc8QZgd23W2XQplrMizlsj"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2381477726003930/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2381477726003930/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 4181
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2381477726003930/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AB7DZQ6JKWqWkmKImp3bGdH"
+     }
     }
    }
   },
@@ -2189,11 +4409,85 @@
     "id": "1029348350236909"
    },
    "fb_insights": {
-    "error": {
-     "message": "(#100) The value must be a valid insights metric",
-     "type": "OAuthException",
-     "code": 100,
-     "fbtrace_id": "AjaNEk-xjFLQ6j4MdRZvvay"
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1029348350236909/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AnQeo8JYr5ADCLrXqV2pEaX"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1029348350236909/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1029348350236909/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1029348350236909/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AMMEpm9YQOCk-DAt2jGX765"
+     }
     }
    },
    "ig": {
@@ -2987,7 +5281,7 @@
     "before": "QVFIVERKTVg1NVN4ak94WXFfWENHSXlmNk1DS0ROby1nNEFwcnNDNHV5OWo5NHBXTENGdmhscHdBaktDYVRRYUN2YUpfSS02MnlpTHUxM1RFeGJ6aVdKUWRB",
     "after": "QVFIVDdhNVNqSXhSV1NvRnl6UTZAJWGdPRFppdjIyZA2FXdFB1OHBIblpUQ05lMVVHNnBubm9YZA281TXdYREhJQTQ1UHhrQ0xhb2ZA6bzJfOEx1VFllWmdwaXp3"
    },
-   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTYtYEnHfGZC89j438h703X01gH12KeygLZACq7SdyWGp1CTSq3YrqFcNXNgTEJBCNnAXw2FtZAfmCPrWQzp9vw2JVgWHii7WEg3EUsmxaY7hA00Vs6OwAWGQyXA3CgfeeKRHFp8b0ZAGqDo6kN7sHP9NjfiS46FDh7oMyD9LqUDXtGjWZCrFW9goHZBVZAS&after=QVFIVDdhNVNqSXhSV1NvRnl6UTZAJWGdPRFppdjIyZA2FXdFB1OHBIblpUQ05lMVVHNnBubm9YZA281TXdYREhJQTQ1UHhrQ0xhb2ZA6bzJfOEx1VFllWmdwaXp3"
+   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTUeP4ZAYOgzbtxYg2e2MTgy5fu5vU65GxyiAvMJg5B7b657NHZA9yqaAu3glMceyRvySM0lpyYTciZAavc7DkSzDr5ZCZCAbdb2fjT53620NrPaqj2XzaIfVNL2jlEFptAboMcDYjC97SoK99UkOhuE0YZCXOKcmoTRBlWRdBPotCeTs4oBrcFMtMz&after=QVFIVDdhNVNqSXhSV1NvRnl6UTZAJWGdPRFppdjIyZA2FXdFB1OHBIblpUQ05lMVVHNnBubm9YZA281TXdYREhJQTQ1UHhrQ0xhb2ZA6bzJfOEx1VFllWmdwaXp3"
   }
  }
 }
