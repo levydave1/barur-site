@@ -1,0 +1,22 @@
+name: Facebook insights report
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/fb_insights.py', '.github/workflows/fb-insights.yml']
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install requests
+      - env: {META_PAGE_TOKEN: '${{ secrets.META_PAGE_TOKEN }}'}
+        run: python scripts/fb_insights.py
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add social/fb-insights.json; git commit -m "fb insights report" || exit 0
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done
