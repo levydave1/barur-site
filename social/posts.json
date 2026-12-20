@@ -2372,7 +2372,13 @@
       "platforms": [
         "instagram"
       ],
-      "status": "pending"
+      "status": "published",
+      "results": {
+        "instagram": {
+          "id": "18424492582086829",
+          "at": "2026-12-20T17:13+02:00"
+        }
+      }
     }
   ]
 }
