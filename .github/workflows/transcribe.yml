@@ -45,7 +45,7 @@ jobs:
           for n in names:
               out=f'social/heygen/words/{n}.json'
               if os.path.exists(out): continue
-              for src in (f'social/heygen/raw/{n}.mp4', f'social/video/{n}.mp4'):
+              for src in (f'social/heygen/raw/{n}.mp4', f'social/heygen/raw/{n}.m4a', f'social/video/{n}.mp4'):
                   if os.path.exists(src): todo.append((n,src,out)); break
               else: print('::warning::missing source for', n)
           if not todo: print('nothing to do'); raise SystemExit

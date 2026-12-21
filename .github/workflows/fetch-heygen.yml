@@ -24,6 +24,8 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Download queued videos
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           mkdir -p social/heygen/raw
           touch social/heygen/queue.txt
@@ -33,13 +35,25 @@ jobs:
             [ -z "$name" ] && continue
             case "$name" in \#*) continue;; esac
             out="social/heygen/raw/${name}.mp4"
-            if [ -f "$out" ]; then
+            if [ -f "$out" ] || [ -f "social/heygen/raw/${name}.m4a" ]; then
               echo "skip $name (already here)"
               continue
             fi
             echo "downloading $name"
             if curl -fsSL --retry 3 -o "$out.part" "$url"; then
               mv "$out.part" "$out"
+              # GitHub refuses files over 100MB in the repo. Big renders keep full quality as an asset of the
+              # "heygen-raw" release (download: gh release download heygen-raw -p <name>.mp4); only the audio is
+              # committed, for transcription.
+              if [ "$(stat -c%s "$out")" -gt 95000000 ]; then
+                gh release view heygen-raw >/dev/null 2>&1 || gh release create heygen-raw --title "HeyGen raw renders" --notes "Full-quality avatar renders too big for the repo."
+                gh release upload heygen-raw "$out" --clobber
+                command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+                ffmpeg -y -loglevel error -i "$out" -vn -c:a aac -b:a 128k "social/heygen/raw/${name}.m4a"
+                rm "$out"
+                echo "$name: release asset + audio"
+                continue
+              fi
               ls -la "$out"
             else
               echo "::warning::failed to download $name (link may have expired)"
