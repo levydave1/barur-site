@@ -1,7 +1,7 @@
 # דקה רלוונטית 01: המגבלות על מבצעי הקבלנים נשארות עד סוף 2027 (טיוטת בנק ישראל, 13.12.2026)
 import os
 _R=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
-RAW='/tmp/raw/dr01a.mp4'   # angle A (main look e56d3f4e...), full quality from the heygen-raw release
+RAW='/tmp/raw/dr01c.mp4'   # angle A (main look 7f029447..., serious face), full quality from the heygen-raw release
 RAW_B='/tmp/raw/dr01b.mp4' # angle B (look 1f8f1349...), same audio track (social/heygen/audio/dr01-voice.mp3)
 WORDS=f'{_R}/heygen/words/dr01v2-contractor-promos.json'  # same audio, same timings
 
@@ -60,5 +60,6 @@ SLIDES=[
  (checklist(False,False), "שתי", "תשלחו", 850, [("מתי", checklist(True,False)), ("ומה", checklist(True,True))], -1.0),
 ]
 
-# camera: hard cuts. A = main angle (~75%), B = second angle (~25%). Close-ups only where no slide is on screen.
-CAM=[(0,1.12,'A'), ("אז",1.0,'B'), ("ההגבלות",1.0,'A'), ("ופה",1.0,'B'), ("הוא",1.18,'A'), ("ובמסירה",1.0,'A'), ("תשלחו",1.15,'A')]
+# camera: hard cuts. A = main angle (~78%): every punchline and emphasis. B = side angle (~22%): set-up lines only.
+CAM=[(0,1.12,'A'), ("אז",1.0,'B'), ("משהו",1.14,'A'), ("ההגבלות",1.0,'B'), ("צפויות",1.0,'A'),
+     ("ופה",1.2,'A'), ("ובמסירה",1.0,'B'), ("בריבית",1.15,'A'), ("אז#3",1.0,'A'), ("תשלחו",1.15,'A')]
