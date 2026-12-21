@@ -40,12 +40,6 @@ jobs:
             echo "downloading $name"
             if curl -fsSL --retry 3 -o "$out.part" "$url"; then
               mv "$out.part" "$out"
-              # GitHub rejects files over 100MB: re-encode big renders
-              if [ "$(stat -c%s "$out")" -gt 90000000 ]; then
-                command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-                ffmpeg -y -loglevel error -i "$out" -c:v libx264 -preset veryfast -crf 20 -c:a aac -b:a 160k -movflags +faststart "$out.small.mp4"
-                mv "$out.small.mp4" "$out"
-              fi
               ls -la "$out"
             else
               echo "::warning::failed to download $name (link may have expired)"
