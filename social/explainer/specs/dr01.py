@@ -1,7 +1,7 @@
 # דקה רלוונטית 01: המגבלות על מבצעי הקבלנים נשארות עד סוף 2027 (טיוטת בנק ישראל, 13.12.2026)
 import os
 _R=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
-RAW=f'{_R}/heygen/raw/dr01v2-contractor-promos.mp4'
+RAW=next((p for p in (f'{_R}/heygen/raw/dr01v2-contractor-promos.mp4','/tmp/raw/dr01v2-contractor-promos.mp4') if os.path.exists(p)), None)  # full quality lives in the heygen-raw release
 WORDS=f'{_R}/heygen/words/dr01v2-contractor-promos.json'
 
 SCRIPT="""קונים דירה מקבלן, במבצע עשרים שמונים?
