@@ -81,3 +81,4 @@ dk77-40-years
 dk78-forecasts
 dk80-year-headlines
 dr01-contractor-promos
+dr01v2-contractor-promos

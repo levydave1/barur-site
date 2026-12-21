@@ -46,10 +46,10 @@ jobs:
               # "heygen-raw" release (download: gh release download heygen-raw -p <name>.mp4); only the audio is
               # committed, for transcription.
               if [ "$(stat -c%s "$out")" -gt 95000000 ]; then
-                gh release view heygen-raw >/dev/null 2>&1 || gh release create heygen-raw --title "HeyGen raw renders" --notes "Full-quality avatar renders too big for the repo."
-                gh release upload heygen-raw "$out" --clobber
+                gh release view heygen-raw >/dev/null 2>&1 || gh release create heygen-raw --title "HeyGen raw renders" --notes "Full-quality avatar renders too big for the repo." < /dev/null
+                gh release upload heygen-raw "$out" --clobber < /dev/null
                 command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
-                ffmpeg -y -loglevel error -i "$out" -vn -c:a aac -b:a 128k "social/heygen/raw/${name}.m4a"
+                ffmpeg -nostdin -y -loglevel error -i "$out" -vn -c:a aac -b:a 128k "social/heygen/raw/${name}.m4a"
                 rm "$out"
                 echo "$name: release asset + audio"
                 continue
