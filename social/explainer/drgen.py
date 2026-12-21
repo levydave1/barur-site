@@ -57,7 +57,7 @@ def cap_html(text,lit,style,top):
     def rep(m): return f'<span style="background:{HL if lit else NAVY};color:{NAVY if lit else "#fff"};padding:0 8px;margin:0 -4px">{m.group(1)}</span>'
     body=re.sub(r'\*(.+?)\*',rep,text).replace('\n','<br>')
     fs=76 if style=='hook' else 58
-    return f'<div id="el" style="position:absolute;right:{SAFE_R}px;left:{SAFE_L}px;top:{top}px;text-align:center;font-weight:700;font-size:{fs}px;line-height:1.62"><span class="mk" style="background:{NAVY};color:#fff;padding:6px 20px">{body}</span></div>'
+    return f'<div id="el" style="position:absolute;right:{SAFE_R}px;left:{SAFE_L}px;top:{top}px;text-align:center;font-weight:700;font-size:{fs}px;line-height:1.62;text-wrap:balance"><span class="mk" style="background:{NAVY};color:#fff;padding:6px 20px">{body}</span></div>'
 
 def shoot(page,inner,path):
     page.set_content(f'<html><head><style>{CSS}</style></head><body>{inner}</body></html>')
@@ -75,7 +75,7 @@ def build(spec,out):
     with sync_playwright() as p:
         b=p.chromium.launch(); page=b.new_page(viewport={'width':W,'height':H})
         logo=f'{ROOT}/assets/img/logo-horizontal-white.svg'
-        xy=shoot(page,f'<div id="el" style="position:absolute;top:312px;right:{SAFE_R}px;display:flex;flex-direction:column;align-items:flex-start;gap:8px"><img src="file://{logo}" style="height:68px;filter:drop-shadow(0 2px 10px rgba(10,30,51,.6))"><span style="font-size:22px;font-weight:500;color:#fff;background:rgba(15,42,71,.8);padding:2px 12px">נוצר באמצעות AI</span></div>',f'{tmp}/logo.png')
+        xy=shoot(page,f'<div id="el" style="position:absolute;top:300px;left:{SAFE_L}px;display:flex;flex-direction:column;align-items:flex-end;gap:8px"><img src="data:image/svg+xml;base64,{__import__('base64').b64encode(open(logo,'rb').read()).decode()}" style="height:68px;filter:drop-shadow(0 2px 10px rgba(10,30,51,.6))"><span style="font-size:22px;font-weight:500;color:#fff;background:rgba(15,42,71,.8);padding:2px 12px">נוצר באמצעות AI</span></div>',f'{tmp}/logo.png')
         layers.append((f'{tmp}/logo.png',*xy,0,dur,None))
         # slides
         active=[]

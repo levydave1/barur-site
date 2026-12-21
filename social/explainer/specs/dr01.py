@@ -49,8 +49,8 @@ STAT=(f'<div class="paper" style="padding:28px 36px 56px">{head("משרד האו
 def box(on): return (f'<span style="flex:none;width:44px;height:44px;border:4px solid {N};border-radius:6px;box-sizing:border-box;margin-top:8px;display:flex;align-items:center;justify-content:center;'
                      f'color:{TQ};font-size:46px;font-weight:700;line-height:1">{"✓" if on else ""}</span>')
 def checklist(a,b): return (f'<div class="paper" style="padding:28px 36px 56px"><div style="font-weight:700;font-size:44px;border-bottom:4px solid {N};padding-bottom:16px">לפני שחותמים על דירה מקבלן</div>'
-                            f'<div style="display:flex;gap:20px;align-items:flex-start;margin-top:24px">{box(a)}<span style="font-weight:600;font-size:40px;line-height:1.4">מתי בדיוק משלמים את רוב הסכום?</span></div>'
-                            f'<div style="display:flex;gap:20px;align-items:flex-start;margin-top:16px">{box(b)}<span style="font-weight:600;font-size:40px;line-height:1.4">מה קורה אם הריבית אז תהיה גבוהה יותר?</span></div></div>')
+                            f'<div style="display:flex;gap:20px;align-items:flex-start;margin-top:24px">{box(a)}<span style="font-weight:600;font-size:38px;line-height:1.4;text-wrap:balance">מתי בדיוק משלמים את רוב הסכום?</span></div>'
+                            f'<div style="display:flex;gap:20px;align-items:flex-start;margin-top:16px">{box(b)}<span style="font-weight:600;font-size:38px;line-height:1.4;text-wrap:balance">מה קורה אם הריבית אז תהיה גבוהה יותר?</span></div></div>')
 
 # (html, start, end, top, [(anchor, variant_html)], rotation)
 SLIDES=[
