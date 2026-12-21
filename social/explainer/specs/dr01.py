@@ -1,8 +1,9 @@
 # דקה רלוונטית 01: המגבלות על מבצעי הקבלנים נשארות עד סוף 2027 (טיוטת בנק ישראל, 13.12.2026)
 import os
 _R=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
-RAW=next((p for p in (f'{_R}/heygen/raw/dr01v2-contractor-promos.mp4','/tmp/raw/dr01v2-contractor-promos.mp4') if os.path.exists(p)), None)  # full quality lives in the heygen-raw release
-WORDS=f'{_R}/heygen/words/dr01v2-contractor-promos.json'
+RAW='/tmp/raw/dr01a.mp4'   # angle A (main look e56d3f4e...), full quality from the heygen-raw release
+RAW_B='/tmp/raw/dr01b.mp4' # angle B (look 1f8f1349...), same audio track (social/heygen/audio/dr01-voice.mp3)
+WORDS=f'{_R}/heygen/words/dr01v2-contractor-promos.json'  # same audio, same timings
 
 SCRIPT="""קונים דירה מקבלן, במבצע עשרים שמונים?
 אז לפני כמה ימים, בנק ישראל פרסם משהו שנוגע ישירות לכסף שלכם.
@@ -59,5 +60,5 @@ SLIDES=[
  (checklist(False,False), "שתי", "תשלחו", 850, [("מתי", checklist(True,False)), ("ומה", checklist(True,True))], -1.0),
 ]
 
-# camera: same take, hard cuts between wide (1.0) and close-up. Close-ups only where no slide is on screen.
-CAM=[(0,1.16), ("אז",1.0), ("ופה",1.22), ("ובמסירה",1.0), ("תשלחו",1.18)]
+# camera: hard cuts. A = main angle (~75%), B = second angle (~25%). Close-ups only where no slide is on screen.
+CAM=[(0,1.12,'A'), ("אז",1.0,'B'), ("ההגבלות",1.0,'A'), ("ופה",1.0,'B'), ("הוא",1.18,'A'), ("ובמסירה",1.0,'A'), ("תשלחו",1.15,'A')]

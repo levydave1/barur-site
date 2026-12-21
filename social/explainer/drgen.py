@@ -110,15 +110,31 @@ def build(spec,out):
     args=['ffmpeg','-y','-loglevel','error','-i',spec.RAW]
     fc=[]; last='0:v'
     cam=getattr(spec,'CAM',[])
+    rawb=getattr(spec,'RAW_B',None)
+    if rawb: args+=['-i',rawb]
+    nin=2 if rawb else 1
     if cam:
-        pts=[(max(0,t.at(a)-0.04),z) for a,z in cam]
-        zexpr='1'
-        for s0,z in reversed(pts): zexpr=f'if(gte(t,{s0:.3f}),{z},{zexpr})'
+        # CAM: [(anchor, zoom, 'A'|'B')] hard cuts. B = second camera angle lip-synced to the same audio.
+        pts=[(max(0,t.at(c[0])-0.04),c[1],(c[2] if len(c)>2 else 'A')) for c in cam]
+        def zx(src):
+            e='1'
+            for s0,z,sr in reversed(pts):
+                if sr==src: e=f'if(gte(t,{s0:.3f}),{z},{e})'
+            return e
         fy=getattr(spec,'CAM_FOCUS_Y',0.22)
-        fc.append(f"[0:v]scale=w='trunc({W}*{zexpr}/2)*2':h='trunc({H}*{zexpr}/2)*2':eval=frame:flags=lanczos,crop={W}:{H}:(iw-{W})/2:(ih-{H})*{fy}[cam]"); last='cam'
+        def zoomed(i,src,lab): return f"[{i}:v]scale=w='trunc({W}*{zx(src)}/2)*2':h='trunc({H}*{zx(src)}/2)*2':eval=frame:flags=lanczos,crop={W}:{H}:(iw-{W})/2:(ih-{H})*{fy}[{lab}]"
+        fc.append(zoomed(0,'A','ca')); last='ca'
+        if rawb:
+            fc.append(zoomed(1,'B','cb'))
+            win=[]
+            for k,(s0,z,sr) in enumerate(pts):
+                if sr=='B':
+                    e=pts[k+1][0] if k+1<len(pts) else dur
+                    win.append(f'between(t,{s0:.3f},{e:.3f})')
+            fc.append(f"[ca][cb]overlay=0:0:enable='{'+'.join(win)}'[cam]"); last='cam'
     for k,(png,x,y,s0,s1,anim) in enumerate(layers):
         args+=['-loop','1','-t',f'{dur:.3f}','-i',png]
-        n=k+1
+        n=k+nin
         if anim=='drop':
             fc.append(f'[{n}:v]format=rgba,fade=in:st={s0:.3f}:d=0.3:alpha=1,fade=out:st={max(s0,s1-0.25):.3f}:d=0.25:alpha=1[l{n}]')
             ye=f"{y}-50*max(0\\,1-(t-{s0:.3f})/0.3)"
