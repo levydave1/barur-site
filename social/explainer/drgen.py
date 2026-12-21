@@ -1,6 +1,6 @@
 """דקה רלוונטית renderer (21.12.2026).
 Usage: python3 -I drgen.py <spec_module> [out.mp4]   (PREVIEW=1 renders stills only)
-Look: full-frame avatar; site logo + "נוצר באמצעות AI" top right; captions as navy marker lines with one
+Look: full-frame avatar; site logo top left; captions as navy marker lines with one
 turquoise-highlighted phrase that lights up when it is spoken; paper "clipping" slides (torn edge, slight tilt)
 that drop in. Everything stays inside x 60..924, y 300..1520 (TikTok/Reels UI + 4:5 feed crop).
 Spec: RAW, WORDS, SCRIPT (exact TTS text), CAPS [(text with *hl*, start_anchor, hl_anchor|None, style)],
@@ -75,7 +75,7 @@ def build(spec,out):
     with sync_playwright() as p:
         b=p.chromium.launch(); page=b.new_page(viewport={'width':W,'height':H})
         logo=f'{ROOT}/assets/img/logo-horizontal-white.svg'
-        xy=shoot(page,f'<div id="el" style="position:absolute;top:300px;left:{SAFE_L}px;display:flex;flex-direction:column;align-items:flex-end;gap:8px"><img src="data:image/svg+xml;base64,{__import__('base64').b64encode(open(logo,'rb').read()).decode()}" style="height:68px;filter:drop-shadow(0 2px 10px rgba(10,30,51,.6))"><span style="font-size:22px;font-weight:500;color:#fff;background:rgba(15,42,71,.8);padding:2px 12px">נוצר באמצעות AI</span></div>',f'{tmp}/logo.png')
+        xy=shoot(page,f'<div id="el" style="position:absolute;top:300px;left:{SAFE_L}px;display:flex;flex-direction:column;align-items:flex-end;gap:8px"><img src="data:image/svg+xml;base64,{__import__('base64').b64encode(open(logo,'rb').read()).decode()}" style="height:68px;filter:drop-shadow(0 2px 10px rgba(10,30,51,.6))"></div>',f'{tmp}/logo.png')
         layers.append((f'{tmp}/logo.png',*xy,0,dur,None))
         # slides
         active=[]
@@ -109,6 +109,13 @@ def build(spec,out):
         b.close()
     args=['ffmpeg','-y','-loglevel','error','-i',spec.RAW]
     fc=[]; last='0:v'
+    cam=getattr(spec,'CAM',[])
+    if cam:
+        pts=[(max(0,t.at(a)-0.04),z) for a,z in cam]
+        zexpr='1'
+        for s0,z in reversed(pts): zexpr=f'if(gte(t,{s0:.3f}),{z},{zexpr})'
+        fy=getattr(spec,'CAM_FOCUS_Y',0.22)
+        fc.append(f"[0:v]scale=w='trunc({W}*{zexpr}/2)*2':h='trunc({H}*{zexpr}/2)*2':eval=frame:flags=lanczos,crop={W}:{H}:(iw-{W})/2:(ih-{H})*{fy}[cam]"); last='cam'
     for k,(png,x,y,s0,s1,anim) in enumerate(layers):
         args+=['-loop','1','-t',f'{dur:.3f}','-i',png]
         n=k+1
@@ -120,7 +127,7 @@ def build(spec,out):
         else:
             fc.append(f'[{n}:v]format=rgba[l{n}]'); ye=str(y)
         fc.append(f"[{last}][l{n}]overlay=x={x}:y='{ye}':enable='between(t,{s0:.3f},{s1:.3f})':eval=frame[v{n}]"); last=f'v{n}'
-    args+=['-filter_complex',';'.join(fc),'-map',f'[{last}]','-map','0:a','-c:v','libx264','-preset','veryfast','-crf','20','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out]
+    args+=['-filter_complex',';'.join(fc),'-map',f'[{last}]','-map','0:a','-c:v','libx264','-crf','16','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out]
     subprocess.run(args,check=True); print('wrote',out)
 
 if __name__=='__main__':

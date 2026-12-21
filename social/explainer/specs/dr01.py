@@ -1,8 +1,8 @@
 # דקה רלוונטית 01: המגבלות על מבצעי הקבלנים נשארות עד סוף 2027 (טיוטת בנק ישראל, 13.12.2026)
 import os
 _R=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
-RAW=f'{_R}/heygen/raw/dr01-contractor-promos.mp4'
-WORDS=f'{_R}/heygen/words/dr01-contractor-promos.json'
+RAW=f'{_R}/heygen/raw/dr01v2-contractor-promos.mp4'
+WORDS=f'{_R}/heygen/words/dr01v2-contractor-promos.json'
 
 SCRIPT="""קונים דירה מקבלן, במבצע עשרים שמונים?
 אז לפני כמה ימים, בנק ישראל פרסם משהו שנוגע ישירות לכסף שלכם.
@@ -58,3 +58,6 @@ SLIDES=[
  (STAT, "בספטמבר", "ופה", 860, [], 1.2),
  (checklist(False,False), "שתי", "תשלחו", 850, [("מתי", checklist(True,False)), ("ומה", checklist(True,True))], -1.0),
 ]
+
+# camera: same take, hard cuts between wide (1.0) and close-up. Close-ups only where no slide is on screen.
+CAM=[(0,1.16), ("אז",1.0), ("ופה",1.22), ("ובמסירה",1.0), ("תשלחו",1.18)]
