@@ -54,7 +54,7 @@ html,body{{margin:0;background:transparent}} body{{width:{W}px;height:{H}px;posi
 .hl{{background:linear-gradient(176deg,transparent 14%,{HL} 14%,{HL} 92%,transparent 92%);padding:0 8px}}'''
 
 def cap_html(text,lit,style,top):
-    def rep(m): return f'<span style="background:{HL if lit else NAVY};color:{NAVY if lit else "#fff"};padding:0 8px;margin:0 -4px;white-space:nowrap">{m.group(1)}</span>'
+    def rep(m): return f'<span style="background:{HL if lit else NAVY};color:{NAVY if lit else "#fff"};padding:0 8px;margin:0 -4px;{"white-space:nowrap" if len(m.group(1))<=12 else ""}">{m.group(1)}</span>'
     body=re.sub(r'\*(.+?)\*',rep,text).replace('\n','<br>')
     fs=76 if style=='hook' else 58
     return f'<div id="el" style="position:absolute;right:{SAFE_R}px;left:{SAFE_L}px;top:{top}px;text-align:center;font-weight:700;font-size:{fs}px;line-height:1.62;text-wrap:balance"><span class="mk" style="background:{NAVY};color:#fff;padding:6px 20px">{body}</span></div>'
