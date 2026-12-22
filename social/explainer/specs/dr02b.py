@@ -58,7 +58,7 @@ def check(on): return (f'<div class="paper" style="padding:28px 36px 56px"><div 
 # (html, start, end, top, [(anchor, variant_html)], rotation)
 SLIDES=[
  (CPI, "מדד", "אבל", 860, [], -1.4),
- (YEAR, "בשנה", "והחלק", 860, [], 1.2),
+ (YEAR, "בשנה", "הבנקים", 860, [], 1.2),
  (RATE, "בארבעה", "המדד#2", 840, [], -1.0),
  (check(False), "תבדקו", "אני", 880, [("גם", check(True))], 1.0),
 ]
