@@ -1,8 +1,8 @@
 # דקה רלוונטית 01, גרסה חדשה (22.12): טקסט מעודכן של דוד, אווטארים ca3506b9 / bcfe3115
 import os
 _R=os.path.abspath(os.path.join(os.path.dirname(__file__),'..','..'))
-RAW='/tmp/raw/dr01n-front.mp4'
-RAW_B='/tmp/raw/dr01n-side.mp4'
+RAW='/tmp/raw/dr01n-a.mp4'      # A = front, look bcfe3115
+RAW_B='/tmp/raw/dr01n-front.mp4' # B = side, look ca3506b9 (file name is historical: it turned out to be the side angle)
 WORDS=f'{_R}/heygen/words/dr01n-front.json'
 
 SCRIPT="""קניתם דירה מקבלן, במבצע עשרים שמונים?
