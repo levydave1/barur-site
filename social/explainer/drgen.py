@@ -144,7 +144,15 @@ def build(spec,out):
             fc.append(f'[{n}:v]format=rgba[l{n}]'); ye=str(y)
         fc.append(f"[{last}][l{n}]overlay=x={x}:y='{ye}':enable='between(t,{s0:.3f},{s1:.3f})':eval=frame[v{n}]"); last=f'v{n}'
     args+=['-filter_complex',';'.join(fc),'-map',f'[{last}]','-map','0:a','-c:v','libx264','-crf','16','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',out]
-    subprocess.run(args,check=True); print('wrote',out)
+    sp=float(getattr(spec,'SPEED',1.15))   # David, 22.12.2026: final videos at 1.15x (picture + sound together, pauses kept)
+    if abs(sp-1)>1e-3:
+        base=out[:-4]+'.x1.mp4'; args[-1]=base
+        subprocess.run(args,check=True)
+        subprocess.run(['ffmpeg','-nostdin','-y','-loglevel','error','-i',base,'-filter_complex',f'[0:v]setpts=PTS/{sp}[v];[0:a]atempo={sp}[a]',
+                        '-map','[v]','-map','[a]','-c:v','libx264','-crf','16','-preset','medium','-pix_fmt','yuv420p','-r','30','-c:a','aac','-b:a','160k','-movflags','+faststart',out],check=True)
+    else:
+        subprocess.run(args,check=True)
+    print('wrote',out)
 
 if __name__=='__main__':
     spec=importlib.import_module(sys.argv[1]); spec.NAME=sys.argv[1]
