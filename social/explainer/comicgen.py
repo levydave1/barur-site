@@ -124,7 +124,7 @@ def main():
     SL = getattr(S, 'SLIDE', None)
     if SL:
         def slide(n):
-            rows = ''.join(f"""<div style="display:flex;align-items:center;gap:24px;margin-top:22px;opacity:{1 if i < n else 0}">
+            rows = ''.join(f"""<div style="display:flex;align-items:center;gap:24px;margin-top:22px;display:{'flex' if i < n else 'none'}">
  <div style="font-family:K;font-size:110px;line-height:.8;color:#111;background:{'#FFD23F' if i % 2 == 0 else '#5FC4B2'};border:6px solid #111;width:110px;text-align:center;padding-bottom:10px">{i+1}</div>
  <div style="font-size:56px;font-weight:700;color:#111">{txt}</div></div>""" for i, (txt, _) in enumerate(SL['items']))
             return f"""<div class="paper" style="position:absolute;top:{SL.get('y',900)}px;right:80px;left:96px;padding:34px 48px 40px;border:9px solid #111;transform:rotate(-1.5deg);box-shadow:16px 16px 0 #111">
@@ -137,15 +137,18 @@ def main():
 
     caps = S.CAPS
     for i, (html, a) in enumerate(caps):
-        st = t.at(a); en = t.at(caps[i+1][1]) if i+1 < len(caps) else dur
+        st = t.at(a); en = t.at(caps[i+1][1]) if i+1 < len(caps) else t.at(S.CTA['at'])
         y = S.CAP_Y_SLIDE if (SL and t.at(SL['at']) <= st < t.at(SL['until'])) else S.CAP_Y
+        if not html: continue
         spans = ''.join(f"<span>{ln}</span>" for ln in html.split('\n'))
         items.append((f'c{i}', f'<div class="cap" style="top:{y}px">{spans}</div>'))
         ov.append((f'c{i}', st, en, 0))
 
     C = S.CTA
     items.append(('cta', f"""<div class="bubble" style="right:110px;left:180px;top:{C.get('y',1010)}px;border-radius:70px;text-align:center">
- <div class="q" style="font-size:70px">{C['html']}</div></div>"""))
+ <div class="q" style="font-size:70px">{C['html']}</div></div>
+<svg width="1080" height="1920" style="position:absolute;top:0;left:0"><path d="M640 {C.get('y',1010)+12} L600 {C.get('y',1010)-110} L740 {C.get('y',1010)+12} Z" fill="#fff" stroke="#111" stroke-width="9" stroke-linejoin="round"/>
+<path d="M630 {C.get('y',1010)+20} L752 {C.get('y',1010)+20}" stroke="#fff" stroke-width="14"/></svg>"""))
     ov.append(('cta', t.at(C['at']), dur, 0.12))
 
     asyncio.run(shots(items, tmp))
@@ -154,10 +157,10 @@ def main():
     shift = H.get('shift', 650)
     zs = [(t.at(a), f) for a, f in S.ZOOM]
     zexpr = '1'
-    for st, f in reversed(zs): zexpr = f"if(gte(t,{st:.3f}),{f},{zexpr})"
+    for st, f in zs: zexpr = f"if(gte(t,{st:.3f}),{f},{zexpr})"
     inputs = ['-i', S.RAW]
     fc = [f"[0:v]split=2[va][vb]",
-          f"[va]scale=1080:1920,pad=1080:{1920+shift}:0:{shift}:color=#222,crop=1080:1920:0:0[vh]",
+          f"[va]scale=1080:1920,pad=1080:{1920+shift}:0:{shift}:color=0x222222,crop=1080:1920:0:0[vh]",
           f"[vb]scale=w='trunc(1080*{zexpr}/2)*2':h='trunc(1920*{zexpr}/2)*2':eval=frame:flags=lanczos,crop=1080:1920:(iw-1080)/2:(ih-1920)*0.30[vz]",
           f"[vz][vh]overlay=0:0:enable='lt(t,{h_end:.3f})'[v0]"]
     last = 'v0'
@@ -167,7 +170,7 @@ def main():
         src = f"[{idx}:v]format=rgba" + (f",fade=in:st={a:.3f}:d={fi}:alpha=1" if fi else '') + f"[o{k}]"
         fc.append(src)
         fc.append(f"[{last}][o{k}]overlay=0:0:enable='between(t,{a:.3f},{b:.3f})'[w{k}]"); last = f'w{k}'
-    cmd = ['ffmpeg', '-nostdin', '-y', '-loglevel', 'error', *inputs, '-filter_complex', ';'.join(fc),
+    cmd = ['ffmpeg', '-nostdin', '-y', '-loglevel', 'warning', *inputs, '-filter_complex', ';'.join(fc),
            '-map', f'[{last}]', '-map', '0:a', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium',
            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out]
     subprocess.run(cmd, check=True)
