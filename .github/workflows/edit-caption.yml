@@ -1,0 +1,27 @@
+name: Edit Facebook caption
+
+on:
+  workflow_dispatch:
+    inputs:
+      post_id:
+        description: 'Facebook video or post id'
+        required: true
+      post_key:
+        description: 'id of the entry in social/posts.json whose text to use'
+        required: true
+
+jobs:
+  edit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - name: Edit caption
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          POST_ID: ${{ inputs.post_id }}
+          POST_KEY: ${{ inputs.post_key }}
+        run: python scripts/edit_caption.py
