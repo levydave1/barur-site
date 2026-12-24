@@ -92,7 +92,7 @@ def main():
     logo = b64(f"{HERE}/banner/logo.png", 'image/png')
     items = []; ov = []  # ov: (png, start, end, fade_in)
 
-    H = S.HOOK; h_end = t.at(H['until'])
+    H = S.HOOK; h_end = t.at(H['until']); h_from = t.at(H['from']) if H.get('from') else 0.0
     items.append(('hook', f"""
 <div class="paper" style="position:absolute;left:0;right:0;top:0;height:1060px;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)"></div>
 <svg width="1080" height="1060" style="position:absolute;top:0;left:0"><line x1="0" y1="1060" x2="1080" y2="933" stroke="#111" stroke-width="16"/></svg>
@@ -103,10 +103,11 @@ def main():
 <svg width="1080" height="1920" style="position:absolute;top:0;left:0">
   <path d="M330 {H.get('tail_y',868)} L300 1010 L440 {H.get('tail_y',868)+4} Z" fill="#fff" stroke="#111" stroke-width="9" stroke-linejoin="round"/>
   <path d="M318 {H.get('tail_y',868)-8} L455 {H.get('tail_y',868)-8}" stroke="#fff" stroke-width="14"/></svg>"""))
-    ov.append(('hook', 0, h_end, 0))
+    ov.append(('hook', h_from, h_end, 'slide'))
     # persistent small logo + tag after hook
     items.append(('brand', f"""<img src="{logo}" style="position:absolute;left:20px;top:260px;width:269px">
 <div class="tag" style="top:318px;left:300px;font-size:46px;padding:0 18px 4px;border-width:5px;box-shadow:5px 5px 0 #111;transform:rotate(-2deg)">שאלתם</div>"""))
+    if h_from > 0.05: ov.append(('brand', 0, h_from, 0))
     ov.append(('brand', h_end, dur, 0.2))
 
     V = getattr(S, 'VERDICT', None)
@@ -121,29 +122,35 @@ def main():
 <div style="position:absolute;top:{cy-105}px;left:0;right:0;text-align:center;transform:rotate(-6deg);font-family:K;font-size:190px;line-height:1;color:#E63B2E;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:10px 10px 0 #111">{V['text']}</div>"""))
         ov.append(('verdict', t.at(V['at']), t.at(V['until']), 0.08))
 
-    SL = getattr(S, 'SLIDE', None)
-    if SL:
+    SLS = getattr(S, 'SLIDES', None) or ([S.SLIDE] if getattr(S, 'SLIDE', None) else [])
+    for si, SL in enumerate(SLS):
         def slide(n):
             rows = ''.join(f"""<div style="display:flex;align-items:center;gap:24px;margin-top:22px;display:{'flex' if i < n else 'none'}">
- <div style="font-family:K;font-size:110px;line-height:.8;color:#111;background:{'#FFD23F' if i % 2 == 0 else '#5FC4B2'};border:6px solid #111;width:110px;text-align:center;padding-bottom:10px">{i+1}</div>
+ <div style="font-family:K;font-size:{SL.get('badge_size',110)}px;line-height:.8;color:#111;background:{'#FFD23F' if i % 2 == 0 else '#5FC4B2'};border:6px solid #111;min-width:110px;text-align:center;padding:0 12px 10px">{(SL.get('badges') or [str(k+1) for k in range(9)])[i]}</div>
  <div style="font-size:56px;font-weight:700;color:#111">{txt}</div></div>""" for i, (txt, _) in enumerate(SL['items']))
             return f"""<div class="paper" style="position:absolute;top:{SL.get('y',900)}px;right:80px;left:96px;padding:34px 48px 40px;border:9px solid #111;transform:rotate(-1.5deg);box-shadow:16px 16px 0 #111">
  <div style="font-family:K;font-size:96px;line-height:1;color:#0F2A47">{SL['title']}</div><div style="height:8px;background:#111;margin:18px 0 6px"></div>{rows}</div>"""
         s0, s1 = t.at(SL['at']), t.at(SL['until'])
         marks = [s0] + [t.at(a) for _, a in SL['items']] + [s1]
         for n in range(len(SL['items'])+1):
-            items.append((f'slide{n}', slide(n)))
-            ov.append((f'slide{n}', marks[n], marks[n+1], 0.15 if n == 0 else 0))
+            items.append((f's{si}_{n}', slide(n)))
+            ov.append((f's{si}_{n}', marks[n], marks[n+1], 0.15 if n == 0 else 0))
 
     caps = S.CAPS
     for i, (html, a) in enumerate(caps):
         st = t.at(a); en = t.at(caps[i+1][1]) if i+1 < len(caps) else t.at(S.CTA['at'])
-        y = S.CAP_Y_SLIDE if (SL and t.at(SL['at']) <= st < t.at(SL['until'])) else S.CAP_Y
+        y = S.CAP_Y_SLIDE if any(t.at(x['at']) <= st < t.at(x['until']) for x in SLS) else S.CAP_Y
         if not html: continue
-        spans = ''.join(f"<span>{ln}</span>" for ln in html.split('\n'))
+        spans = ''.join((f"<span style='font-size:92px;padding:6px 34px 12px'>{ln[1:]}</span>" if ln.startswith('!') else f"<span>{ln}</span>") for ln in html.split('\n'))
         items.append((f'c{i}', f'<div class="cap" style="top:{y}px">{spans}</div>'))
         ov.append((f'c{i}', st, en, 0))
 
+    ST = getattr(S, 'STAMP', None)
+    if ST:
+        items.append(('stamp', f"""<div style="position:absolute;top:{ST.get('y',1080)}px;left:0;right:0;display:flex;justify-content:center">
+ <div style="background:#fff;border:12px solid #111;border-radius:28px;padding:34px 60px;transform:rotate(-8deg);box-shadow:16px 16px 0 #111">
+ <img src="{logo}" style="width:420px;display:block;filter:brightness(0) saturate(100%) invert(13%) sepia(36%) saturate(1600%) hue-rotate(186deg)"></div></div>"""))
+        ov.append(('stamp', t.at(ST['at']), t.at(ST['until']), 'pop'))
     C = S.CTA
     items.append(('cta', f"""<div class="bubble" style="right:110px;left:180px;top:{C.get('y',1010)}px;border-radius:70px;text-align:center">
  <div class="q" style="font-size:70px">{C['html']}</div></div>
@@ -160,16 +167,23 @@ def main():
     for st, f in zs: zexpr = f"if(gte(t,{st:.3f}),{f},{zexpr})"
     inputs = ['-i', S.RAW]
     fc = [f"[0:v]split=2[va][vb]",
-          f"[va]scale=1080:1920,pad=1080:{1920+shift}:0:{shift}:color=0x222222,crop=1080:1920:0:0[vh]",
+          f"[va]scale=1080:1920,pad=1080:{1920+shift}:0:{shift}:color=0x222222,crop=1080:1920:0:'{shift}-{shift}*min(1\\,max(0\\,(t-{h_from:.3f})/0.3))'[vh]",
           f"[vb]scale=w='trunc(1080*{zexpr}/2)*2':h='trunc(1920*{zexpr}/2)*2':eval=frame:flags=lanczos,crop=1080:1920:(iw-1080)/2:(ih-1920)*0.30[vz]",
-          f"[vz][vh]overlay=0:0:enable='lt(t,{h_end:.3f})'[v0]"]
+          f"[vz][vh]overlay=0:0:enable='between(t,{h_from:.3f},{h_end:.3f})'[v0]"]
     last = 'v0'
     for k, (png, a, b, fi) in enumerate(ov):
         inputs += ['-loop', '1', '-t', f'{dur:.3f}', '-i', f'{tmp}/{png}.png']
         idx = k + 1
-        src = f"[{idx}:v]format=rgba" + (f",fade=in:st={a:.3f}:d={fi}:alpha=1" if fi else '') + f"[o{k}]"
-        fc.append(src)
-        fc.append(f"[{last}][o{k}]overlay=0:0:enable='between(t,{a:.3f},{b:.3f})'[w{k}]"); last = f'w{k}'
+        if fi == 'slide':
+            fc.append(f"[{idx}:v]format=rgba[o{k}]")
+            fc.append(f"[{last}][o{k}]overlay=0:'-1100*max(0\\,1-(t-{a:.3f})/0.3)':enable='between(t,{a:.3f},{b:.3f})'[w{k}]")
+        elif fi == 'pop':
+            fc.append(f"[{idx}:v]format=rgba,fade=in:st={a:.3f}:d=0.06:alpha=1,scale=w='1080*(1+0.35*max(0\\,1-(t-{a:.3f})/0.18))':h='1920*(1+0.35*max(0\\,1-(t-{a:.3f})/0.18))':eval=frame[o{k}]")
+            fc.append(f"[{last}][o{k}]overlay='(W-w)/2':'(H-h)/2':enable='between(t,{a:.3f},{b:.3f})'[w{k}]")
+        else:
+            fc.append(f"[{idx}:v]format=rgba" + (f",fade=in:st={a:.3f}:d={fi}:alpha=1" if fi else '') + f"[o{k}]")
+            fc.append(f"[{last}][o{k}]overlay=0:0:enable='between(t,{a:.3f},{b:.3f})'[w{k}]")
+        last = f'w{k}'
     cmd = ['ffmpeg', '-nostdin', '-y', '-loglevel', 'warning', *inputs, '-filter_complex', ';'.join(fc),
            '-map', f'[{last}]', '-map', '0:a', '-c:v', 'libx264', '-crf', '16', '-preset', 'medium',
            '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out]
