@@ -52,10 +52,15 @@ def css():
     k = b64(f"{HERE}/banner/karantina.woff2", 'font/woff2')
     p7 = b64(f"{FONTS}/plex-he-700.woff2", 'font/woff2')
     p5 = b64(f"{FONTS}/plex-he-500.woff2", 'font/woff2')
+    l7 = b64(f"{FONTS}/plex-la-700.woff2", 'font/woff2')
     return f"""
 @font-face{{font-family:K;src:url({k});font-weight:700}}
-@font-face{{font-family:P;src:url({p7});font-weight:700}}
-@font-face{{font-family:P;src:url({p5});font-weight:500}}
+@font-face{{font-family:P;src:url({p7});font-weight:700;unicode-range:U+0590-05FF}}
+@font-face{{font-family:P;src:url({l7});font-weight:700}}
+@font-face{{font-family:K2;src:url({k});font-weight:700;unicode-range:U+0590-05FF}}
+@font-face{{font-family:K2;src:url({l7});font-weight:700}}
+@font-face{{font-family:P;src:url({p5});font-weight:500;unicode-range:U+0590-05FF}}
+@font-face{{font-family:P;src:url({l7});font-weight:500}}
 html,body{{margin:0;width:1080px;height:1920px;background:transparent;direction:rtl;font-family:P;overflow:hidden}}
 *{{box-sizing:border-box}}
 .paper{{background:#F5F3EE;background-image:radial-gradient(rgba(15,42,71,.16) 3.2px,transparent 3.6px);background-size:22px 22px}}
@@ -119,17 +124,17 @@ def main():
  <line x1="540" y1="{cy}" x2="-60" y2="{cy+340}" stroke-width="8"/><line x1="540" y1="{cy}" x2="1140" y2="{cy+360}" stroke-width="8"/></g>
  <polygon transform="translate(540 {cy}) rotate(-6) scale(.92)" fill="#FFD23F" stroke="#111" stroke-width="12" stroke-linejoin="round"
  points="0,-300 70,-190 200,-260 175,-120 330,-110 220,-10 340,90 190,110 230,250 90,170 20,300 -50,175 -190,250 -165,110 -330,100 -215,0 -320,-120 -170,-125 -200,-265 -70,-185"/></svg>
-<div style="position:absolute;top:{cy-105}px;left:0;right:0;text-align:center;transform:rotate(-6deg);font-family:K;font-size:190px;line-height:1;color:#E63B2E;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:10px 10px 0 #111">{V['text']}</div>"""))
+<div style="position:absolute;top:{cy-105}px;left:0;right:0;text-align:center;transform:rotate(-6deg);font-family:K2;font-size:190px;line-height:1;color:#E63B2E;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:10px 10px 0 #111">{V['text']}</div>"""))
         ov.append(('verdict', t.at(V['at']), t.at(V['until']), 0.08))
 
     SLS = getattr(S, 'SLIDES', None) or ([S.SLIDE] if getattr(S, 'SLIDE', None) else [])
     for si, SL in enumerate(SLS):
         def slide(n):
             rows = ''.join(f"""<div style="display:flex;align-items:center;gap:24px;margin-top:22px;display:{'flex' if i < n else 'none'}">
- <div style="font-family:K;font-size:{SL.get('badge_size',110)}px;line-height:.8;color:#111;background:{'#FFD23F' if i % 2 == 0 else '#5FC4B2'};border:6px solid #111;min-width:110px;text-align:center;padding:0 12px 10px">{(SL.get('badges') or [str(k+1) for k in range(9)])[i]}</div>
+ <div style="font-family:{'P' if SL.get('badge_size') else 'K2'};font-weight:700;white-space:nowrap;font-size:{SL.get('badge_size',110)}px;line-height:{'1.25' if SL.get('badge_size') else '.8'};color:#111;background:{'#FFD23F' if i % 2 == 0 else '#5FC4B2'};border:6px solid #111;min-width:110px;text-align:center;padding:0 12px 10px">{(SL.get('badges') or [str(k+1) for k in range(9)])[i]}</div>
  <div style="font-size:56px;font-weight:700;color:#111">{txt}</div></div>""" for i, (txt, _) in enumerate(SL['items']))
             return f"""<div class="paper" style="position:absolute;top:{SL.get('y',900)}px;right:80px;left:96px;padding:34px 48px 40px;border:9px solid #111;transform:rotate(-1.5deg);box-shadow:16px 16px 0 #111">
- <div style="font-family:K;font-size:96px;line-height:1;color:#0F2A47">{SL['title']}</div><div style="height:8px;background:#111;margin:18px 0 6px"></div>{rows}</div>"""
+ <div style="font-family:K2;font-size:96px;line-height:1;color:#0F2A47">{SL['title']}</div>{('<div style="font-size:40px;font-weight:700;color:#0F2A47;margin-top:10px">'+SL['sub']+'</div>') if SL.get('sub') else ''}<div style="height:8px;background:#111;margin:18px 0 6px"></div>{rows}</div>"""
         s0, s1 = t.at(SL['at']), t.at(SL['until'])
         marks = [s0] + [t.at(a) for _, a in SL['items']] + [s1]
         for n in range(len(SL['items'])+1):
@@ -178,7 +183,7 @@ def main():
             fc.append(f"[{idx}:v]format=rgba[o{k}]")
             fc.append(f"[{last}][o{k}]overlay=0:'-1100*max(0\\,1-(t-{a:.3f})/0.3)':enable='between(t,{a:.3f},{b:.3f})'[w{k}]")
         elif fi == 'pop':
-            fc.append(f"[{idx}:v]format=rgba,fade=in:st={a:.3f}:d=0.06:alpha=1,scale=w='1080*(1+0.35*max(0\\,1-(t-{a:.3f})/0.18))':h='1920*(1+0.35*max(0\\,1-(t-{a:.3f})/0.18))':eval=frame[o{k}]")
+            fc.append(f"[{idx}:v]format=rgba,fade=in:st={a:.3f}:d=0.06:alpha=1,scale=w='1080*(1+0.35*min(1\\,max(0\\,1-(t-{a:.3f})/0.18)))':h='1920*(1+0.35*min(1\\,max(0\\,1-(t-{a:.3f})/0.18)))':eval=frame[o{k}]")
             fc.append(f"[{last}][o{k}]overlay='(W-w)/2':'(H-h)/2':enable='between(t,{a:.3f},{b:.3f})'[w{k}]")
         else:
             fc.append(f"[{idx}:v]format=rgba" + (f",fade=in:st={a:.3f}:d={fi}:alpha=1" if fi else '') + f"[o{k}]")
