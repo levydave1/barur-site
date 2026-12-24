@@ -124,7 +124,7 @@ def main():
  <line x1="540" y1="{cy}" x2="-60" y2="{cy+340}" stroke-width="8"/><line x1="540" y1="{cy}" x2="1140" y2="{cy+360}" stroke-width="8"/></g>
  <polygon transform="translate(540 {cy}) rotate(-6) scale(.92)" fill="#FFD23F" stroke="#111" stroke-width="12" stroke-linejoin="round"
  points="0,-300 70,-190 200,-260 175,-120 330,-110 220,-10 340,90 190,110 230,250 90,170 20,300 -50,175 -190,250 -165,110 -330,100 -215,0 -320,-120 -170,-125 -200,-265 -70,-185"/></svg>
-<div style="position:absolute;top:{cy-105}px;left:0;right:0;text-align:center;transform:rotate(-6deg);font-family:K2;font-size:190px;line-height:1;color:#E63B2E;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:10px 10px 0 #111">{V['text']}</div>"""))
+<div style="position:absolute;top:{cy-105}px;left:0;right:0;text-align:center;transform:rotate(-6deg);font-family:K2;font-size:{V.get('size',190)}px;line-height:1;color:#E63B2E;-webkit-text-stroke:10px #111;paint-order:stroke fill;text-shadow:10px 10px 0 #111">{V['text']}</div>"""))
         ov.append(('verdict', t.at(V['at']), t.at(V['until']), 0.08))
 
     SLS = getattr(S, 'SLIDES', None) or ([S.SLIDE] if getattr(S, 'SLIDE', None) else [])
