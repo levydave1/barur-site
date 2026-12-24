@@ -43,4 +43,5 @@ SLIDES=[dict(at="אז", until="אז#2", title="מאיפה זה הגיע?", sub="
              badges=["0 ₪"], badge_size=64, items=[("עמלת היוון","אין#2")])]
 STAMP=dict(at="עכשיו", until="יש", y=1000)
 CTA=dict(at="יש", html="יש לכם שאלה?<br><span style='background:#5FC4B2;border:5px solid #111;padding:0 14px'>תכתבו בתגובות</span>", y=1180)
-ZOOM=[(0,1.0),("לא",1.12),("אין",1.0),(10.55,1.08),("מעמלת",1.0),("זו",1.1),("ולפעמים",1.0),("לא#3",1.14),("אם#2",1.0),("עכשיו",1.12),("יש",1.0)]
+# zoom rule (David 24.12): a zoom holds at least until the end of the next sentence
+ZOOM=[(0,1.0),("לא",1.12),(10.55,1.0),("זו",1.1),("ובמסלול",1.0),("לא#3",1.14),("אם#2",1.0),("עכשיו",1.12)]
