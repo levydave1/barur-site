@@ -20,10 +20,12 @@ for x in posts:
     if fb.get("id"):
         v = fb["id"]
         row["fb_video"] = get(v, fields="status,published,permalink_url,length,created_time,is_crossposting_eligible")
-        row["fb_insights"] = {m: get(f"{v}/video_insights", metric=m) for m in ["blue_reels_play_count","post_impressions_unique","fb_reels_total_plays","fb_reels_replay_count","post_video_avg_time_watched","post_video_views"]}
+        row["fb_insights"] = {m: get(f"{v}/video_insights", metric=m) for m in ["blue_reels_play_count","fb_reels_total_plays","fb_reels_replay_count","post_video_avg_time_watched","post_video_social_actions"]}
+        pid = get(v, fields="post_id").get("post_id")
+        if pid: row["fb_post"] = get(f"{PAGE}_{pid}" if "_" not in str(pid) else pid, fields="shares")
     if ig.get("id") and ig["id"].isdigit():
         row["ig"] = get(ig["id"], fields="permalink,like_count,comments_count")
-        row["ig_insights"] = get(f"{ig['id']}/insights", metric="reach,views")
+        row["ig_insights"] = get(f"{ig['id']}/insights", metric="reach,views,shares,ig_reels_avg_watch_time")
     rows.append(row)
 out["posts"] = rows
 out["page_reels"] = get(f"{PAGE}/video_reels", fields="id,status,published,created_time", limit=30)
