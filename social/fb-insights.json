@@ -50,14 +50,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AVoJ0G28NMKMfDKQhYOkfWV"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -106,14 +98,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AmA3kG_euxI6AC3Dngyh8hs"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1698145374988094/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122137581621468191"
    },
    "ig": {
     "id": "18436690636147612",
@@ -144,6 +147,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18436690636147612/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18436690636147612/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1278
        }
       ]
      }
@@ -191,14 +218,6 @@
        "id": "1431433665368412/video_insights/blue_reels_play_count/lifetime"
       }
      ]
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AJSKt9RtjtKzj90fx8yW8Q5"
-     }
     },
     "fb_reels_total_plays": {
      "data": [
@@ -248,14 +267,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "ATby_13WwlrZ3w-V6RNkFkB"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1431433665368412/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122137755237468191"
    },
    "ig": {
     "id": "17907034101605842",
@@ -286,6 +316,30 @@
       "values": [
        {
         "value": 9
+       }
+      ]
+     },
+     {
+      "id": "17907034101605842/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17907034101605842/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2259
        }
       ]
      }
@@ -333,14 +387,6 @@
        "id": "2360812654697843/video_insights/blue_reels_play_count/lifetime"
       }
      ]
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AcWZXp901YoTwUQ8gdkzRHn"
-     }
     },
     "fb_reels_total_plays": {
      "data": [
@@ -390,14 +436,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AogVe0VafraDNsSuGh1v--L"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2360812654697843/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122138028309468191"
    },
    "ig": {
     "id": "18121274648089059",
@@ -428,6 +485,30 @@
       "values": [
        {
         "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18121274648089059/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18121274648089059/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1174
        }
       ]
      }
@@ -475,14 +556,6 @@
        "id": "4620783881497766/video_insights/blue_reels_play_count/lifetime"
       }
      ]
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "At0L_BCPPhh55BVYtUe_lwA"
-     }
     },
     "fb_reels_total_plays": {
      "data": [
@@ -532,14 +605,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AjiiamT2lVWnMe2vL2Prs_w"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "4620783881497766/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122138340591468191"
    },
    "ig": {
     "id": "17897243673437717",
@@ -570,6 +654,30 @@
       "values": [
        {
         "value": 5
+       }
+      ]
+     },
+     {
+      "id": "17897243673437717/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17897243673437717/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 3199
        }
       ]
      }
@@ -617,14 +725,6 @@
        "id": "1689829159394019/video_insights/blue_reels_play_count/lifetime"
       }
      ]
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AOn4-OlTeRZoq2_m-CGwW9z"
-     }
     },
     "fb_reels_total_plays": {
      "data": [
@@ -674,14 +774,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AVyidRzJqhwEQANdQeJcAiC"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1689829159394019/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122138523543468191"
    },
    "ig": {
     "id": "18360660232172271",
@@ -712,6 +823,30 @@
       "values": [
        {
         "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18360660232172271/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18360660232172271/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1172
        }
       ]
      }
@@ -759,14 +894,6 @@
        "id": "3555324508011064/video_insights/blue_reels_play_count/lifetime"
       }
      ]
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A0y27vG3nvlxzXCy50ooCK-"
-     }
     },
     "fb_reels_total_plays": {
      "data": [
@@ -816,14 +943,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "ASeleZMtjiNHuVW5O8eM3qP"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "3555324508011064/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122138912865468191"
    },
    "ig": {
     "id": "18118380593617369",
@@ -854,6 +992,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18118380593617369/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18118380593617369/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 751
        }
       ]
      }
@@ -901,14 +1063,6 @@
        "id": "2190011978216122/video_insights/blue_reels_play_count/lifetime"
       }
      ]
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A_DbiJu68pYsr4e938HgC-9"
-     }
     },
     "fb_reels_total_plays": {
      "data": [
@@ -958,14 +1112,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A9cO27glrkBtp_LZAsq1vgT"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2190011978216122/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122139051783468191"
    },
    "ig": {
     "id": "18131669290939039",
@@ -996,6 +1161,30 @@
       "values": [
        {
         "value": 9
+       }
+      ]
+     },
+     {
+      "id": "18131669290939039/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18131669290939039/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 3025
        }
       ]
      }
@@ -1043,14 +1232,6 @@
        "id": "1900313441143487/video_insights/blue_reels_play_count/lifetime"
       }
      ]
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "Au54gkdyc_c0s1YHT3-aHvR"
-     }
     },
     "fb_reels_total_plays": {
      "data": [
@@ -1100,14 +1281,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AUOFy6fu8uAfhZUhYJlxPni"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1900313441143487/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122139295497468191"
    },
    "ig": {
     "id": "17916470757476893",
@@ -1138,6 +1330,30 @@
       "values": [
        {
         "value": 4
+       }
+      ]
+     },
+     {
+      "id": "17916470757476893/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17916470757476893/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1621
        }
       ]
      }
@@ -1190,14 +1406,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AiaE-r0EmDbvtrP2WC0rCA3"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -1246,14 +1454,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A5XH07CKrMJW4uCxGTDifmn"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1173886388449792/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122139502137468191"
    },
    "ig": {
     "id": "18099224615691791",
@@ -1284,6 +1503,30 @@
       "values": [
        {
         "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18099224615691791/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18099224615691791/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1578
        }
       ]
      }
@@ -1336,14 +1579,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "ATK-w3wSzlIGAas1dM-ZHjP"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -1392,14 +1627,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AiQHZdtZVvjTUVfqItrMFyR"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1934472797932803/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122139779901468191"
    },
    "ig": {
     "id": "17919321057539669",
@@ -1430,6 +1676,30 @@
       "values": [
        {
         "value": 3
+       }
+      ]
+     },
+     {
+      "id": "17919321057539669/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17919321057539669/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 642
        }
       ]
      }
@@ -1483,14 +1753,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AVEVnzsoPVzk6B9ePVvnL1_"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -1539,14 +1801,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AZ0owMX92_NJa3zfvCAE20T"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1477420840619725/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122140036029468191"
    },
    "ig": {
     "id": "17917755762282155",
@@ -1577,6 +1850,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "17917755762282155/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17917755762282155/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1663
        }
       ]
      }
@@ -1630,14 +1927,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A4qyrJE7a4gOhxMriEZHLm0"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -1686,14 +1975,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A_hWSkgLVmsFO5aVYPJx34Y"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1715836680284866/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122140159365468191"
    },
    "ig": {
     "id": "18102322685418297",
@@ -1724,6 +2024,30 @@
       "values": [
        {
         "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18102322685418297/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18102322685418297/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2721
        }
       ]
      }
@@ -1777,14 +2101,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "ACEyfwl2d6UWUw305jL2NZB"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -1833,14 +2149,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AzYZOmzSb9n3klnQZ_Rgujo"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1471759521122519/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122140372347468191"
    },
    "ig": {
     "id": "18347763907277124",
@@ -1871,6 +2198,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18347763907277124/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18347763907277124/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2592
        }
       ]
      }
@@ -1920,14 +2271,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AG5PYdu_mu9j7jN43TUYT4y"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -1976,14 +2319,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "Aod5UWw80YgvW8cDoTtdBds"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "29677642881831107/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122140622733468191"
    },
    "ig": {
     "id": "17964014565256594",
@@ -2014,6 +2368,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "17964014565256594/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17964014565256594/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2543
        }
       ]
      }
@@ -2063,14 +2441,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A0olR9Hz2u5UGlR9Ou3QGOt"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -2119,14 +2489,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AZF96e_CDJmQdNqbxvZMke1"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1842160493346045/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122140886817468191"
    },
    "ig": {
     "id": "18134700676772799",
@@ -2157,6 +2538,30 @@
       "values": [
        {
         "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18134700676772799/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18134700676772799/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2108
        }
       ]
      }
@@ -2206,14 +2611,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AbOPIS_s4ZYhhbfimABZZC3"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -2262,14 +2659,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A_DUC3fNsbxpjpPZqcKu5em"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1509324994452188/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122141089929468191"
    },
    "ig": {
     "id": "18241907365320263",
@@ -2300,6 +2708,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18241907365320263/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18241907365320263/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 977
        }
       ]
      }
@@ -2349,14 +2781,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "Abrbu8-wG8adAnlj8BhpHKl"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -2405,14 +2829,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AJMQnFiHBAQv1Bq7eyCmlaH"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1182787217738362/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122141253657468191"
    },
    "ig": {
     "id": "18223005388361236",
@@ -2443,6 +2878,30 @@
       "values": [
        {
         "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18223005388361236/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18223005388361236/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 4111
        }
       ]
      }
@@ -2492,14 +2951,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "ApjZWqgBgfaH1Sx2VEGqQMJ"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -2548,14 +2999,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "Agd4eLvwpBLNzYYaoDnIa80"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2076278909757978/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122141480499468191"
    },
    "ig": {
     "id": "17962638900274505",
@@ -2586,6 +3048,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "17962638900274505/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17962638900274505/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 30
        }
       ]
      }
@@ -2635,14 +3121,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AR6DPd3_5RRjp687r7Hdeld"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -2691,14 +3169,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A_tQ7d6xODZAZL-GrVzfJHX"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1947617606593974/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122141714001468191"
    },
    "ig": {
     "id": "18155834278554453",
@@ -2729,6 +3218,30 @@
       "values": [
        {
         "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18155834278554453/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18155834278554453/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 6165
        }
       ]
      }
@@ -2778,14 +3291,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AFQVkBLASqNudD378NEsIh6"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -2834,14 +3339,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AcBRmtSrpd_WND0AgaBr00j"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1130838469937560/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122141953173468191"
    },
    "ig": {
     "id": "17969833031981635",
@@ -2872,6 +3388,30 @@
       "values": [
        {
         "value": 4
+       }
+      ]
+     },
+     {
+      "id": "17969833031981635/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17969833031981635/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1190
        }
       ]
      }
@@ -2921,14 +3461,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "ARddFCVCJREYR3GHkD69-8Q"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -2977,14 +3509,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AJxtgq7xHhyOkiuhyC8A4Gu"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1647178699771273/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122142229461468191"
    },
    "ig": {
     "id": "18196862566401309",
@@ -3015,6 +3558,30 @@
       "values": [
        {
         "value": 5
+       }
+      ]
+     },
+     {
+      "id": "18196862566401309/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18196862566401309/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2226
        }
       ]
      }
@@ -3064,14 +3631,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AIiaDkNFwQKtsnnkxnBn61H"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -3120,14 +3679,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AzIFnjFeCmK65MVZD34mXLw"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "30120159474242347/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122142514101468191"
    },
    "ig": {
     "id": "17996446113076382",
@@ -3158,6 +3728,30 @@
       "values": [
        {
         "value": 19
+       }
+      ]
+     },
+     {
+      "id": "17996446113076382/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17996446113076382/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 8228
        }
       ]
      }
@@ -3207,14 +3801,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AWy7Nbr89iNyp-t4mCFAeaz"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -3263,14 +3849,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AtlTBPFbI6hLuHWvEZmOVen"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1668535375016469/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122142680049468191"
    },
    "ig": {
     "id": "18153599908561928",
@@ -3301,6 +3898,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18153599908561928/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18153599908561928/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 3120
        }
       ]
      }
@@ -3350,14 +3971,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "ANQIBmgmHFUUhogJ9J2g1GM"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -3406,14 +4019,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "ARE1ynf5-xGn9LnBS9ICFpR"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1828688985086658/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122142898695468191"
    },
    "ig": {
     "id": "17924635005244908",
@@ -3444,6 +4068,30 @@
       "values": [
        {
         "value": 19
+       }
+      ]
+     },
+     {
+      "id": "17924635005244908/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17924635005244908/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1784
        }
       ]
      }
@@ -3497,14 +4145,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A0l9Ok5RMbfMjhzWtJmaePO"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -3553,14 +4193,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A6V6i0K6xOusgY-qDaPWlXP"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2962782664106577/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122143084881468191"
    },
    "ig": {
     "id": "18175180048519757",
@@ -3591,6 +4242,30 @@
       "values": [
        {
         "value": 6
+       }
+      ]
+     },
+     {
+      "id": "18175180048519757/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18175180048519757/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1523
        }
       ]
      }
@@ -3644,14 +4319,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "APgS36FbZ93N10zkaOMAhEk"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -3700,14 +4367,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "Ac6-QOrKCvL_a-bdtSlTEnK"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1486513793697816/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122143278429468191"
    },
    "ig": {
     "id": "18123271831967492",
@@ -3738,6 +4416,30 @@
       "values": [
        {
         "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18123271831967492/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18123271831967492/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 771
        }
       ]
      }
@@ -3791,14 +4493,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AAdxGUJ9EM98Oy18fztQ8Tu"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -3847,14 +4541,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "ACYA8zCI4tODeC1gIfRnKzb"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1608258917726450/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122143580763468191"
    },
    "ig": {
     "id": "18157572499558966",
@@ -3885,6 +4590,30 @@
       "values": [
        {
         "value": 5
+       }
+      ]
+     },
+     {
+      "id": "18157572499558966/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18157572499558966/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 3481
        }
       ]
      }
@@ -3938,14 +4667,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A5xyPpJKf_7sOmMLyhEdz2G"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -3994,14 +4715,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AehHKSwvcaL0c11xAxMpybz"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1158524580142980/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122144088717468191"
    },
    "ig": {
     "id": "18128107079485521",
@@ -4032,6 +4764,30 @@
       "values": [
        {
         "value": 15
+       }
+      ]
+     },
+     {
+      "id": "18128107079485521/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18128107079485521/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 6130
        }
       ]
      }
@@ -4085,14 +4841,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AxB2a2RqyWpdZqtuRK6lCKe"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -4141,14 +4889,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AJkXAQS8aI8XPzjb6BdAQ53"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "29641020682191878/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122145190941468191"
    },
    "ig": {
     "id": "18121128848036004",
@@ -4179,6 +4938,30 @@
       "values": [
        {
         "value": 77
+       }
+      ]
+     },
+     {
+      "id": "18121128848036004/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18121128848036004/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 6912
        }
       ]
      }
@@ -4236,14 +5019,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "ALvix7blSXHbtb2NbjQZl9f"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -4292,14 +5067,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AVItW2QVuXImd_O_Gobb7_k"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1824422569692951/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122143806885468191"
    },
    "ig": {
     "id": "18135696358695324",
@@ -4330,6 +5116,30 @@
       "values": [
        {
         "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18135696358695324/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18135696358695324/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 8517
        }
       ]
      }
@@ -4383,14 +5193,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AcuqJWALa6C0VAVw7UQSAjX"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -4439,14 +5241,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AKjS4W1nKqpMDbFRKlZT8ul"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2381477726003930/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122143991325468191"
    }
   },
   {
@@ -4496,14 +5309,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A7YDZgRf72fKjRNhgFvNnb6"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -4552,14 +5357,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "ARgTfpUTYS73tTtaf3QlHg3"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1029348350236909/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122144223645468191"
    },
    "ig": {
     "id": "18127161479064063",
@@ -4590,6 +5406,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18127161479064063/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18127161479064063/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1165
        }
       ]
      }
@@ -4643,14 +5483,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AxgaFzz8zGSCrZh-wKA0cy7"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -4699,14 +5531,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A1cYrq2aAbQHx5inLD6HyAX"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1450930470456155/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122144701137468191"
    },
    "ig": {
     "id": "17960772630032010",
@@ -4737,6 +5580,30 @@
       "values": [
        {
         "value": 2
+       }
+      ]
+     },
+     {
+      "id": "17960772630032010/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17960772630032010/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 258
        }
       ]
      }
@@ -4790,14 +5657,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AnYCmfCAgDh-kWEJ5D0DfgL"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -4846,14 +5705,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AUI3kZjF1DNX5K_uyfMQqBe"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1874216107237713/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122144908923468191"
    },
    "ig": {
     "id": "18102704102676989",
@@ -4884,6 +5754,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18102704102676989/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18102704102676989/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1370
        }
       ]
      }
@@ -4937,14 +5831,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AzS5QWxJkrrWGAwlolT0lQ9"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -4993,14 +5879,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A73rGA9qmqxPaXkm3SVQu7n"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1199171412480681/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122145148461468191"
    },
    "ig": {
     "id": "18121959779016432",
@@ -5031,6 +5928,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18121959779016432/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18121959779016432/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 15368
        }
       ]
      }
@@ -5084,14 +6005,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "A-g6IW4_KY7wHN2C-cAj0y4"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -5140,14 +6053,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AgXfwsX_11V8B6IN2m-CwnK"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2284951575712095/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122145353691468191"
    },
    "ig": {
     "id": "18618421822071592",
@@ -5178,6 +6102,30 @@
       "values": [
        {
         "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18618421822071592/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18618421822071592/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1645
        }
       ]
      }
@@ -5231,14 +6179,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AWIB2WecoMDY3wTgQClT0D4"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -5287,14 +6227,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AFSAQHo5U8KqYKyiAYdpbBY"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "4806280582975157/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122145545091468191"
    },
    "ig": {
     "id": "18358723036254231",
@@ -5325,6 +6276,30 @@
       "values": [
        {
         "value": 11
+       }
+      ]
+     },
+     {
+      "id": "18358723036254231/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18358723036254231/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1234
        }
       ]
      }
@@ -5378,14 +6353,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "Aha0fdrdXj2A_x1b00aDQKf"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -5434,14 +6401,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AeV7e_8fa_2lFe4kQ83rX6u"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1145862518059724/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122145757563468191"
    },
    "ig": {
     "id": "18087165425413756",
@@ -5472,6 +6450,30 @@
       "values": [
        {
         "value": 4
+       }
+      ]
+     },
+     {
+      "id": "18087165425413756/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18087165425413756/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1338
        }
       ]
      }
@@ -5525,14 +6527,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "AmxC3GBVj3Gmb0wjJ2vw8TD"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -5581,14 +6575,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "A28y2OgQlX3fm0UIkDCiN3v"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2143723093172003/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122145984351468191"
    },
    "ig": {
     "id": "18211925557372263",
@@ -5619,6 +6624,30 @@
       "values": [
        {
         "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18211925557372263/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18211925557372263/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1127
        }
       ]
      }
@@ -5671,6 +6700,30 @@
         "value": 3
        }
       ]
+     },
+     {
+      "id": "18424492582086829/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18424492582086829/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2812
+       }
+      ]
      }
     ]
    }
@@ -5684,7 +6737,7 @@
      "type": "GraphMethodException",
      "code": 100,
      "error_subcode": 33,
-     "fbtrace_id": "AJNdtr7cbnihhntlMO2940p"
+     "fbtrace_id": "A6AOhXJp3UgGlP6ZDLd8qSA"
     }
    },
    "fb_insights": {
@@ -5694,16 +6747,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AA7JtOTw3X0cP1Ai-5LeYCk"
-     }
-    },
-    "post_impressions_unique": {
-     "error": {
-      "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
-      "type": "GraphMethodException",
-      "code": 100,
-      "error_subcode": 33,
-      "fbtrace_id": "Ay88dEOxipNF5Ddghv_fgIY"
+      "fbtrace_id": "AzrTYKsG26SpFuxzll4vvkE"
      }
     },
     "fb_reels_total_plays": {
@@ -5712,7 +6756,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "A7tJinfaZnGs_eiYA1ZMe8A"
+      "fbtrace_id": "A8ci7M--3pWm8yfBqMacF0q"
      }
     },
     "fb_reels_replay_count": {
@@ -5721,7 +6765,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AJR2yT0BvqqUNPKNO3aKvRr"
+      "fbtrace_id": "ABTGMND-7F42im9i-O5etlT"
      }
     },
     "post_video_avg_time_watched": {
@@ -5730,16 +6774,16 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AL3crDswMxEriKnDJED3l2g"
+      "fbtrace_id": "Ax9J_7Ym3sEJzN709UWLcKx"
      }
     },
-    "post_video_views": {
+    "post_video_social_actions": {
      "error": {
       "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AblhKLTpTbkFKFvDW9RzQX5"
+      "fbtrace_id": "ADuR4oJWCPgU_co9dXiY7QJ"
      }
     }
    },
@@ -5772,6 +6816,30 @@
       "values": [
        {
         "value": 12
+       }
+      ]
+     },
+     {
+      "id": "18103361315473827/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18103361315473827/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 6370
        }
       ]
      }
@@ -5825,14 +6893,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "Ai81Kyu5XwqAzFgC8nQodwQ"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -5881,14 +6941,25 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AyT5-5rDupuTe4mXxZbwvyE"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "4647001215547985/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122145162363468191"
    },
    "ig": {
     "id": "17917493241590852",
@@ -5919,6 +6990,30 @@
       "values": [
        {
         "value": 17
+       }
+      ]
+     },
+     {
+      "id": "17917493241590852/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "17917493241590852/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 3917
        }
       ]
      }
@@ -6008,14 +7103,6 @@
       }
      ]
     },
-    "post_impressions_unique": {
-     "error": {
-      "message": "(#100) The value must be a valid insights metric",
-      "type": "OAuthException",
-      "code": 100,
-      "fbtrace_id": "ApxsCEs9OG_OCknZpJ9QnPU"
-     }
-    },
     "fb_reels_total_plays": {
      "data": [
       {
@@ -6064,14 +7151,30 @@
       }
      ]
     },
-    "post_video_views": {
-     "error": {
-      "message": "An unknown error has occurred.",
-      "type": "OAuthException",
-      "code": 1,
-      "fbtrace_id": "AP3tYhn6XCP4XB5OfIH55yp"
-     }
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {
+          "SHARE": 1
+         }
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1036399802393427/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
     }
+   },
+   "fb_post": {
+    "shares": {
+     "count": 1
+    },
+    "id": "1311897388675254_122145996507468191"
    },
    "ig": {
     "id": "18216134209369360",
@@ -6102,6 +7205,30 @@
       "values": [
        {
         "value": 5
+       }
+      ]
+     },
+     {
+      "id": "18216134209369360/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18216134209369360/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 5831
        }
       ]
      }
@@ -6797,7 +7924,7 @@
     "before": "QVFIVHRZANm90VHMxVEstdjRLcXIwUEJBdlNQcE90ZA1NEbjFjRTgyMjRTNnR2RDFxYVc2TEdTbzl2elFRZAWNXc0pRNmpfWUN6bFp5QmRPSHMxODlLalhwVmFn",
     "after": "QVFIVG8yV3g5elRKc1lDNnptYXVrY2dLRVA5Q0ZAtQlFlZATVMMXdvVlBoQ3FFU2RPUDdUNHM2QmtrczlKbjJHbUhJX0F2Qjh0QXNETUNmdVBqSWQyby1zZAnlR"
    },
-   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTcZCRAoLqRyLZCuJMbPErGGO3BgyAPwyEXeNb140ZBeYtvurNcy07yVZClSag9mcJZB1DtHYZCzZBqcWrEkusDCYDWmm9akVDq9cNyLNrDZAMVgZAfcfjGe9tIZCsZAzaZCJXTKElHIkwZB8AxZAD9svQSR2WbomOGsgZCZBvMmrkyJumPBr4ZAHCtgS18gjDYFdHDZBZC6&after=QVFIVG8yV3g5elRKc1lDNnptYXVrY2dLRVA5Q0ZAtQlFlZATVMMXdvVlBoQ3FFU2RPUDdUNHM2QmtrczlKbjJHbUhJX0F2Qjh0QXNETUNmdVBqSWQyby1zZAnlR"
+   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTQZAdeEJ6s7IbmKgRhCLhxZA3dZBAxBPKUB5P9qfTLvmPWck9LIkMZAacdkpM627kPDkPcGu4JV2nPIostXG0YUIEYiW0yhMUFiOo3G9BG0OjPYXH9Uu6zclgUCiMyjoGAbYvqsK5cjinyVaOZApshQmMA9pmZCYqPMHvLwByASxESMjVf9aJzxaArJGTD&after=QVFIVG8yV3g5elRKc1lDNnptYXVrY2dLRVA5Q0ZAtQlFlZATVMMXdvVlBoQ3FFU2RPUDdUNHM2QmtrczlKbjJHbUhJX0F2Qjh0QXNETUNmdVBqSWQyby1zZAnlR"
   }
  }
 }
