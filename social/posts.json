@@ -2170,8 +2170,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "2266401887632552",
+          "at": "2026-12-28T20:55+02:00"
+        },
+        "instagram": {
+          "id": "18160681018522234",
+          "at": "2026-12-28T20:56+02:00"
+        }
+      }
     },
     {
       "id": "2026-12-17-dk66",
@@ -2413,8 +2423,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "1945699043458974",
+          "at": "2026-12-28T20:57+02:00"
+        },
+        "instagram": {
+          "id": "18099110189702063",
+          "at": "2026-12-28T20:58+02:00"
+        }
+      }
     },
     {
       "id": "2026-12-29-dk78",
