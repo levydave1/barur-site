@@ -2645,6 +2645,19 @@
           "at": "2026-12-27T20:08+02:00"
         }
       }
+    },
+    {
+      "format": "reel",
+      "id": "2026-12-29-sq02",
+      "image": "social/video/sq02-cover.jpg",
+      "video": "social/video/sq02.mp4",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "publish_at": "2026-12-29T20:00",
+      "status": "pending",
+      "text": "קניתם דירה מקבלן ובניתם על שבעים וחמישה אחוז מימון? הבנק לא תמיד מממן לפי המחיר בחוזה.\n\nמה קובע בפועל, ולמה זה קורה דווקא עכשיו."
     }
   ]
 }
