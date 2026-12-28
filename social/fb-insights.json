@@ -24,10 +24,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-20T16:03:22+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -59,7 +55,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "ASS1MshPlnUHSeCQ9UQID_S"
+      "fbtrace_id": "AVoJ0G28NMKMfDKQhYOkfWV"
      }
     },
     "fb_reels_total_plays": {
@@ -115,7 +111,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AETOjgil-AIsesYMq1z_G64"
+      "fbtrace_id": "AmA3kG_euxI6AC3Dngyh8hs"
      }
     }
    },
@@ -170,10 +166,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-21T11:41:16+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -205,7 +197,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "A_tuYMbF2oFIO2oOp4OV6fo"
+      "fbtrace_id": "AJSKt9RtjtKzj90fx8yW8Q5"
      }
     },
     "fb_reels_total_plays": {
@@ -261,7 +253,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "ANLe6qcYDyF4ORvNpQlv8pN"
+      "fbtrace_id": "ATby_13WwlrZ3w-V6RNkFkB"
      }
     }
    },
@@ -307,8 +299,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6539186
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -317,10 +308,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-22T14:52:00+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -352,7 +339,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AW-nrdu_GHlkXoAnkweRULa"
+      "fbtrace_id": "AcWZXp901YoTwUQ8gdkzRHn"
      }
     },
     "fb_reels_total_plays": {
@@ -408,7 +395,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AWFJVkAKT3s4So_v6ZtXDjo"
+      "fbtrace_id": "AogVe0VafraDNsSuGh1v--L"
      }
     }
    },
@@ -454,8 +441,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 7063205
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -464,10 +450,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-23T22:02:37+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -499,7 +481,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AXf8Z7x4LUW8RiApAb6il6p"
+      "fbtrace_id": "At0L_BCPPhh55BVYtUe_lwA"
      }
     },
     "fb_reels_total_plays": {
@@ -555,7 +537,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A22FH3cMoU0xbmhNVo86-S2"
+      "fbtrace_id": "AjiiamT2lVWnMe2vL2Prs_w"
      }
     }
    },
@@ -601,8 +583,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6154237
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -611,10 +592,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-24T17:30:46+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -646,7 +623,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AHlwswnCgT5fYjEkC5_QNhU"
+      "fbtrace_id": "AOn4-OlTeRZoq2_m-CGwW9z"
      }
     },
     "fb_reels_total_plays": {
@@ -702,7 +679,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "Aec2PIsvPSg1GZ9Oi4jiuEh"
+      "fbtrace_id": "AVyidRzJqhwEQANdQeJcAiC"
      }
     }
    },
@@ -748,8 +725,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6392325
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -758,10 +734,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-25T20:08:08+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -793,7 +765,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AxPa-WoTyoPYyZiUZmHWzgK"
+      "fbtrace_id": "A0y27vG3nvlxzXCy50ooCK-"
      }
     },
     "fb_reels_total_plays": {
@@ -849,7 +821,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AIT6v24zHWKEBwtfuSNVoWQ"
+      "fbtrace_id": "ASeleZMtjiNHuVW5O8eM3qP"
      }
     }
    },
@@ -895,8 +867,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6871772
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -905,10 +876,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-26T12:14:34+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -940,7 +907,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AP-AdfXckHSlXfqMRqOUEjF"
+      "fbtrace_id": "A_DbiJu68pYsr4e938HgC-9"
      }
     },
     "fb_reels_total_plays": {
@@ -996,7 +963,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AlAMv1DW7z5tAcQGHbfMrPj"
+      "fbtrace_id": "A9cO27glrkBtp_LZAsq1vgT"
      }
     }
    },
@@ -1028,7 +995,7 @@
       "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
       "values": [
        {
-        "value": 8
+        "value": 9
        }
       ]
      }
@@ -1042,8 +1009,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 7257486
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -1052,10 +1018,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-27T13:45:31+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -1087,7 +1049,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "A4lgjgw-ZNZaRwdwN3xOte6"
+      "fbtrace_id": "Au54gkdyc_c0s1YHT3-aHvR"
      }
     },
     "fb_reels_total_plays": {
@@ -1143,7 +1105,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AZ1NWA77J48XPgynOHxnx7O"
+      "fbtrace_id": "AUOFy6fu8uAfhZUhYJlxPni"
      }
     }
    },
@@ -1189,8 +1151,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6677389
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -1234,7 +1195,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "Ahu4i-qBjIeXn6woMFHvqcn"
+      "fbtrace_id": "AiaE-r0EmDbvtrP2WC0rCA3"
      }
     },
     "fb_reels_total_plays": {
@@ -1290,7 +1251,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A3pdVcIhvGupx84VVA2zZyt"
+      "fbtrace_id": "A5XH07CKrMJW4uCxGTDifmn"
      }
     }
    },
@@ -1336,8 +1297,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6885781
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -1381,7 +1341,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "A_R1CJ-_ZIWcYIlAqyAT24J"
+      "fbtrace_id": "ATK-w3wSzlIGAas1dM-ZHjP"
      }
     },
     "fb_reels_total_plays": {
@@ -1437,7 +1397,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A3ntBo0IhZD0fq6shsG8_jl"
+      "fbtrace_id": "AiQHZdtZVvjTUVfqItrMFyR"
      }
     }
    },
@@ -1528,7 +1488,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AuHVHK3_8CJX2O0tU0ym_FH"
+      "fbtrace_id": "AVEVnzsoPVzk6B9ePVvnL1_"
      }
     },
     "fb_reels_total_plays": {
@@ -1584,7 +1544,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AEngy2L2GW47odPwmwXWzS4"
+      "fbtrace_id": "AZ0owMX92_NJa3zfvCAE20T"
      }
     }
    },
@@ -1675,7 +1635,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AG-52uqFtHUPNisLciv_kp1"
+      "fbtrace_id": "A4qyrJE7a4gOhxMriEZHLm0"
      }
     },
     "fb_reels_total_plays": {
@@ -1731,7 +1691,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A1e4b4E2tEbnqiLItOHmRog"
+      "fbtrace_id": "A_hWSkgLVmsFO5aVYPJx34Y"
      }
     }
    },
@@ -1822,7 +1782,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "A64tz6r1776J1hr589EtM9Q"
+      "fbtrace_id": "ACEyfwl2d6UWUw305jL2NZB"
      }
     },
     "fb_reels_total_plays": {
@@ -1878,7 +1838,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AqtgsBdo5lpl6H8VX_BCc5a"
+      "fbtrace_id": "AzYZOmzSb9n3klnQZ_Rgujo"
      }
     }
    },
@@ -1965,7 +1925,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AgqnwTIu2vbAfTKd73B5TOY"
+      "fbtrace_id": "AG5PYdu_mu9j7jN43TUYT4y"
      }
     },
     "fb_reels_total_plays": {
@@ -2021,7 +1981,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AwqabE0BfsvIUvMZKsZsh0T"
+      "fbtrace_id": "Aod5UWw80YgvW8cDoTtdBds"
      }
     }
    },
@@ -2108,7 +2068,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AS3b3NGl0oQm4cHOTAfvnDX"
+      "fbtrace_id": "A0olR9Hz2u5UGlR9Ou3QGOt"
      }
     },
     "fb_reels_total_plays": {
@@ -2164,7 +2124,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "Aesyr0aIsROziJGfJQ-Gxav"
+      "fbtrace_id": "AZF96e_CDJmQdNqbxvZMke1"
      }
     }
    },
@@ -2251,7 +2211,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AAN6kW59gK1qDK7OUCoBpBj"
+      "fbtrace_id": "AbOPIS_s4ZYhhbfimABZZC3"
      }
     },
     "fb_reels_total_plays": {
@@ -2307,7 +2267,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AvoBQ06_SlfTCeJ99acX9Ad"
+      "fbtrace_id": "A_DUC3fNsbxpjpPZqcKu5em"
      }
     }
    },
@@ -2363,10 +2323,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-06T13:15:37+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -2398,7 +2354,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "ARA9VcoqizPc1CugLbY6u5x"
+      "fbtrace_id": "Abrbu8-wG8adAnlj8BhpHKl"
      }
     },
     "fb_reels_total_plays": {
@@ -2454,7 +2410,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A1uqp-_AseTt42ud_gvKD2g"
+      "fbtrace_id": "AJMQnFiHBAQv1Bq7eyCmlaH"
      }
     }
    },
@@ -2510,10 +2466,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-07T13:07:06+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -2545,7 +2497,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AaS41AqeaDpJyxQCvnvB7Yh"
+      "fbtrace_id": "ApjZWqgBgfaH1Sx2VEGqQMJ"
      }
     },
     "fb_reels_total_plays": {
@@ -2601,7 +2553,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AODjb-h2-w7KKQjFCdU_-PW"
+      "fbtrace_id": "Agd4eLvwpBLNzYYaoDnIa80"
      }
     }
    },
@@ -2657,10 +2609,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-08T14:15:03+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -2692,7 +2640,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AJAQykUFw2l7NJS4EaYx7fN"
+      "fbtrace_id": "AR6DPd3_5RRjp687r7Hdeld"
      }
     },
     "fb_reels_total_plays": {
@@ -2748,7 +2696,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A2XJK03bxjXNO81ozAlIQmz"
+      "fbtrace_id": "A_tQ7d6xODZAZL-GrVzfJHX"
      }
     }
    },
@@ -2804,10 +2752,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-09T12:39:09+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -2839,7 +2783,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AK78LJrqAUaTsmZFRf09vGH"
+      "fbtrace_id": "AFQVkBLASqNudD378NEsIh6"
      }
     },
     "fb_reels_total_plays": {
@@ -2895,7 +2839,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AxmHQkrSPYespAFyqviPA-4"
+      "fbtrace_id": "AcBRmtSrpd_WND0AgaBr00j"
      }
     }
    },
@@ -2951,10 +2895,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-10T18:54:48+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -2986,7 +2926,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AxASwUFKM3n3LrdMebxzQ3v"
+      "fbtrace_id": "ARddFCVCJREYR3GHkD69-8Q"
      }
     },
     "fb_reels_total_plays": {
@@ -3042,7 +2982,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A_FxHD3U5OaVgBHUAVdVBmZ"
+      "fbtrace_id": "AJxtgq7xHhyOkiuhyC8A4Gu"
      }
     }
    },
@@ -3098,10 +3038,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-12T03:14:39+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -3133,7 +3069,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AkpFIB-LlKFsKJSdDklkEju"
+      "fbtrace_id": "AIiaDkNFwQKtsnnkxnBn61H"
      }
     },
     "fb_reels_total_plays": {
@@ -3189,7 +3125,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AES8sD4vYAbjfgIzo8RVfF1"
+      "fbtrace_id": "AzIFnjFeCmK65MVZD34mXLw"
      }
     }
    },
@@ -3245,10 +3181,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-12T18:53:04+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -3280,7 +3212,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AkY1eCUu_ZyF42f8_6a4fUJ"
+      "fbtrace_id": "AWy7Nbr89iNyp-t4mCFAeaz"
      }
     },
     "fb_reels_total_plays": {
@@ -3336,7 +3268,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "Arri9Jb_rHxToGaZO7Q7jPn"
+      "fbtrace_id": "AtlTBPFbI6hLuHWvEZmOVen"
      }
     }
    },
@@ -3392,10 +3324,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-13T17:01:53+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -3427,7 +3355,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AKQH6HmlraoUMjyCR9G6FW_"
+      "fbtrace_id": "ANQIBmgmHFUUhogJ9J2g1GM"
      }
     },
     "fb_reels_total_plays": {
@@ -3483,7 +3411,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AqqLcnBeeTMR5xCk1VJrLxU"
+      "fbtrace_id": "ARE1ynf5-xGn9LnBS9ICFpR"
      }
     }
    },
@@ -3574,7 +3502,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AiEyiXxMe9qnhPu8LN-dlk1"
+      "fbtrace_id": "A0l9Ok5RMbfMjhzWtJmaePO"
      }
     },
     "fb_reels_total_plays": {
@@ -3630,7 +3558,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AnqzgsKaXuDS2_9KM6TAegK"
+      "fbtrace_id": "A6V6i0K6xOusgY-qDaPWlXP"
      }
     }
    },
@@ -3721,7 +3649,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "ASC8dkqvviwWdcJpm1eJuwD"
+      "fbtrace_id": "APgS36FbZ93N10zkaOMAhEk"
      }
     },
     "fb_reels_total_plays": {
@@ -3777,7 +3705,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "A1B-XZL8T1j3ZKXC0wu3eF2"
+      "fbtrace_id": "Ac6-QOrKCvL_a-bdtSlTEnK"
      }
     }
    },
@@ -3868,7 +3796,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AR-Qwe4yd_cAQWVrHO6gG4Z"
+      "fbtrace_id": "AAdxGUJ9EM98Oy18fztQ8Tu"
      }
     },
     "fb_reels_total_plays": {
@@ -3924,7 +3852,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AynnqR3TxceB0ypEqz698Dq"
+      "fbtrace_id": "ACYA8zCI4tODeC1gIfRnKzb"
      }
     }
    },
@@ -4015,7 +3943,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "ADwNocn4xAUjXrdIbXLDTKW"
+      "fbtrace_id": "A5xyPpJKf_7sOmMLyhEdz2G"
      }
     },
     "fb_reels_total_plays": {
@@ -4071,7 +3999,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AAcasA8zjCFJaVT3t67MvNo"
+      "fbtrace_id": "AehHKSwvcaL0c11xAxMpybz"
      }
     }
    },
@@ -4112,7 +4040,150 @@
   },
   {
    "id": "2026-12-23-gremlin7",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 16912765
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-23T21:29:53+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/29641020682191878/",
+    "length": 27.6,
+    "created_time": "2026-12-23T21:29:53+0000",
+    "is_crossposting_eligible": true,
+    "id": "29641020682191878"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "29641020682191878/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AxB2a2RqyWpdZqtuRK6lCKe"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "29641020682191878/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "29641020682191878/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 14134
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "29641020682191878/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AJkXAQS8aI8XPzjb6BdAQ53"
+     }
+    }
+   },
+   "ig": {
+    "id": "18121128848036004",
+    "comments_count": 0,
+    "like_count": 2,
+    "permalink": "https://www.instagram.com/reel/DhTmUJcxEtK/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18121128848036004/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 74
+       }
+      ]
+     },
+     {
+      "id": "18121128848036004/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 77
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-28-gremlin8",
@@ -4170,7 +4241,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "Ao_So74R9-ZPTp0CqcGiqzl"
+      "fbtrace_id": "ALvix7blSXHbtb2NbjQZl9f"
      }
     },
     "fb_reels_total_plays": {
@@ -4226,7 +4297,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AKROXKg9YqoO2Mkw9zZPuOi"
+      "fbtrace_id": "AVItW2QVuXImd_O_Gobb7_k"
      }
     }
    },
@@ -4317,7 +4388,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AWc8QZgd23W2XQplrMizlsj"
+      "fbtrace_id": "AcuqJWALa6C0VAVw7UQSAjX"
      }
     },
     "fb_reels_total_plays": {
@@ -4373,7 +4444,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AB7DZQ6JKWqWkmKImp3bGdH"
+      "fbtrace_id": "AKjS4W1nKqpMDbFRKlZT8ul"
      }
     }
    }
@@ -4416,7 +4487,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 2
         }
        ],
        "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
@@ -4430,7 +4501,7 @@
       "message": "(#100) The value must be a valid insights metric",
       "type": "OAuthException",
       "code": 100,
-      "fbtrace_id": "AnQeo8JYr5ADCLrXqV2pEaX"
+      "fbtrace_id": "A7YDZgRf72fKjRNhgFvNnb6"
      }
     },
     "fb_reels_total_plays": {
@@ -4440,7 +4511,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 2
         }
        ],
        "title": "הפעלות במשך אורך החיים",
@@ -4472,7 +4543,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 2463
         }
        ],
        "title": "זמן צפייה ממוצע כולל בסרטון Reels",
@@ -4486,7 +4557,7 @@
       "message": "An unknown error has occurred.",
       "type": "OAuthException",
       "code": 1,
-      "fbtrace_id": "AMMEpm9YQOCk-DAt2jGX765"
+      "fbtrace_id": "ARgTfpUTYS73tTtaf3QlHg3"
      }
     }
    },
@@ -4527,31 +4598,1032 @@
   },
   {
    "id": "2026-12-21-dk70",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7156645
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-21T18:51:38+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1450930470456155/",
+    "length": 47.48,
+    "created_time": "2026-12-21T18:51:38+0000",
+    "is_crossposting_eligible": true,
+    "id": "1450930470456155"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 3
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1450930470456155/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AxgaFzz8zGSCrZh-wKA0cy7"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 3
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1450930470456155/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1450930470456155/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1774
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1450930470456155/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A1cYrq2aAbQHx5inLD6HyAX"
+     }
+    }
+   },
+   "ig": {
+    "id": "17960772630032010",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhOKjqdS0NE/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17960772630032010/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "17960772630032010/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-22-dk71",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6368852
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-22T14:46:01+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1874216107237713/",
+    "length": 43.88,
+    "created_time": "2026-12-22T14:46:01+0000",
+    "is_crossposting_eligible": true,
+    "id": "1874216107237713"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1874216107237713/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AnYCmfCAgDh-kWEJ5D0DfgL"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1874216107237713/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1874216107237713/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 10005
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1874216107237713/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AUI3kZjF1DNX5K_uyfMQqBe"
+     }
+    }
+   },
+   "ig": {
+    "id": "18102704102676989",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhQTL9esBX1/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18102704102676989/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18102704102676989/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-23-dk72",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7463940
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-23T16:29:10+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1199171412480681/",
+    "length": 45.28,
+    "created_time": "2026-12-23T16:29:10+0000",
+    "is_crossposting_eligible": true,
+    "id": "1199171412480681"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1199171412480681/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AzS5QWxJkrrWGAwlolT0lQ9"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1199171412480681/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1199171412480681/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1665
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1199171412480681/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A73rGA9qmqxPaXkm3SVQu7n"
+     }
+    }
+   },
+   "ig": {
+    "id": "18121959779016432",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhTDy22MC34/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18121959779016432/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18121959779016432/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-24-dk73",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 8020131
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-24T16:22:30+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2284951575712095/",
+    "length": 44.48,
+    "created_time": "2026-12-24T16:22:30+0000",
+    "is_crossposting_eligible": true,
+    "id": "2284951575712095"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2284951575712095/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "A-g6IW4_KY7wHN2C-cAj0y4"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2284951575712095/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2284951575712095/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 964
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2284951575712095/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AgXfwsX_11V8B6IN2m-CwnK"
+     }
+    }
+   },
+   "ig": {
+    "id": "18618421822071592",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhVn0rGBWG3/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18618421822071592/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18618421822071592/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-25-dk74",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 5684684
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-25T15:30:38+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/4806280582975157/",
+    "length": 48.2,
+    "created_time": "2026-12-25T15:30:38+0000",
+    "is_crossposting_eligible": true,
+    "id": "4806280582975157"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "4806280582975157/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AWIB2WecoMDY3wTgQClT0D4"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "4806280582975157/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "4806280582975157/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "4806280582975157/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AFSAQHo5U8KqYKyiAYdpbBY"
+     }
+    }
+   },
+   "ig": {
+    "id": "18358723036254231",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhYGsLnBDsu/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18358723036254231/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 11
+       }
+      ]
+     },
+     {
+      "id": "18358723036254231/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 11
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-26-dk75",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6129744
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-26T14:52:40+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1145862518059724/",
+    "length": 43.4,
+    "created_time": "2026-12-26T14:52:40+0000",
+    "is_crossposting_eligible": true,
+    "id": "1145862518059724"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1145862518059724/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "Aha0fdrdXj2A_x1b00aDQKf"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1145862518059724/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1145862518059724/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1145862518059724/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AeV7e_8fa_2lFe4kQ83rX6u"
+     }
+    }
+   },
+   "ig": {
+    "id": "18087165425413756",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhanIigB3gC/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18087165425413756/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     },
+     {
+      "id": "18087165425413756/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-27-dk76",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6223484
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-27T16:36:28+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2143723093172003/",
+    "length": 45.08,
+    "created_time": "2026-12-27T16:36:28+0000",
+    "is_crossposting_eligible": true,
+    "id": "2143723093172003"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2143723093172003/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "AmxC3GBVj3Gmb0wjJ2vw8TD"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2143723093172003/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2143723093172003/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2143723093172003/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "A28y2OgQlX3fm0UIkDCiN3v"
+     }
+    }
+   },
+   "ig": {
+    "id": "18211925557372263",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhdXzlwPsdQ/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18211925557372263/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18211925557372263/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-28-dk77",
@@ -4564,10 +5636,725 @@
   {
    "id": "2026-12-31-dk80",
    "status": "pending"
+  },
+  {
+   "id": "2026-12-20-dk67-ig",
+   "status": "published",
+   "ig": {
+    "id": "18424492582086829",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhLMsJIiFxz/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18424492582086829/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18424492582086829/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-22-dr02b",
+   "status": "published",
+   "fb_video": {
+    "error": {
+     "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+     "type": "GraphMethodException",
+     "code": 100,
+     "error_subcode": 33,
+     "fbtrace_id": "AJNdtr7cbnihhntlMO2940p"
+    }
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "error": {
+      "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "AA7JtOTw3X0cP1Ai-5LeYCk"
+     }
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "Ay88dEOxipNF5Ddghv_fgIY"
+     }
+    },
+    "fb_reels_total_plays": {
+     "error": {
+      "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "A7tJinfaZnGs_eiYA1ZMe8A"
+     }
+    },
+    "fb_reels_replay_count": {
+     "error": {
+      "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "AJR2yT0BvqqUNPKNO3aKvRr"
+     }
+    },
+    "post_video_avg_time_watched": {
+     "error": {
+      "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "AL3crDswMxEriKnDJED3l2g"
+     }
+    },
+    "post_video_views": {
+     "error": {
+      "message": "Unsupported get request. Object with ID '1479318420450624' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read the Graph API documentation at https://developers.facebook.com/docs/graph-api",
+      "type": "GraphMethodException",
+      "code": 100,
+      "error_subcode": 33,
+      "fbtrace_id": "AblhKLTpTbkFKFvDW9RzQX5"
+     }
+    }
+   },
+   "ig": {
+    "id": "18103361315473827",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhQu_cjo1v3/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18103361315473827/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 9
+       }
+      ]
+     },
+     {
+      "id": "18103361315473827/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 12
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-23-dr01c",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 51988149
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-23T18:05:39+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/4647001215547985/",
+    "length": 50.455,
+    "created_time": "2026-12-23T18:05:39+0000",
+    "is_crossposting_eligible": true,
+    "id": "4647001215547985"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 5
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "4647001215547985/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "Ai81Kyu5XwqAzFgC8nQodwQ"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 5
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "4647001215547985/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "4647001215547985/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 11284
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "4647001215547985/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AyT5-5rDupuTe4mXxZbwvyE"
+     }
+    }
+   },
+   "ig": {
+    "id": "17917493241590852",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhTO2APhvF0/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "17917493241590852/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 15
+       }
+      ]
+     },
+     {
+      "id": "17917493241590852/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 17
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-30-dk79",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-01-dk81",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-02-dk82",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-03-dk83",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-04-dk84",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-05-dk85",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-06-dk86",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-07-dk87",
+   "status": "pending"
+  },
+  {
+   "id": "2027-01-08-dk88",
+   "status": "pending"
+  },
+  {
+   "id": "2026-12-27-dr03",
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 70543907
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-27T18:06:57+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1036399802393427/",
+    "length": 68.48,
+    "created_time": "2026-12-27T18:06:57+0000",
+    "is_crossposting_eligible": true,
+    "id": "1036399802393427"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 4
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1036399802393427/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "post_impressions_unique": {
+     "error": {
+      "message": "(#100) The value must be a valid insights metric",
+      "type": "OAuthException",
+      "code": 100,
+      "fbtrace_id": "ApxsCEs9OG_OCknZpJ9QnPU"
+     }
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 4
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1036399802393427/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1036399802393427/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 24279
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1036399802393427/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_views": {
+     "error": {
+      "message": "An unknown error has occurred.",
+      "type": "OAuthException",
+      "code": 1,
+      "fbtrace_id": "AP3tYhn6XCP4XB5OfIH55yp"
+     }
+    }
+   },
+   "ig": {
+    "id": "18216134209369360",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhdiOQNpZGH/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18216134209369360/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     },
+     {
+      "id": "18216134209369360/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 5
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-29-sq02",
+   "status": "pending"
   }
  ],
  "page_reels": {
   "data": [
+   {
+    "id": "1036399802393427",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 70543907
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-27T18:06:57+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-27T18:06:57+0000"
+   },
+   {
+    "id": "2143723093172003",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6223484
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-27T16:36:28+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-27T16:36:28+0000"
+   },
+   {
+    "id": "1145862518059724",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6129744
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-26T14:52:40+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-26T14:52:40+0000"
+   },
+   {
+    "id": "4806280582975157",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 5684684
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-25T15:30:38+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-25T15:30:38+0000"
+   },
+   {
+    "id": "2284951575712095",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 8020131
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-24T16:22:30+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-24T16:22:30+0000"
+   },
+   {
+    "id": "29641020682191878",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 16912765
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-23T21:29:53+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-23T21:29:53+0000"
+   },
+   {
+    "id": "4647001215547985",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 51988149
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-23T18:05:39+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-23T18:05:39+0000"
+   },
+   {
+    "id": "1199171412480681",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7463940
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-23T16:29:10+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-23T16:29:10+0000"
+   },
+   {
+    "id": "1874216107237713",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 6368852
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-22T14:46:01+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-22T14:46:01+0000"
+   },
+   {
+    "id": "1450930470456155",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 7156645
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-21T18:51:38+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-21T18:51:38+0000"
+   },
    {
     "id": "1029348350236909",
     "status": {
@@ -4751,10 +6538,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-13T17:01:53+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4775,10 +6558,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-12T18:53:04+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4799,10 +6578,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-12T03:14:39+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4823,10 +6598,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-10T18:54:48+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4847,10 +6618,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-09T12:39:09+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4871,10 +6638,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-08T14:15:03+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4895,10 +6658,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-07T13:07:06+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4919,10 +6678,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-06T13:15:37+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -5035,253 +6790,14 @@
     },
     "published": true,
     "created_time": "2026-12-01T12:13:22+0000"
-   },
-   {
-    "id": "1477420840619725",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 8205225
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-30T23:39:41+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-30T23:39:41+0000"
-   },
-   {
-    "id": "1934472797932803",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6885781
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-29T19:09:45+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-29T19:09:45+0000"
-   },
-   {
-    "id": "1173886388449792",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6677389
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-28T13:31:53+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-28T13:31:53+0000"
-   },
-   {
-    "id": "1900313441143487",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 7257486
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-27T13:45:31+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-27T13:45:31+0000"
-   },
-   {
-    "id": "2190011978216122",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6871772
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-26T12:14:34+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-26T12:14:34+0000"
-   },
-   {
-    "id": "3555324508011064",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6392325
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-25T20:08:08+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-25T20:08:08+0000"
-   },
-   {
-    "id": "1689829159394019",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6154237
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-24T17:30:46+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-24T17:30:46+0000"
-   },
-   {
-    "id": "4620783881497766",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 7063205
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-23T22:02:37+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-23T22:02:37+0000"
-   },
-   {
-    "id": "2360812654697843",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6539186
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-22T14:52:00+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-22T14:52:00+0000"
-   },
-   {
-    "id": "1431433665368412",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete"
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-11-21T11:41:16+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-11-21T11:41:16+0000"
    }
   ],
   "paging": {
    "cursors": {
-    "before": "QVFIVERKTVg1NVN4ak94WXFfWENHSXlmNk1DS0ROby1nNEFwcnNDNHV5OWo5NHBXTENGdmhscHdBaktDYVRRYUN2YUpfSS02MnlpTHUxM1RFeGJ6aVdKUWRB",
-    "after": "QVFIVDdhNVNqSXhSV1NvRnl6UTZAJWGdPRFppdjIyZA2FXdFB1OHBIblpUQ05lMVVHNnBubm9YZA281TXdYREhJQTQ1UHhrQ0xhb2ZA6bzJfOEx1VFllWmdwaXp3"
+    "before": "QVFIVHRZANm90VHMxVEstdjRLcXIwUEJBdlNQcE90ZA1NEbjFjRTgyMjRTNnR2RDFxYVc2TEdTbzl2elFRZAWNXc0pRNmpfWUN6bFp5QmRPSHMxODlLalhwVmFn",
+    "after": "QVFIVG8yV3g5elRKc1lDNnptYXVrY2dLRVA5Q0ZAtQlFlZATVMMXdvVlBoQ3FFU2RPUDdUNHM2QmtrczlKbjJHbUhJX0F2Qjh0QXNETUNmdVBqSWQyby1zZAnlR"
    },
-   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTUeP4ZAYOgzbtxYg2e2MTgy5fu5vU65GxyiAvMJg5B7b657NHZA9yqaAu3glMceyRvySM0lpyYTciZAavc7DkSzDr5ZCZCAbdb2fjT53620NrPaqj2XzaIfVNL2jlEFptAboMcDYjC97SoK99UkOhuE0YZCXOKcmoTRBlWRdBPotCeTs4oBrcFMtMz&after=QVFIVDdhNVNqSXhSV1NvRnl6UTZAJWGdPRFppdjIyZA2FXdFB1OHBIblpUQ05lMVVHNnBubm9YZA281TXdYREhJQTQ1UHhrQ0xhb2ZA6bzJfOEx1VFllWmdwaXp3"
+   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTcZCRAoLqRyLZCuJMbPErGGO3BgyAPwyEXeNb140ZBeYtvurNcy07yVZClSag9mcJZB1DtHYZCzZBqcWrEkusDCYDWmm9akVDq9cNyLNrDZAMVgZAfcfjGe9tIZCsZAzaZCJXTKElHIkwZB8AxZAD9svQSR2WbomOGsgZCZBvMmrkyJumPBr4ZAHCtgS18gjDYFdHDZBZC6&after=QVFIVG8yV3g5elRKc1lDNnptYXVrY2dLRVA5Q0ZAtQlFlZATVMMXdvVlBoQ3FFU2RPUDdUNHM2QmtrczlKbjJHbUhJX0F2Qjh0QXNETUNmdVBqSWQyby1zZAnlR"
   }
  }
 }
