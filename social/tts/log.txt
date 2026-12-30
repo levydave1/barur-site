@@ -1,5 +1,4 @@
-run 2026-12-30T19:27:16.095393
-voices error 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission voices_read to execute this operation.","status":"missing_permissions","request_id":"41bba5e5755cb014eecacae4934daa94"}}
-ok social/tts/out/cups-intro.mp3 49780
-ok social/tts/out/cups-choose.mp3 66498
-ok social/tts/out/cups-punch.mp3 90740
+run 2026-12-30T19:53:55.952334
+voices error 401 {"detail":{"type":"authentication_error","code":"unauthorized","message":"The API key you used is missing the permission voices_read to execute this operation.","status":"missing_permissions","request_id":"b71c676d8ac881f3e74df89be932702b"}}
+ok social/tts/out/cups-punch2.mp3 107458
+ok social/tts/out/cups-end2.mp3 108712
