@@ -42,5 +42,38 @@
    "style": 0.6
   },
   "text": "[mischievously] יכולים למצוא את השדון בתמונה?"
+ },
+ {
+  "name": "cups-intro",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.75,
+   "style": 0.6
+  },
+  "text": "[mischievously] עקבו אחרי השדון. אל תמצמצו."
+ },
+ {
+  "name": "cups-choose",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.75,
+   "style": 0.6
+  },
+  "text": "[mischievously] איפה הוא? הקישו פעמיים כשהכוס שלכם נדלקת."
+ },
+ {
+  "name": "cups-punch",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.75,
+   "style": 0.6
+  },
+  "text": "[mischievously] תפסתם אותו? יפה. [confident] בבנק, הכוסות מסתובבות הרבה יותר מהר."
  }
 ]
