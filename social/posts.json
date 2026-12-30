@@ -2546,8 +2546,18 @@
         "facebook",
         "instagram"
       ],
-      "status": "pending",
-      "format": "reel"
+      "status": "published",
+      "format": "reel",
+      "results": {
+        "facebook": {
+          "id": "29684137027864114",
+          "at": "2026-12-30T13:49+02:00"
+        },
+        "instagram": {
+          "id": "18425433112082464",
+          "at": "2026-12-30T13:51+02:00"
+        }
+      }
     },
     {
       "id": "2027-01-01-dk81",
