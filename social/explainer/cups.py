@@ -18,6 +18,15 @@ LEVEL = int(os.environ.get('LEVEL', 1)); GAME = int(os.environ.get('GAME', 1))
 LEVEL_COLORS = {1: (38, 166, 84), 2: (232, 178, 20), 3: (238, 120, 28), 4: (214, 48, 48), 5: (112, 48, 168)}
 CUP_COLORS = {1: (17, 151, 138), 2: (38, 108, 204), 3: (214, 160, 36), 4: (206, 66, 58), 5: (126, 72, 188)}
 LCOL = LEVEL_COLORS[LEVEL]; CCOL = CUP_COLORS[GAME]
+# per-episode: punch VO, its 3 on-screen lines, when lines 2/3 start inside the VO, cup the gremlin ends under (1=right)
+EPISODES = {
+    (1, 1): dict(vo='cups-punch2', lines=('תפסתם אותו? יפה.', 'אבל גם הבנק יודע להחביא...', 'בעיקר את העלות האמיתית.'), p2=2.35, p3=4.55, target=3),
+    (1, 2): dict(vo='cups-p12', lines=('מצאתם? כל הכבוד.', 'בבנק...', 'את הכוס הזאת אף אחד לא מרים.'), p2=2.5, p3=3.63, target=1),
+    (1, 3): dict(vo='cups-p13', lines=('ניצחתם? יופי.', 'רק שבבנק...', 'הכוסות מסתובבות שלושים שנה.'), p2=2.42, p3=3.74, target=2),
+    (1, 4): dict(vo='cups-p14', lines=('קל, נכון?', 'עכשיו תנסו למצוא אותו...', 'בתוך שלושה מסלולים.'), p2=1.6, p3=3.55, target=3),
+    (1, 5): dict(vo='cups-p15', lines=('סיימתם את רמה 1.', 'הבנק?', 'הוא עוד לא התחיל לערבב.'), p2=1.95, p3=2.92, target=1),
+}
+EP = EPISODES[(LEVEL, GAME)]
 def mixc(c, o, f): return tuple(int(a * (1 - f) + b * f) for a, b in zip(c, o))
 PREVIEW = os.environ.get('PREVIEW')
 YEL = (255, 214, 64); RED = (235, 60, 60); WHITE = (255, 255, 255)
@@ -162,16 +171,22 @@ SLOTNUM = {i: text_img(str(i + 1), 50, (226, 196, 150), 700) for i in range(3)}
 
 # ---------------- timeline ----------------
 T_INTRO = 3.4
-random.seed(SEED)
-swaps = []; t = T_INTRO + 0.15; dur = 0.62; pos = 1   # gremlin starts center
-pairs = [(0, 1), (1, 2), (0, 2)]
-for k in range(10):
-    a, b = random.choice(pairs)
-    swaps.append((t, dur, a, b)); t += dur + 0.06
-    if pos == a: pos = b
-    elif pos == b: pos = a
-    dur = max(0.30, dur * 0.9)
-GPOS = pos
+def gen_swaps(seed):
+    random.seed(seed)
+    sw = []; t = T_INTRO + 0.15; dur = 0.62; pos = 1   # gremlin starts center
+    pairs = [(0, 1), (1, 2), (0, 2)]; last = None
+    for k in range(10):
+        a, b = random.choice([pp for pp in pairs if pp != last]); last = (a, b)
+        sw.append((t, dur, a, b)); t += dur + 0.06
+        if pos == a: pos = b
+        elif pos == b: pos = a
+        dur = max(0.30, dur * 0.9)
+    return sw, pos, t
+SEED = 7 if (LEVEL, GAME) == (1, 1) else LEVEL * 1000 + GAME * 37
+while True:
+    swaps, GPOS, t = gen_swaps(SEED)
+    if GPOS == EP['target'] - 1: break
+    SEED += 1
 T_SHUF_END = t + 0.1
 T_CHOOSE = T_SHUF_END            # instruction
 T_CYCLE = T_CHOOSE + 3.3         # highlights start
@@ -249,9 +264,9 @@ I2 = outlined('כשהכוס שלכם נדלקת', 78, WHITE, stroke=9)
 LOCK = outlined('ננעל!', 130, YEL, stroke=12)
 EMPTY = outlined('ריק', 70, WHITE, stroke=8)
 FOUND = outlined('הנה הוא!', 110, YEL, stroke=11)
-P1 = outlined('תפסתם אותו? יפה.', 86, WHITE, stroke=9)
-P2 = outlined('אבל גם הבנק יודע להחביא...', 72, YEL, stroke=9)
-P3 = outlined('בעיקר את העלות האמיתית.', 80, YEL, stroke=10)
+P1 = outlined(EP['lines'][0], 86, WHITE, stroke=9)
+P2 = outlined(EP['lines'][1], 72 if len(EP['lines'][1]) > 14 else 84, YEL, stroke=9)
+P3 = outlined(EP['lines'][2], 80 if len(EP['lines'][2]) < 24 else 72, YEL, stroke=10)
 
 LOGO_END = Image.open(f'{LOGO}/logo-horizontal-color.png').convert('RGBA')
 LOGO_END = LOGO_END.resize((560, int(LOGO_END.height * 560 / LOGO_END.width)), Image.LANCZOS)
@@ -420,8 +435,8 @@ def load_mp3(p, skip=0):
 def dur_of(p, skip=0): return len(load_mp3(p, skip)) / SR
 
 VO = [('cups-intro.mp3', 0.75, 0), ('cups-choose.mp3', None, 0), ('cups-punch.mp3', None, 0)]
-have_vo = all(os.path.exists(TTS + v) for v in ('cups-intro.mp3', 'cups-choose.mp3', 'cups-punch2.mp3', 'cups-end2.mp3'))
-VO[1] = ('cups-choose.mp3', T_CHOOSE + 0.05, 0); VO[2] = ('cups-punch2.mp3', T_PUNCH + 0.05, 0)
+have_vo = all(os.path.exists(TTS + v) for v in ('cups-intro.mp3', 'cups-choose.mp3', EP['vo'] + '.mp3', 'cups-end2.mp3'))
+VO[1] = ('cups-choose.mp3', T_CHOOSE + 0.05, 0); VO[2] = (EP['vo'] + '.mp3', T_PUNCH + 0.05, 0)
 # punch sync: "tafastem oto? yafe." then "babank..." -- approximate split points (refined from silence detection)
 PUNCH2, PUNCH3 = T_PUNCH + 1.6, T_PUNCH + 2.7
 E_T = [0.2, 1.4, 2.8, 4.3]
@@ -439,8 +454,8 @@ def silences(x, thr=0.02, min_len=0.12):
     return res
 
 if have_vo:
-    pv = load_mp3(TTS + 'cups-punch2.mp3')
-    PUNCH2 = T_PUNCH + 0.05 + 2.35; PUNCH3 = T_PUNCH + 0.05 + 4.55
+    pv = load_mp3(TTS + EP['vo'] + '.mp3')
+    PUNCH2 = T_PUNCH + 0.05 + EP['p2']; PUNCH3 = T_PUNCH + 0.05 + EP['p3']
     T_CRAZY = PUNCH2 - 0.1
     T_END = T_PUNCH + 0.05 + len(pv) / SR + 0.5
     END_VO_SKIP = 0
