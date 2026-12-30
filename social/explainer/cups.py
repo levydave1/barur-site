@@ -51,7 +51,8 @@ def make_bg():
     yy, xx = np.mgrid[0:H, 0:W]
     spot = np.exp(-(((xx - W / 2) / 520) ** 2 + ((yy - 1150) / 620) ** 2))
     arr += spot[..., None] * np.array([30, 110, 100]) * 0.55
-    im = Image.fromarray(arr.clip(0, 255).astype(np.uint8)).convert('RGBA')
+    back_ = Image.fromarray(arr.clip(0, 255).astype(np.uint8)).convert('RGBA')
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
     # table (perspective)
     d.polygon([(-40, 1500), (W + 40, 1500), (W - 60, 1180), (60, 1180)], fill=(236, 230, 216))
@@ -60,8 +61,20 @@ def make_bg():
         f = (yy - 1560) / (H - 1560); d.line([(0, yy), (W, yy)], fill=(int(10 + 8 * (1 - f)), int(70 * (1 - f) + 30), int(66 * (1 - f) + 40)))
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([0, 1500, W, 1520], fill=(0, 0, 0, 90))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
-    return im
-BG = make_bg()
+    return back_, im
+BG, TABLE = make_bg()
+
+# banker: keyed, cut just below the paws with a soft fade
+_b = keyed(os.path.dirname(os.path.abspath(__file__)) + '/assets/banker1.jpg')
+BW = 700
+_b = _b.resize((BW, int(_b.height * BW / _b.width)), Image.LANCZOS)
+CUT = int(_b.height * 0.86)
+_b = _b.crop((0, 0, BW, CUT))
+_fa = np.asarray(_b.getchannel('A')).astype(np.float32)
+_fa[-40:] *= np.linspace(1, 0, 40)[:, None]
+_b.putalpha(Image.fromarray(_fa.astype(np.uint8)))
+BANKER = _b
+BANKER_BOTTOM = 1250
 
 CW, CH = 280, 330   # cup bottom-rim width, height
 def make_cup(glow=False):
@@ -211,9 +224,33 @@ def tap_fx(im, x, y, tt):
         sc = 0.3 + 0.8 * back(min(1, q * 1.6)); al = 1 - prog(tt, 1.05, 0.3)
         paste(im, HEART, x, y - 40 * q, scale=sc, alpha=al)
 
+def banker_pose(t):
+    """x offset, y offset, angle, scale"""
+    dx = 0; dy = 6 * math.sin(t * 3.1); ang = 1.5 * math.sin(t * 1.7); sc = 1
+    for (t0, d, a_, b_) in swaps:
+        if t0 - 0.1 <= t < t0 + d + 0.1:
+            f = math.sin(math.pi * clamp((t - t0) / d))
+            mid = (XS[a_] + XS[b_]) / 2 - 540
+            dx = mid * 0.25 * f; ang = -mid / 300 * 6 * f + 3 * math.sin(t * 14) * f; dy -= 10 * f
+    if T_CRAZY <= t < T_END:
+        k = ease(prog(t, T_CRAZY, 0.3)); dx = 40 * math.sin((t - T_CRAZY) * 7.5) * k; ang = 6 * math.sin((t - T_CRAZY) * 7.5) * k
+    if T_REVEAL - 0.1 <= t < T_PUNCH:          # jolt when the gremlin is exposed
+        q = prog(t, LIFTS[GPOS], 0.5)
+        if 0 < q < 1: dy += -30 * math.sin(math.pi * q); ang += 4 * math.sin(q * 25) * (1 - q)
+    return dx, dy, ang, sc
+
+def draw_banker(im, t):
+    if t >= T_END + 0.4: return
+    dx, dy, ang, sc = banker_pose(t)
+    b = BANKER.rotate(ang, resample=Image.BICUBIC, expand=True, center=(BW / 2, CUT)) if abs(ang) > 0.2 else BANKER
+    a = ease(prog(t, 0.0, 0.4))
+    paste(im, b, 540 + dx, BANKER_BOTTOM - b.height / 2 + dy + 60 * (1 - a), alpha=a)
+
 # ---------------- frame ----------------
 def frame(t):
     im = BG.copy()
+    draw_banker(im, t)
+    im.alpha_composite(TABLE)
     for i in range(3): paste(im, SLOTNUM[i], XS[i], 1455)
     crazy = T_CRAZY <= t < T_END
     # cups
@@ -231,7 +268,8 @@ def frame(t):
     show_g = (t < T_INTRO) or (T_REVEAL <= t < T_CRAZY) or t >= T_END
     if show_g and t < T_END:
         hole_x = gx
-        paste(im, HOLE, hole_x, RIM_Y - 4)
+        glift = -lift_y(GPOS if t >= T_INTRO else 1, t)
+        paste(im, HOLE, hole_x, RIM_Y - 4, scale=0.88, alpha=clamp(glift / 120))
         g = GREM
         if t < T_INTRO:
             q = prog(t, 0.45, 0.4); rise = back(q) if q < 1 else 1
@@ -270,37 +308,37 @@ def frame(t):
         paste(im, cup, x, cy, scale=s)
     # ---- overlays ----
     if t < T_END:
-        a = 1 - ease(prog(t, T_PUNCH - 0.3, 0.3))
-        paste(im, TITLE_S, W / 2, 330, alpha=ease(prog(t, 0.0, 0.3)) * a)
-        paste(im, TITLE, W / 2, 440, scale=0.6 + 0.4 * back(prog(t, 0.1, 0.4)), alpha=ease(prog(t, 0.1, 0.3)) * a)
-    if 1.0 <= t < T_SHUF_END:
-        q = prog(t, 1.0, 0.35); paste(im, FOLLOW, W / 2, 640, scale=0.7 + 0.3 * back(q), alpha=ease(q) * (1 - prog(t, T_SHUF_END - 0.3, 0.3)))
+        a = 1 - ease(prog(t, T_INTRO - 0.4, 0.3))
+        paste(im, TITLE_S, W / 2, 300, alpha=ease(prog(t, 0.0, 0.3)) * a)
+        paste(im, TITLE, W / 2, 405, scale=0.6 + 0.4 * back(prog(t, 0.1, 0.4)), alpha=ease(prog(t, 0.1, 0.3)) * a)
+    if T_INTRO - 0.2 <= t < T_SHUF_END:
+        q = prog(t, T_INTRO - 0.2, 0.35); paste(im, FOLLOW, W / 2, 360, scale=0.7 + 0.3 * back(q), alpha=ease(q) * (1 - prog(t, T_SHUF_END - 0.3, 0.3)))
     if T_CHOOSE <= t < T_LOCK:
         a = 1 - prog(t, T_LOCK - 0.2, 0.2)
-        q = prog(t, T_CHOOSE, 0.35); paste(im, I1, W / 2, 620, scale=0.6 + 0.4 * back(q), alpha=ease(q) * a)
-        q = prog(t, T_CHOOSE + 0.4, 0.35); paste(im, I2, W / 2, 740, alpha=ease(q) * a)
+        q = prog(t, T_CHOOSE, 0.35); paste(im, I1, W / 2, 330, scale=0.6 + 0.4 * back(q), alpha=ease(q) * a)
+        q = prog(t, T_CHOOSE + 0.4, 0.35); paste(im, I2, W / 2, 450, alpha=ease(q) * a)
         if t < T_CYCLE:   # demo tap in the middle of the screen
-            tap_fx(im, W / 2, 900, t - T_CHOOSE - 0.5)
+            tap_fx(im, W / 2, 1100, t - T_CHOOSE - 0.5)
     if hl is not None:
         tt = t - T_CYCLE - hl * HL
         x = XS[hl]
-        paste(im, NUMS[hl], x, 905, scale=0.5 + 0.5 * back(prog(tt, 0, 0.3)), alpha=ease(prog(tt, 0, 0.2)) * (1 - prog(tt, HL - 0.15, 0.15)))
+        paste(im, NUMS[hl], x, 640, scale=0.5 + 0.5 * back(prog(tt, 0, 0.3)), alpha=ease(prog(tt, 0, 0.2)) * (1 - prog(tt, HL - 0.15, 0.15)))
         tap_fx(im, x, 1150, tt)
     if T_LOCK <= t < T_REVEAL + 0.3:
-        q = prog(t, T_LOCK, 0.3); paste(im, LOCK, W / 2, 700, scale=0.5 + 0.5 * back(q), alpha=ease(q) * (1 - prog(t, T_REVEAL, 0.3)))
+        q = prog(t, T_LOCK, 0.3); paste(im, LOCK, W / 2, 380, scale=0.5 + 0.5 * back(q), alpha=ease(q) * (1 - prog(t, T_REVEAL, 0.3)))
     if T_REVEAL <= t < T_PUNCH:
         for e in empties:
             q = prog(t, LIFTS[e] + 0.25, 0.25)
             paste(im, EMPTY, XS[e], 1250, scale=0.7 + 0.3 * back(q), alpha=ease(q) * (1 - prog(t, T_PUNCH - 0.3, 0.3)))
         q = prog(t, LIFTS[GPOS] + 0.3, 0.3)
-        paste(im, FOUND, W / 2, 600, scale=0.5 + 0.5 * back(q), alpha=ease(q) * (1 - prog(t, T_PUNCH - 0.2, 0.2)))
+        paste(im, FOUND, W / 2, 380, scale=0.5 + 0.5 * back(q), alpha=ease(q) * (1 - prog(t, T_PUNCH - 0.2, 0.2)))
         if LIFTS[GPOS] <= t < LIFTS[GPOS] + 0.15:
             im.alpha_composite(Image.new('RGBA', (W, H), (255, 255, 255, int(150 * (1 - (t - LIFTS[GPOS]) / 0.15)))))
     if T_PUNCH <= t < T_END:
         a = 1 - prog(t, T_END - 0.25, 0.25)
-        q = prog(t, T_PUNCH + 0.05, 0.3); paste(im, P1, W / 2, 520, scale=0.7 + 0.3 * back(q), alpha=ease(q) * a)
-        q = prog(t, PUNCH2, 0.3); paste(im, P2, W / 2, 680, alpha=ease(q) * a)
-        q = prog(t, PUNCH3, 0.3); paste(im, P3, W / 2, 810, scale=0.7 + 0.3 * back(q), alpha=ease(q) * a)
+        q = prog(t, T_PUNCH + 0.05, 0.3); paste(im, P1, W / 2, 300, scale=0.7 + 0.3 * back(q), alpha=ease(q) * a)
+        q = prog(t, PUNCH2, 0.3); paste(im, P2, W / 2, 425, alpha=ease(q) * a)
+        q = prog(t, PUNCH3, 0.3); paste(im, P3, W / 2, 540, scale=0.7 + 0.3 * back(q), alpha=ease(q) * a)
     if t >= T_END:
         im = endcard(t - T_END, im)
     return im
