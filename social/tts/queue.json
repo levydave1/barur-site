@@ -97,5 +97,49 @@
    "style": 0.6
   },
   "text": "[confident] העלויות הנסתרות במשכנתה לא תמיד נראות לעין. אבל אנחנו... יודעים איפה לחפש."
+ },
+ {
+  "name": "cups-p12",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.75,
+   "style": 0.6
+  },
+  "text": "[mischievously] מצאתם? כל הכבוד. [sarcastic] בבנק... את הכוס הזאת אף אחד לא מרים."
+ },
+ {
+  "name": "cups-p13",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.75,
+   "style": 0.6
+  },
+  "text": "[mischievously] ניצחתם? יופי. [sarcastic] רק שבבנק... הכוסות מסתובבות שלושים שנה."
+ },
+ {
+  "name": "cups-p14",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.75,
+   "style": 0.6
+  },
+  "text": "[mischievously] קל, נכון? [sarcastic] עכשיו תנסו למצוא אותו... בתוך שלושה מסלולים."
+ },
+ {
+  "name": "cups-p15",
+  "voice_id": "pFZP5JQG7iQjIQuC4Bku",
+  "model": "eleven_v4",
+  "settings": {
+   "stability": 0.3,
+   "similarity_boost": 0.75,
+   "style": 0.6
+  },
+  "text": "[mischievously] סיימתם את רמה אחת. [sarcastic] הבנק? הוא עוד לא התחיל לערבב."
  }
 ]
