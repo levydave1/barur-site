@@ -14,6 +14,11 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 TTS = REPO + '/social/tts/out/'
 OUT = sys.argv[1] if len(sys.argv) > 1 else '/home/claude/cups.mp4'
 SEED = int(sys.argv[2]) if len(sys.argv) > 2 else 7
+LEVEL = int(os.environ.get('LEVEL', 1)); GAME = int(os.environ.get('GAME', 1))
+LEVEL_COLORS = {1: (38, 166, 84), 2: (232, 178, 20), 3: (238, 120, 28), 4: (214, 48, 48), 5: (112, 48, 168)}
+CUP_COLORS = {1: (17, 151, 138), 2: (38, 108, 204), 3: (214, 160, 36), 4: (206, 66, 58), 5: (126, 72, 188)}
+LCOL = LEVEL_COLORS[LEVEL]; CCOL = CUP_COLORS[GAME]
+def mixc(c, o, f): return tuple(int(a * (1 - f) + b * f) for a, b in zip(c, o))
 PREVIEW = os.environ.get('PREVIEW')
 YEL = (255, 214, 64); RED = (235, 60, 60); WHITE = (255, 255, 255)
 
@@ -64,7 +69,14 @@ def make_bg():
     return back_, im
 _bg = Image.open(os.path.dirname(os.path.abspath(__file__)) + '/assets/bankbg.jpg').convert('RGB')
 _bg = _bg.resize((W, int(_bg.height * W / _bg.width)), Image.LANCZOS).crop((0, 0, W, H))
-_bg = Image.blend(_bg, Image.new('RGB', (W, H), (8, 16, 30)), 0.22)
+_bg = Image.blend(_bg, Image.new('RGB', (W, H), (8, 16, 30)), 0.22 + 0.08 * (LEVEL - 1))
+if LEVEL > 1:   # each level: darker edges + more red-gold from the vault
+    _yy, _xx = np.mgrid[0:H, 0:W]
+    _v = np.clip(((_xx - W / 2) / (W * 0.62)) ** 2 + ((_yy - H * 0.45) / (H * 0.6)) ** 2, 0, 1)[..., None]
+    _a = np.asarray(_bg).astype(np.float32)
+    _a *= 1 - _v * 0.18 * (LEVEL - 1)
+    _a[..., 0] *= 1 + 0.05 * (LEVEL - 1); _a[..., 2] *= 1 - 0.05 * (LEVEL - 1)
+    _bg = Image.fromarray(_a.clip(0, 255).astype(np.uint8))
 BG = _bg.convert('RGBA'); TABLE = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 
 # banker: keyed, cut just below the paws with a soft fade
@@ -80,7 +92,8 @@ BANKER = _b
 BANKER_BOTTOM = 1352
 
 CW, CH = 280, 330   # cup bottom-rim width, height
-def make_cup(glow=False):
+def make_cup(glow=False, base=None):
+    base = base or CCOL
     S = 2; w, h = (CW + 80) * S, (CH + 80) * S
     im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     cx = w / 2; rim = h - 40 * S; top = rim - CH * S
@@ -90,7 +103,7 @@ def make_cup(glow=False):
     for i in range(int(2 * bw)):
         xx = cx - bw + i; f = i / (2 * bw)
         shade = 0.55 + 0.75 * math.exp(-((f - 0.33) / 0.22) ** 2) * 0.6 + 0.25 * (1 - abs(f - 0.5) * 2)
-        col = tuple(int(clamp(c * shade, 0, 255)) for c in (TQL if not glow else (40, 200, 180)))
+        col = tuple(int(clamp(c * shade, 0, 255)) for c in (base if not glow else mixc(base, (255, 255, 255), 0.3)))
         bd.line([(xx, 0), (xx, h)], fill=col + (255,))
     m = Image.new('L', (w, h), 0); md = ImageDraw.Draw(m)
     md.polygon([(cx - bw, rim), (cx + bw, rim), (cx + tw_, top), (cx - tw_, top)], fill=255)
@@ -98,12 +111,12 @@ def make_cup(glow=False):
     md.ellipse([cx - tw_, top - 16 * S, cx + tw_, top + 16 * S], fill=255)
     im.paste(body, (0, 0), m)
     d = ImageDraw.Draw(im)
-    d.ellipse([cx - tw_, top - 16 * S, cx + tw_, top + 16 * S], fill=(150, 225, 212, 255))   # top (closed bottom of cup)
+    d.ellipse([cx - tw_, top - 16 * S, cx + tw_, top + 16 * S], fill=mixc(base, (255, 255, 255), 0.55) + (255,))   # top (closed bottom of cup)
     # rings
     for k, yy in enumerate([0.22, 0.30]):
         y0 = top + (rim - top) * yy; hw = tw_ + (bw - tw_) * yy
-        d.arc([cx - hw, y0 - 14 * S, cx + hw, y0 + 14 * S], 0, 180, fill=(8, 80, 74, 255), width=5 * S)
-    d.arc([cx - bw, rim - 22 * S, cx + bw, rim + 22 * S], 0, 180, fill=(170, 235, 222, 255), width=8 * S)
+        d.arc([cx - hw, y0 - 14 * S, cx + hw, y0 + 14 * S], 0, 180, fill=mixc(base, (0, 0, 0), 0.55) + (255,), width=5 * S)
+    d.arc([cx - bw, rim - 22 * S, cx + bw, rim + 22 * S], 0, 180, fill=mixc(base, (255, 255, 255), 0.62) + (255,), width=8 * S)
     # highlight
     hl = Image.new('RGBA', (w, h), (0, 0, 0, 0)); hd = ImageDraw.Draw(hl)
     hd.polygon([(cx - bw * 0.62, rim - 30 * S), (cx - bw * 0.42, rim - 30 * S), (cx - tw_ * 0.35, top + 30 * S), (cx - tw_ * 0.6, top + 30 * S)], fill=(255, 255, 255, 80))
@@ -207,7 +220,28 @@ def lift_y(pos, t):
     return 0
 
 # ---------------- text ----------------
-TITLE_S = outlined('שדון הריבית', 70, YEL, stroke=8)
+TITLE_S = outlined('שדון הריבית', 58, YEL, stroke=7)
+def make_banner():
+    t = text_img(f'רמה {LEVEL}  •  משחקון {GAME}', 66, WHITE, 700)
+    pw, ph = t.width + 110, 196
+    b = rounded(pw, ph, ph // 2, LCOL + (255,), shadow=True)
+    hi = Image.new('RGBA', b.size, (0, 0, 0, 0))
+    ImageDraw.Draw(hi).rounded_rectangle([30 + 14, 30 + 8, 30 + pw - 14, 30 + 70], 40, fill=(255, 255, 255, 40))
+    b.alpha_composite(hi)
+    ImageDraw.Draw(b).rounded_rectangle([30, 30, 30 + pw, 30 + ph], ph // 2, outline=(255, 255, 255, 230), width=5)
+    paste(b, t, b.width / 2, 30 + 62)
+    return b
+def dot(on, done):
+    im = Image.new('RGBA', (60, 60), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    if on: d.ellipse([4, 4, 56, 56], fill=WHITE + (255,))
+    elif done: d.ellipse([12, 12, 48, 48], fill=(255, 255, 255, 200))
+    else: d.ellipse([12, 12, 48, 48], outline=(255, 255, 255, 150), width=4)
+    return im
+DOTS = [dot(i + 1 == GAME, i + 1 < GAME) for i in range(5)]
+BANNER = make_banner()
+for _i in range(5): paste(BANNER, DOTS[_i].resize((44, 44), Image.LANCZOS), BANNER.width / 2 + (2 - _i) * 52, 30 + 148)
+CHIP_T = text_img(f'רמה {LEVEL} · {GAME}/5', 36, WHITE, 700)
+CHIP = rounded(CHIP_T.width + 44, 60, 30, LCOL + (235,)); paste(CHIP, CHIP_T, CHIP.width / 2, CHIP.height / 2 - 2)
 TITLE = outlined('משחק הכוסות', 116, WHITE, stroke=11)
 FOLLOW = outlined('עקבו אחרי השדון', 84, WHITE, stroke=9)
 I1 = outlined('הקישו פעמיים', 104, YEL, stroke=10)
@@ -328,8 +362,12 @@ def frame(t):
     # ---- overlays ----
     if t < T_END:
         a = 1 - ease(prog(t, T_INTRO - 0.4, 0.3))
-        paste(im, TITLE_S, W / 2, 300, alpha=ease(prog(t, 0.0, 0.3)) * a)
-        paste(im, TITLE, W / 2, 405, scale=0.6 + 0.4 * back(prog(t, 0.1, 0.4)), alpha=ease(prog(t, 0.1, 0.3)) * a)
+        paste(im, TITLE_S, W / 2, 225, alpha=ease(prog(t, 0.0, 0.3)) * a)
+        paste(im, TITLE, W / 2, 318, scale=0.6 + 0.4 * back(prog(t, 0.05, 0.4)), alpha=ease(prog(t, 0.05, 0.3)) * a)
+        q = prog(t, 0.35, 0.4)
+        paste(im, BANNER, W / 2, 465, scale=(0.5 + 0.5 * back(q)) * (1 + 0.02 * math.sin(t * 7)), alpha=ease(q) * a)
+    if T_INTRO - 0.4 <= t < T_END:
+        q = prog(t, T_INTRO - 0.2, 0.35); paste(im, CHIP, W - 40 - CHIP.width / 2, 215, alpha=ease(q) * (1 - prog(t, T_END - 0.3, 0.3)))
     if T_INTRO - 0.2 <= t < T_SHUF_END:
         q = prog(t, T_INTRO - 0.2, 0.35); paste(im, FOLLOW, W / 2, 360, scale=0.7 + 0.3 * back(q), alpha=ease(q) * (1 - prog(t, T_SHUF_END - 0.3, 0.3)))
     if T_CHOOSE <= t < T_LOCK:
