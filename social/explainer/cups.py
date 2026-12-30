@@ -62,7 +62,10 @@ def make_bg():
     sh = Image.new('RGBA', (W, H), (0, 0, 0, 0)); ImageDraw.Draw(sh).rectangle([0, 1500, W, 1520], fill=(0, 0, 0, 90))
     im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(6)))
     return back_, im
-BG, TABLE = make_bg()
+_bg = Image.open(os.path.dirname(os.path.abspath(__file__)) + '/assets/bankbg.jpg').convert('RGB')
+_bg = _bg.resize((W, int(_bg.height * W / _bg.width)), Image.LANCZOS).crop((0, 0, W, H))
+_bg = Image.blend(_bg, Image.new('RGB', (W, H), (8, 16, 30)), 0.22)
+BG = _bg.convert('RGBA'); TABLE = Image.new('RGBA', (W, H), (0, 0, 0, 0))
 
 # banker: keyed, cut just below the paws with a soft fade
 _b = keyed(os.path.dirname(os.path.abspath(__file__)) + '/assets/banker1.jpg')
@@ -74,7 +77,7 @@ _fa = np.asarray(_b.getchannel('A')).astype(np.float32)
 _fa[-40:] *= np.linspace(1, 0, 40)[:, None]
 _b.putalpha(Image.fromarray(_fa.astype(np.uint8)))
 BANKER = _b
-BANKER_BOTTOM = 1250
+BANKER_BOTTOM = 1352
 
 CW, CH = 280, 330   # cup bottom-rim width, height
 def make_cup(glow=False):
@@ -124,12 +127,25 @@ def heart(size, color=(254, 44, 85)):
         pts.append((s / 2 + x * s / 36, s / 2 - y * s / 36 + s * 0.04))
     d.polygon(pts, fill=color + (255,))
     return im.resize((size, size), Image.LANCZOS)
-HEART = heart(170)
+def hand_icon(size=230):
+    S = 4; w = h = size * S; im = Image.new('RGBA', (w, h), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    def shapes(dr, grow, col):
+        g = grow * S
+        dr.rounded_rectangle([0.36 * w - g, 0.02 * h - g, 0.52 * w + g, 0.62 * h + g], radius=0.08 * w + g, fill=col)   # index finger
+        dr.rounded_rectangle([0.30 * w - g, 0.40 * h - g, 0.86 * w + g, 0.92 * h + g], radius=0.16 * w + g, fill=col)   # palm
+        for i, fx in enumerate((0.52, 0.64, 0.76)):
+            dr.rounded_rectangle([fx * w - g, (0.36 + 0.02 * i) * h - g, (fx + 0.13) * w + g, 0.62 * h + g], radius=0.06 * w + g, fill=col)
+        dr.rounded_rectangle([0.14 * w - g, 0.50 * h - g, 0.42 * w + g, 0.66 * h + g], radius=0.08 * w + g, fill=col)  # thumb
+    shapes(d, 9, (12, 22, 38, 255)); shapes(d, 0, (255, 255, 255, 255))
+    for fx in (0.52, 0.64, 0.76):
+        d.line([(fx * w + 2, 0.50 * h), (fx * w + 2, 0.62 * h)], fill=(170, 180, 195, 255), width=3 * S)
+    return im.resize((size, size), Image.LANCZOS)
+HAND = hand_icon()
 
 XS = {0: 868, 1: 540, 2: 212}      # position index -> x  (1 = right, numbered RTL)
-RIM_Y = 1345
+RIM_Y = 1462
 NUMS = {i: outlined(str(i + 1), 120, WHITE, stroke=10) for i in range(3)}
-SLOTNUM = {i: text_img(str(i + 1), 54, (140, 132, 118), 700) for i in range(3)}
+SLOTNUM = {i: text_img(str(i + 1), 50, (226, 196, 150), 700) for i in range(3)}
 
 # ---------------- timeline ----------------
 T_INTRO = 3.4
@@ -182,12 +198,12 @@ def crazy_state(cup, t):
 def lift_y(pos, t):
     # intro: all lifted, drop at 2.4
     if t < T_INTRO:
-        if t < 2.4: return -310
-        f = prog(t, 2.4, 0.35); return -310 * (1 - f ** 2) + (0 if f < 1 else -18 * math.sin(math.pi * prog(t, 2.75, 0.2)))
+        if t < 2.4: return -150
+        f = prog(t, 2.4, 0.35); return -150 * (1 - f ** 2) + (0 if f < 1 else -18 * math.sin(math.pi * prog(t, 2.75, 0.2)))
     if pos in LIFTS and t >= LIFTS[pos]:
         f = ease(prog(t, LIFTS[pos], 0.4))
         down = ease(prog(t, T_CRAZY - 0.35, 0.3)) if t < T_END else 1
-        return -310 * f * (1 - down)
+        return -150 * f * (1 - down)
     return 0
 
 # ---------------- text ----------------
@@ -200,8 +216,8 @@ LOCK = outlined('ננעל!', 130, YEL, stroke=12)
 EMPTY = outlined('ריק', 70, WHITE, stroke=8)
 FOUND = outlined('הנה הוא!', 110, YEL, stroke=11)
 P1 = outlined('תפסתם אותו? יפה.', 86, WHITE, stroke=9)
-P2 = outlined('בבנק, הכוסות מסתובבות', 74, YEL, stroke=9)
-P3 = outlined('הרבה יותר מהר.', 92, YEL, stroke=10)
+P2 = outlined('אבל גם הבנק יודע להחביא...', 72, YEL, stroke=9)
+P3 = outlined('בעיקר את העלות האמיתית.', 80, YEL, stroke=10)
 
 LOGO_END = Image.open(f'{LOGO}/logo-horizontal-color.png').convert('RGBA')
 LOGO_END = LOGO_END.resize((560, int(LOGO_END.height * 560 / LOGO_END.width)), Image.LANCZOS)
@@ -219,10 +235,13 @@ def tap_fx(im, x, y, tt):
         if 0 < q < 1:
             r = 40 + 130 * ease(q); a = int(230 * (1 - q))
             ImageDraw.Draw(im, 'RGBA').ellipse([x - r, y - r, x + r, y + r], outline=(255, 255, 255, a), width=10)
-    q = prog(tt, 0.6, 0.5)
-    if q > 0:
-        sc = 0.3 + 0.8 * back(min(1, q * 1.6)); al = 1 - prog(tt, 1.05, 0.3)
-        paste(im, HEART, x, y - 40 * q, scale=sc, alpha=al)
+    # hand: fingertip at (x, y); presses at each tap
+    press = 0
+    for t0 in (0.30, 0.50):
+        press = max(press, math.sin(math.pi * clamp((tt - t0) / 0.14)))
+    al = ease(prog(tt, 0.0, 0.2)) * (1 - prog(tt, HL - 0.2, 0.2))
+    sc = 1 - 0.12 * press
+    paste(im, HAND, x + HAND.width * 0.06 * sc, y + HAND.height * 0.48 * sc + 12 * press, scale=sc, alpha=al)
 
 def banker_pose(t):
     """x offset, y offset, angle, scale"""
@@ -251,7 +270,7 @@ def frame(t):
     im = BG.copy()
     draw_banker(im, t)
     im.alpha_composite(TABLE)
-    for i in range(3): paste(im, SLOTNUM[i], XS[i], 1455)
+    for i in range(3): paste(im, SLOTNUM[i], XS[i], 1572)
     crazy = T_CRAZY <= t < T_END
     # cups
     items = []
@@ -278,13 +297,12 @@ def frame(t):
         else:
             q = prog(t, LIFTS[GPOS] + 0.15, 0.4); rise = back(q) if q < 1 else 1
             wig = math.sin(t * 9) * 4
-        if rise > 0:
+        if rise > 0.02:
             gh = int(g.height * min(1.05, rise)); top = RIM_Y + 8 - gh
             crop = g.crop((0, 0, g.width, gh)) if False else g
             layer = Image.new('RGBA', (W, H), (0, 0, 0, 0))
             layer.alpha_composite(g, (int(hole_x - g.width / 2 + wig), int(RIM_Y + 8 - g.height * rise)))
             clip = Image.new('L', (W, H), 0); ImageDraw.Draw(clip).rectangle([0, 0, W, RIM_Y + 6], fill=255)
-            ImageDraw.Draw(clip).ellipse([hole_x - (CW + 20) / 2, RIM_Y - 39, hole_x + (CW + 20) / 2, RIM_Y + 31], fill=255)
             a = Image.fromarray((np.asarray(layer.getchannel('A')).astype(np.uint16) * np.asarray(clip) // 255).astype(np.uint8))
             layer.putalpha(a); im.alpha_composite(layer)
     # highlight index
@@ -292,9 +310,10 @@ def frame(t):
     if T_CYCLE <= t < T_LOCK:
         hl = int((t - T_CYCLE) // HL)
     for dep, c, x, yo, sc, p, ly in sorted(items):
-        paste(im, SHADOW, x, RIM_Y + 8 + yo * 0.3, scale=sc * (1 - 0.35 * min(1, -ly / 310)), alpha=1 - 0.5 * min(1, -ly / 310))
+        paste(im, SHADOW, x, RIM_Y + 8 + yo * 0.3, scale=sc, alpha=1 - min(1, -ly / 150))
         cup = CUP
         if hl is not None and p == hl: cup = CUP_G
+        cup_a = 1 - clamp(-ly / 150)
         lift_lock = (T_LOCK <= t < T_REVEAL)
         s = sc
         cw, chh = cup.width * s, cup.height * s
@@ -305,7 +324,7 @@ def frame(t):
             ImageDraw.Draw(glow).ellipse([x - 200, cy - 230, x + 200, cy + 200], fill=(255, 230, 120, int(120 * (0.8 + 0.2 * math.sin(tt * 12)))))
             im.alpha_composite(glow.filter(ImageFilter.GaussianBlur(40)))
             s *= 1 + 0.05 * back(prog(tt, 0, 0.25)) * (1 - prog(tt, HL - 0.2, 0.2))
-        paste(im, cup, x, cy, scale=s)
+        paste(im, cup, x, cy, scale=s, alpha=cup_a)
     # ---- overlays ----
     if t < T_END:
         a = 1 - ease(prog(t, T_INTRO - 0.4, 0.3))
@@ -317,19 +336,17 @@ def frame(t):
         a = 1 - prog(t, T_LOCK - 0.2, 0.2)
         q = prog(t, T_CHOOSE, 0.35); paste(im, I1, W / 2, 330, scale=0.6 + 0.4 * back(q), alpha=ease(q) * a)
         q = prog(t, T_CHOOSE + 0.4, 0.35); paste(im, I2, W / 2, 450, alpha=ease(q) * a)
-        if t < T_CYCLE:   # demo tap in the middle of the screen
-            tap_fx(im, W / 2, 1100, t - T_CHOOSE - 0.5)
     if hl is not None:
         tt = t - T_CYCLE - hl * HL
         x = XS[hl]
-        paste(im, NUMS[hl], x, 640, scale=0.5 + 0.5 * back(prog(tt, 0, 0.3)), alpha=ease(prog(tt, 0, 0.2)) * (1 - prog(tt, HL - 0.15, 0.15)))
-        tap_fx(im, x, 1150, tt)
+        paste(im, NUMS[hl], x, 1035, scale=0.5 + 0.5 * back(prog(tt, 0, 0.3)), alpha=ease(prog(tt, 0, 0.2)) * (1 - prog(tt, HL - 0.15, 0.15)))
+        tap_fx(im, x, RIM_Y - 190, tt)
     if T_LOCK <= t < T_REVEAL + 0.3:
         q = prog(t, T_LOCK, 0.3); paste(im, LOCK, W / 2, 380, scale=0.5 + 0.5 * back(q), alpha=ease(q) * (1 - prog(t, T_REVEAL, 0.3)))
     if T_REVEAL <= t < T_PUNCH:
         for e in empties:
             q = prog(t, LIFTS[e] + 0.25, 0.25)
-            paste(im, EMPTY, XS[e], 1250, scale=0.7 + 0.3 * back(q), alpha=ease(q) * (1 - prog(t, T_PUNCH - 0.3, 0.3)))
+            paste(im, EMPTY, XS[e], RIM_Y - 80, scale=0.7 + 0.3 * back(q), alpha=ease(q) * (1 - prog(t, T_PUNCH - 0.3, 0.3)))
         q = prog(t, LIFTS[GPOS] + 0.3, 0.3)
         paste(im, FOUND, W / 2, 380, scale=0.5 + 0.5 * back(q), alpha=ease(q) * (1 - prog(t, T_PUNCH - 0.2, 0.2)))
         if LIFTS[GPOS] <= t < LIFTS[GPOS] + 0.15:
@@ -365,8 +382,8 @@ def load_mp3(p, skip=0):
 def dur_of(p, skip=0): return len(load_mp3(p, skip)) / SR
 
 VO = [('cups-intro.mp3', 0.75, 0), ('cups-choose.mp3', None, 0), ('cups-punch.mp3', None, 0)]
-have_vo = all(os.path.exists(TTS + v[0]) for v in VO)
-VO[1] = ('cups-choose.mp3', T_CHOOSE + 0.05, 0); VO[2] = ('cups-punch.mp3', T_PUNCH + 0.05, 0)
+have_vo = all(os.path.exists(TTS + v) for v in ('cups-intro.mp3', 'cups-choose.mp3', 'cups-punch2.mp3', 'cups-end2.mp3'))
+VO[1] = ('cups-choose.mp3', T_CHOOSE + 0.05, 0); VO[2] = ('cups-punch2.mp3', T_PUNCH + 0.05, 0)
 # punch sync: "tafastem oto? yafe." then "babank..." -- approximate split points (refined from silence detection)
 PUNCH2, PUNCH3 = T_PUNCH + 1.6, T_PUNCH + 2.7
 E_T = [0.2, 1.4, 2.8, 4.3]
@@ -384,17 +401,14 @@ def silences(x, thr=0.02, min_len=0.12):
     return res
 
 if have_vo:
-    pv = load_mp3(TTS + 'cups-punch.mp3')
-    gaps = [g for g in silences(pv) if 0.3 < g[0] < len(pv) / SR - 0.3]
-    if gaps:
-        PUNCH2 = T_PUNCH + 0.05 + gaps[0][1] - 0.05
-        PUNCH3 = PUNCH2 + 0.9
-        T_CRAZY = PUNCH2 - 0.1
-    T_END = max(T_END, T_PUNCH + 0.05 + len(pv) / SR + 0.6)
-    ev = load_mp3(TTS + 'lily-end-dots.mp3', END_VO_SKIP)
-    eg = [g for g in silences(ev) if 0.3 < g[0] < len(ev) / SR - 0.3]
-    if len(eg) >= 2: E_T = [0.15, eg[0][1] - 0.05 + 0.15, eg[-1][1] - 0.1 + 0.15, len(ev) / SR + 0.3]
-    TOTAL = T_END + len(ev) / SR + 2.2
+    pv = load_mp3(TTS + 'cups-punch2.mp3')
+    PUNCH2 = T_PUNCH + 0.05 + 2.35; PUNCH3 = T_PUNCH + 0.05 + 4.55
+    T_CRAZY = PUNCH2 - 0.1
+    T_END = T_PUNCH + 0.05 + len(pv) / SR + 0.5
+    END_VO_SKIP = 0
+    ev = load_mp3(TTS + 'cups-end2.mp3')
+    E_T = [0.15, 1.9, 4.15, 6.9]
+    TOTAL = T_END + len(ev) / SR + 2.0
 
 def tone(f, d, vol=0.3, decay=8, shape='sine'):
     n = int(d * SR); tt = np.arange(n) / SR
@@ -438,7 +452,7 @@ def build_audio(path):
     # vo
     if have_vo:
         for name, t0, sk in VO: add(None, load_mp3(TTS + name, sk) * 1.0, t0, vo)
-        add(None, load_mp3(TTS + 'lily-end-dots.mp3', END_VO_SKIP), T_END + 0.15, vo)
+        add(None, load_mp3(TTS + 'cups-end2.mp3'), T_END + 0.15, vo)
     env = np.convolve((np.abs(vo) > 0.01).astype(np.float32), np.ones(int(0.25 * SR)) / (0.25 * SR), 'same')
     duck = 1 - 0.6 * np.clip(env * 3, 0, 1)
     fade = np.ones(n); fe = int((T_END + 0.6) * SR); fade[int(T_END * SR):fe] = np.linspace(1, 0.25, fe - int(T_END * SR))[:len(fade[int(T_END * SR):fe])]; fade[fe:] = 0.25
