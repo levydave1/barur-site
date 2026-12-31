@@ -2708,6 +2708,19 @@
           "at": "2026-12-29T20:09+02:00"
         }
       }
+    },
+    {
+      "format": "reel",
+      "id": "2026-12-31-dr04",
+      "image": "social/video/dr04-cover.jpg",
+      "video": "social/video/dr04.mp4",
+      "platforms": [
+        "facebook",
+        "instagram"
+      ],
+      "publish_at": "2026-12-31T20:00",
+      "status": "pending",
+      "text": "אם אתם לא מקבלים הטבה על דירה, מי קיבל אותה?\n\nהממשלה האריכה את הטבות הדיור בנגב. מי באמת נהנה מהן, ומה שווה לבדוק כבר היום."
     }
   ]
 }
