@@ -1376,10 +1376,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-28T13:31:53+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -1549,10 +1545,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-29T19:09:45+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -1713,8 +1705,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 8205225
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -1723,10 +1714,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-11-30T23:39:41+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -1887,8 +1874,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6458049
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -2061,8 +2047,7 @@
     "status": {
      "video_status": "ready",
      "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 7122553
+      "status": "complete"
      },
      "processing_phase": {
       "status": "complete"
@@ -4115,10 +4100,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-14T13:49:54+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4289,10 +4270,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-15T11:20:19+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4463,10 +4440,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-16T16:17:19+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -4970,7 +4943,177 @@
   },
   {
    "id": "2026-12-28-gremlin8",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 14241910
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-28T18:55:41+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/2266401887632552/",
+    "length": 27.6,
+    "created_time": "2026-12-28T18:55:41+0000",
+    "is_crossposting_eligible": true,
+    "id": "2266401887632552"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "2266401887632552/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "2266401887632552/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "2266401887632552/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 14175
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "2266401887632552/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "2266401887632552/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
+    }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122146218555468191"
+   },
+   "ig": {
+    "id": "18160681018522234",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhgMiL-sRV9/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18160681018522234/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 1
+       }
+      ]
+     },
+     {
+      "id": "18160681018522234/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18160681018522234/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18160681018522234/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 14871
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-17-dk66",
@@ -6170,7 +6313,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 1
         }
        ],
        "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
@@ -6186,7 +6329,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 1
         }
        ],
        "title": "הפעלות במשך אורך החיים",
@@ -6218,7 +6361,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 5665
         }
        ],
        "title": "זמן צפייה ממוצע כולל בסרטון Reels",
@@ -6518,7 +6661,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 1
         }
        ],
        "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
@@ -6534,7 +6677,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 1
         }
        ],
        "title": "הפעלות במשך אורך החיים",
@@ -6566,7 +6709,7 @@
        "period": "lifetime",
        "values": [
         {
-         "value": 0
+         "value": 7344
         }
        ],
        "title": "זמן צפייה ממוצע כולל בסרטון Reels",
@@ -6656,11 +6799,351 @@
   },
   {
    "id": "2026-12-28-dk77",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 3511454
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-28T18:56:54+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1945699043458974/",
+    "length": 42.28,
+    "created_time": "2026-12-28T18:56:54+0000",
+    "is_crossposting_eligible": true,
+    "id": "1945699043458974"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1945699043458974/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1945699043458974/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1945699043458974/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 20002
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1945699043458974/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1945699043458974/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
+    }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122146218699468191"
+   },
+   "ig": {
+    "id": "18099110189702063",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhgMqkxhLMM/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18099110189702063/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18099110189702063/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18099110189702063/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18099110189702063/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 1394
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-29-dk78",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 3855263
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-29T17:55:34+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1919733679464431/",
+    "length": 47.1,
+    "created_time": "2026-12-29T17:55:34+0000",
+    "is_crossposting_eligible": true,
+    "id": "1919733679464431"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1919733679464431/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1919733679464431/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1919733679464431/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1919733679464431/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1919733679464431/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
+    }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122146421097468191"
+   },
+   "ig": {
+    "id": "18164098258502932",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dhiqf99hnXz/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18164098258502932/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18164098258502932/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18164098258502932/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18164098258502932/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 698
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2026-12-31-dk80",
@@ -6737,7 +7220,7 @@
      "type": "GraphMethodException",
      "code": 100,
      "error_subcode": 33,
-     "fbtrace_id": "A6AOhXJp3UgGlP6ZDLd8qSA"
+     "fbtrace_id": "AdD-ybAopWbSQ_DN_oPpj3u"
     }
    },
    "fb_insights": {
@@ -6747,7 +7230,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "AzrTYKsG26SpFuxzll4vvkE"
+      "fbtrace_id": "Agv-vLASmeGhJ34YG5Mf91H"
      }
     },
     "fb_reels_total_plays": {
@@ -6756,7 +7239,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "A8ci7M--3pWm8yfBqMacF0q"
+      "fbtrace_id": "AY5C-Ksxo_AE8cEV-mHGuFQ"
      }
     },
     "fb_reels_replay_count": {
@@ -6765,7 +7248,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "ABTGMND-7F42im9i-O5etlT"
+      "fbtrace_id": "As_dgr9y_KnvnPPJofl9Yvo"
      }
     },
     "post_video_avg_time_watched": {
@@ -6774,7 +7257,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "Ax9J_7Ym3sEJzN709UWLcKx"
+      "fbtrace_id": "AMapAytMPeI26TGxNz2jBzg"
      }
     },
     "post_video_social_actions": {
@@ -6783,7 +7266,7 @@
       "type": "GraphMethodException",
       "code": 100,
       "error_subcode": 33,
-      "fbtrace_id": "ADuR4oJWCPgU_co9dXiY7QJ"
+      "fbtrace_id": "A_ltmiu58a-YwzNfdgkxkfS"
      }
     }
    },
@@ -7022,7 +7505,177 @@
   },
   {
    "id": "2026-12-30-dk79",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 3691058
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-30T11:49:40+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/29684137027864114/",
+    "length": 42.24,
+    "created_time": "2026-12-30T11:49:40+0000",
+    "is_crossposting_eligible": true,
+    "id": "29684137027864114"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "29684137027864114/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "29684137027864114/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 0
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "29684137027864114/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1664
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "29684137027864114/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {}
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "29684137027864114/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
+    }
+   },
+   "fb_post": {
+    "id": "1311897388675254_122146592655468191"
+   },
+   "ig": {
+    "id": "18425433112082464",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/DhklXiUtenZ/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18425433112082464/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18425433112082464/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 3
+       }
+      ]
+     },
+     {
+      "id": "18425433112082464/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18425433112082464/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 2216
+       }
+      ]
+     }
+    ]
+   }
   },
   {
    "id": "2027-01-01-dk81",
@@ -7171,10 +7824,10 @@
     }
    },
    "fb_post": {
+    "id": "1311897388675254_122145996507468191",
     "shares": {
      "count": 1
-    },
-    "id": "1311897388675254_122145996507468191"
+    }
    },
    "ig": {
     "id": "18216134209369360",
@@ -7192,7 +7845,7 @@
       "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
       "values": [
        {
-        "value": 4
+        "value": 5
        }
       ]
      },
@@ -7204,7 +7857,7 @@
       "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
       "values": [
        {
-        "value": 5
+        "value": 6
        }
       ]
      },
@@ -7228,7 +7881,7 @@
       "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
       "values": [
        {
-        "value": 5831
+        "value": 4853
        }
       ]
      }
@@ -7237,11 +7890,306 @@
   },
   {
    "id": "2026-12-29-sq02",
-   "status": "pending"
+   "status": "published",
+   "fb_video": {
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 48370965
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-29T18:07:08+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "permalink_url": "/reel/1065723726548634/",
+    "length": 53.738,
+    "created_time": "2026-12-29T18:07:08+0000",
+    "is_crossposting_eligible": true,
+    "id": "1065723726548634"
+   },
+   "fb_insights": {
+    "blue_reels_play_count": {
+     "data": [
+      {
+       "name": "blue_reels_play_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "ספירת הפעלות בסרטון Reels בפרק הזמן הכולל",
+       "description": "כולל: מספר הפעמים שבהן סרטון ה-Reels שלך מתחיל לפעול לאחר חשיפה שכבר נספרה. זה מוגדר כהפעלות של סרטוני Reels עם הפעלה של אלפית שנייה אחת או יותר, ולא כולל הפעלות חוזרות.",
+       "id": "1065723726548634/video_insights/blue_reels_play_count/lifetime"
+      }
+     ]
+    },
+    "fb_reels_total_plays": {
+     "data": [
+      {
+       "name": "fb_reels_total_plays",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 2
+        }
+       ],
+       "title": "הפעלות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול אחרי שחשיפה כבר נספרה. מוגדר כהפעלת סרטון Reels עם אלפית שנייה אחת או יותר, וכולל הפעלות חוזרות. הפעלות חוזרות נספרות אחרי ההפעלה הראשונית של סרטון ה-Reels באותה הפעלה.",
+       "id": "1065723726548634/video_insights/fb_reels_total_plays/lifetime"
+      }
+     ]
+    },
+    "fb_reels_replay_count": {
+     "data": [
+      {
+       "name": "fb_reels_replay_count",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 1
+        }
+       ],
+       "title": "הפעלות חוזרות במשך אורך החיים",
+       "description": "מספר הפעמים שסרטון ה-Reels שלך התחיל לפעול מחדש לאחר ההפעלה הראשונית של הסרטון. המדד מוגדר כהפעלות חוזרות של אלפית שנייה אחת או יותר באותה הפעלה של הסרטון.",
+       "id": "1065723726548634/video_insights/fb_reels_replay_count/lifetime"
+      }
+     ]
+    },
+    "post_video_avg_time_watched": {
+     "data": [
+      {
+       "name": "post_video_avg_time_watched",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": 79223
+        }
+       ],
+       "title": "זמן צפייה ממוצע כולל בסרטון Reels",
+       "description": "משך חיים: מספר הדקות בממוצע (במילי-שניות) שסרטון ה-Reels שלך הופעל, כולל הזמן שהוקדש להפעלה חוזרת של הסרטון במופע יחיד של הפעלה. מאחר שמדד זה כולל הפעלות חוזרות, המספר יכול להיות גדול מהאורך הכולל של הסרטון",
+       "id": "1065723726548634/video_insights/post_video_avg_time_watched/lifetime"
+      }
+     ]
+    },
+    "post_video_social_actions": {
+     "data": [
+      {
+       "name": "post_video_social_actions",
+       "period": "lifetime",
+       "values": [
+        {
+         "value": {
+          "SHARE": 1
+         }
+        }
+       ],
+       "title": "המספר הכולל של תגובות, שיתופים ורגשות שנוספו בסרטון ה-Reels שלך",
+       "description": "כולל: מספר התגובות, השיתופים והרגשות שנוספו בסרטון ה-Reels שלך",
+       "id": "1065723726548634/video_insights/post_video_social_actions/lifetime"
+      }
+     ]
+    }
+   },
+   "fb_post": {
+    "shares": {
+     "count": 1
+    },
+    "id": "1311897388675254_122146423305468191"
+   },
+   "ig": {
+    "id": "18126785972591395",
+    "comments_count": 0,
+    "like_count": 0,
+    "permalink": "https://www.instagram.com/reel/Dhir3ohh5J7/"
+   },
+   "ig_insights": {
+    "data": [
+     {
+      "id": "18126785972591395/insights/reach/lifetime",
+      "name": "reach",
+      "period": "lifetime",
+      "title": "חשבונות שהגעת אליהם",
+      "description": "מספר החשבונות הייחודיים שצפו בסרטון ה-Reels זה לפחות פעם אחת. התפוצה שונה מהחשיפות, שעשויות לכלול צפיות מרובות בסרטון ה-Reels על ידי אותם חשבונות. זהו מדד משוער.",
+      "values": [
+       {
+        "value": 2
+       }
+      ]
+     },
+     {
+      "id": "18126785972591395/insights/views/lifetime",
+      "name": "views",
+      "period": "lifetime",
+      "title": "צפיות",
+      "description": "מספר הפעמים שסרטון ה-Reels שלך הופעל או הוצג.",
+      "values": [
+       {
+        "value": 4
+       }
+      ]
+     },
+     {
+      "id": "18126785972591395/insights/shares/lifetime",
+      "name": "shares",
+      "period": "lifetime",
+      "title": "שיתופים",
+      "description": "מספר השיתופים של סרטון ה-Reels שלך.",
+      "values": [
+       {
+        "value": 0
+       }
+      ]
+     },
+     {
+      "id": "18126785972591395/insights/ig_reels_avg_watch_time/lifetime",
+      "name": "ig_reels_avg_watch_time",
+      "period": "lifetime",
+      "title": "זמן צפייה ממוצע בסרטון Reels (אלפיות השנייה)",
+      "description": "זמן ההפעלה הממוצע של סרטון ה-Reels שלך. המדד הזה מחושב לפי זמן הצפייה חלקי מספר ההפעלות הראשוניות.",
+      "values": [
+       {
+        "value": 857
+       }
+      ]
+     }
+    ]
+   }
   }
  ],
  "page_reels": {
   "data": [
+   {
+    "id": "29684137027864114",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 3691058
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-30T11:49:40+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-30T11:49:40+0000"
+   },
+   {
+    "id": "1065723726548634",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 48370965
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-29T18:07:08+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-29T18:07:08+0000"
+   },
+   {
+    "id": "1919733679464431",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 3855263
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-29T17:55:34+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-29T17:55:34+0000"
+   },
+   {
+    "id": "1945699043458974",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 3511454
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-28T18:56:54+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-28T18:56:54+0000"
+   },
+   {
+    "id": "2266401887632552",
+    "status": {
+     "video_status": "ready",
+     "uploading_phase": {
+      "status": "complete",
+      "bytes_transferred": 14241910
+     },
+     "processing_phase": {
+      "status": "complete"
+     },
+     "publishing_phase": {
+      "status": "complete",
+      "publish_status": "published",
+      "publish_time": "2026-12-28T18:55:41+0000"
+     },
+     "copyright_check_status": {
+      "status": "complete",
+      "matches_found": false
+     }
+    },
+    "published": true,
+    "created_time": "2026-12-28T18:55:41+0000"
+   },
    {
     "id": "1036399802393427",
     "status": {
@@ -7593,10 +8541,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-16T16:17:19+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -7617,10 +8561,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-15T11:20:19+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -7641,10 +8581,6 @@
       "status": "complete",
       "publish_status": "published",
       "publish_time": "2026-12-14T13:49:54+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
      }
     },
     "published": true,
@@ -7809,122 +8745,14 @@
     },
     "published": true,
     "created_time": "2026-12-06T13:15:37+0000"
-   },
-   {
-    "id": "1509324994452188",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6544540
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-12-05T16:34:28+0000"
-     }
-    },
-    "published": true,
-    "created_time": "2026-12-05T16:34:28+0000"
-   },
-   {
-    "id": "1842160493346045",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 5715498
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-12-04T17:24:50+0000"
-     }
-    },
-    "published": true,
-    "created_time": "2026-12-04T17:24:50+0000"
-   },
-   {
-    "id": "29677642881831107",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 7957584
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-12-03T13:51:07+0000"
-     }
-    },
-    "published": true,
-    "created_time": "2026-12-03T13:51:07+0000"
-   },
-   {
-    "id": "1471759521122519",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 7122553
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-12-02T11:19:24+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-12-02T11:19:24+0000"
-   },
-   {
-    "id": "1715836680284866",
-    "status": {
-     "video_status": "ready",
-     "uploading_phase": {
-      "status": "complete",
-      "bytes_transferred": 6458049
-     },
-     "processing_phase": {
-      "status": "complete"
-     },
-     "publishing_phase": {
-      "status": "complete",
-      "publish_status": "published",
-      "publish_time": "2026-12-01T12:13:22+0000"
-     },
-     "copyright_check_status": {
-      "status": "complete",
-      "matches_found": false
-     }
-    },
-    "published": true,
-    "created_time": "2026-12-01T12:13:22+0000"
    }
   ],
   "paging": {
    "cursors": {
-    "before": "QVFIVHRZANm90VHMxVEstdjRLcXIwUEJBdlNQcE90ZA1NEbjFjRTgyMjRTNnR2RDFxYVc2TEdTbzl2elFRZAWNXc0pRNmpfWUN6bFp5QmRPSHMxODlLalhwVmFn",
-    "after": "QVFIVG8yV3g5elRKc1lDNnptYXVrY2dLRVA5Q0ZAtQlFlZATVMMXdvVlBoQ3FFU2RPUDdUNHM2QmtrczlKbjJHbUhJX0F2Qjh0QXNETUNmdVBqSWQyby1zZAnlR"
+    "before": "QVFIVElZAUEdMOVVwT195bFV5RVM2U0czWm0wWVEwOEt1SWV6Qi1KVGhERWNmdzFGOVJmX1BGczhCb0o0UDZA6V3c2QmViVG9wTFlQeGIyYVZAhVlFrTXR6M0FR",
+    "after": "QVFIVFUzV2VQdDNFb3RzVmF6ZAm5ZAc3VQZADdZAM3pTV2N4TXB6Vk9OSkZAXemxhSU5pM0RCWkxHYy02ajE4WXI1aUw3S0kzT3NmZAEk0MF9xb19nVHZArRU9QRWtR"
    },
-   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTQZAdeEJ6s7IbmKgRhCLhxZA3dZBAxBPKUB5P9qfTLvmPWck9LIkMZAacdkpM627kPDkPcGu4JV2nPIostXG0YUIEYiW0yhMUFiOo3G9BG0OjPYXH9Uu6zclgUCiMyjoGAbYvqsK5cjinyVaOZApshQmMA9pmZCYqPMHvLwByASxESMjVf9aJzxaArJGTD&after=QVFIVG8yV3g5elRKc1lDNnptYXVrY2dLRVA5Q0ZAtQlFlZATVMMXdvVlBoQ3FFU2RPUDdUNHM2QmtrczlKbjJHbUhJX0F2Qjh0QXNETUNmdVBqSWQyby1zZAnlR"
+   "next": "https://graph.facebook.com/v26.0/1311897388675254/video_reels?fields=id%2Cstatus%2Cpublished%2Ccreated_time&limit=30&access_token=EABIr5iEb9uUBTfmvAOkMFV1FSND11NBsd1zL7ZAunXC5SzfdNQ8ZC2dnY2ZAEYp4jjhjuNt5Mq01WipIR9uLRZCvTJy2BbC1FZB2q0N50R30hAYpf5F7TruJG37IsZC4tC69UovHeLGqGAy14g7zkRWrQokbo1FyXIbEhnQnaMDzJfAmVLlk5bzUKXFXKz8Pqfb2NNQo2H&after=QVFIVFUzV2VQdDNFb3RzVmF6ZAm5ZAc3VQZADdZAM3pTV2N4TXB6Vk9OSkZAXemxhSU5pM0RCWkxHYy02ajE4WXI1aUw3S0kzT3NmZAEk0MF9xb19nVHZArRU9QRWtR"
   }
  }
 }
